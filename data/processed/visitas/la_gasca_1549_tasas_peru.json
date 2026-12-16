@@ -1,0 +1,548 @@
+{
+  "visita_id": "la_gasca_1549_tasas_peru",
+  "title": "La Tasa Ordenada por el Licenciado Pedro de La Gasca (1549 — Earliest Colonial Tribute Rolls across Peru)",
+  "year": 1549,
+  "region": "Peru (Coast & Sierra: Lima, Chincha, Nasca, Acarí, Xauxa, Chupachos/Huánuco, Trujillo/Chicama/Saña, Huamachuco, Cuzco, Chucuito, Collaguas, Charcas)",
+  "valley": "Multi-valley Viceroyalty of Peru",
+  "repartimiento": "Tasas de La Gasca 1549 (29 repartimientos)",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5349",
+  "source_citation": "Rostworowski, María (1983-1984), 'La Tasa ordenada por el licenciado Pedro de La Gasca (1549) [Incluye apéndice documental]', Revista Histórica Tomo XXXIV, pp. 53-102 (AGI Audiencia de Lima 28-A / Miscelánea de Ayala).",
+  "units": [
+    {
+      "name": "del valle de Xauxa",
+      "category": "repartimiento",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 2800,
+        "vestidos_lana_abasca": 50,
+        "maiz_fanegas": 1500,
+        "coca_cestos": 600,
+        "ovejas_carneros": 180,
+        "puercos": 51,
+        "aves": 480,
+        "huevos": 40,
+        "alpargatas_pares": 300
+      },
+      "sub_units": []
+    },
+    {
+      "name": "del valle de Xauxa",
+      "category": "repartimiento",
+      "tributarios": 778,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 3000,
+        "vestidos_lana_abasca": 90,
+        "maiz_fanegas": 60,
+        "trigo_fanegas": 100,
+        "coca_cestos": 500,
+        "ovejas_carneros": 12,
+        "puercos": 15,
+        "aves": 4,
+        "huevos": 6,
+        "costales": 24,
+        "alpargatas_pares": 2
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de los Soras",
+      "category": "repartimiento",
+      "tributarios": 700,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 4500,
+        "vestidos_lana_abasca": 120,
+        "maiz_fanegas": 600,
+        "papas_fanegas": 60,
+        "ovejas_carneros": 156,
+        "puercos": 36,
+        "aves": 500,
+        "huevos": 30,
+        "costales": 90,
+        "alpargatas_pares": 900
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de los Lucanes",
+      "category": "repartimiento",
+      "tributarios": 245,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 4200,
+        "vestidos_lana_abasca": 50,
+        "trigo_fanegas": 100,
+        "ovejas_carneros": 163,
+        "puercos": 15,
+        "aves": 300,
+        "sal_fanegas": 10,
+        "costales": 20,
+        "alpargatas_pares": 60
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Chucuito",
+      "category": "repartimiento",
+      "tributarios": 14176,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 2000,
+        "vestidos_lana_abasca": 500,
+        "maiz_fanegas": 1000,
+        "trigo_fanegas": 12,
+        "puercos": 1,
+        "pescado_seco_arrobas": 300,
+        "huevos": 10
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Cacayacure",
+      "category": "repartimiento",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 4000,
+        "vestidos_lana_abasca": 300,
+        "maiz_fanegas": 100,
+        "ovejas_carneros": 240,
+        "puercos": 25,
+        "costales": 100
+      },
+      "sub_units": []
+    },
+    {
+      "name": "del repartimiento",
+      "category": "repartimiento",
+      "tributarios": 518,
+      "total_pop": null,
+      "tribute_items": {
+        "coca_cestos": 40,
+        "huevos": 80
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Calca",
+      "category": "repartimiento",
+      "tributarios": 608,
+      "total_pop": null,
+      "tribute_items": {
+        "maiz_fanegas": 500,
+        "trigo_fanegas": 50,
+        "coca_cestos": 250,
+        "puercos": 15,
+        "huevos": 20
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de los Aymaraes",
+      "category": "repartimiento",
+      "tributarios": 870,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 4800,
+        "vestidos_lana_abasca": 30,
+        "trigo_fanegas": 50,
+        "papas_fanegas": 50,
+        "coca_cestos": 200,
+        "ovejas_carneros": 25,
+        "puercos": 20,
+        "huevos": 25,
+        "costales": 24,
+        "alpargatas_pares": 60
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Asangaro",
+      "category": "repartimiento",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 2800,
+        "vestidos_lana_abasca": 800,
+        "vestidos_cumbi": 1,
+        "papas_fanegas": 50,
+        "coca_cestos": 70,
+        "ovejas_carneros": 133,
+        "puercos": 24,
+        "pescado_seco_arrobas": 10,
+        "huevos": 20,
+        "costales": 100
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Hacari Yungas",
+      "category": "repartimiento",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 1200,
+        "vestidos_algodon": 50,
+        "maiz_fanegas": 200,
+        "trigo_fanegas": 500,
+        "coca_cestos": 50,
+        "ovejas_carneros": 24,
+        "puercos": 20,
+        "aves": 500,
+        "pescado_seco_arrobas": 12,
+        "huevos": 50,
+        "costales": 20
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Chuquibanba",
+      "category": "repartimiento",
+      "tributarios": 862,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 800,
+        "vestidos_algodon": 75,
+        "vestidos_lana_abasca": 75,
+        "maiz_fanegas": 700,
+        "trigo_fanegas": 50,
+        "papas_fanegas": 50,
+        "ovejas_carneros": 3,
+        "puercos": 15,
+        "aves": 300,
+        "huevos": 100,
+        "costales": 4,
+        "alpargatas_pares": 60
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de los Collaguas",
+      "category": "repartimiento",
+      "tributarios": 1100,
+      "total_pop": null,
+      "tribute_items": {
+        "vestidos_lana_abasca": 400,
+        "vestidos_cumbi": 150,
+        "maiz_fanegas": 400,
+        "trigo_fanegas": 100,
+        "papas_fanegas": 300,
+        "ovejas_carneros": 123,
+        "puercos": 30,
+        "aves": 150,
+        "costales": 120,
+        "alpargatas_pares": 100
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Macha",
+      "category": "repartimiento",
+      "tributarios": 1073,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 27300,
+        "maiz_fanegas": 1200,
+        "ovejas_carneros": 200,
+        "puercos": 25,
+        "aves": 100,
+        "huevos": 30,
+        "costales": 40
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Pocona",
+      "category": "repartimiento",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "maiz_fanegas": 4,
+        "trigo_fanegas": 6,
+        "coca_cestos": 770,
+        "puercos": 25,
+        "aves": 4,
+        "huevos": 20,
+        "alpargatas_pares": 90
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Chuquicota",
+      "category": "repartimiento",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 9000,
+        "vestidos_lana_abasca": 120,
+        "maiz_fanegas": 30,
+        "papas_fanegas": 60,
+        "ovejas_carneros": 200,
+        "puercos": 20,
+        "costales": 70
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Caxamalca (provincia de la Nasca)",
+      "category": "repartimiento",
+      "tributarios": 1627,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 1400,
+        "vestidos_algodon": 500,
+        "maiz_fanegas": 600,
+        "trigo_fanegas": 600,
+        "frijoles_fanegas": 20,
+        "ovejas_carneros": 30,
+        "puercos": 30,
+        "aves": 300,
+        "pescado_seco_arrobas": 40,
+        "sal_fanegas": 10,
+        "huevos": 30
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chincha (Corona Real)",
+      "category": "repartimiento",
+      "tributarios": 2543,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 2500,
+        "vestidos_algodon": 200,
+        "maiz_fanegas": 800,
+        "trigo_fanegas": 500,
+        "frijoles_fanegas": 30,
+        "puercos": 30,
+        "aves": 800,
+        "pescado_seco_arrobas": 200,
+        "sal_fanegas": 42,
+        "huevos": 200,
+        "costales": 30
+      },
+      "sub_units": []
+    },
+    {
+      "name": "naturales del valle de Lima desta gibdad de los Reyes",
+      "category": "repartimiento",
+      "tributarios": 90,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 30,
+        "maiz_fanegas": 400,
+        "trigo_fanegas": 400,
+        "frijoles_fanegas": 5,
+        "aves": 420,
+        "pescado_seco_arrobas": 10,
+        "huevos": 25
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Andax [sic.* Andaxes]",
+      "category": "repartimiento",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 1000,
+        "vestidos_algodon": 20,
+        "vestidos_lana_abasca": 30,
+        "trigo_fanegas": 150,
+        "papas_fanegas": 50,
+        "ovejas_carneros": 103,
+        "puercos": 15,
+        "aves": 300,
+        "huevos": 20,
+        "alpargatas_pares": 100
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Chicama",
+      "category": "repartimiento",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 600,
+        "vestidos_algodon": 600,
+        "maiz_fanegas": 500,
+        "trigo_fanegas": 800,
+        "frijoles_fanegas": 50,
+        "puercos": 50,
+        "aves": 1000,
+        "pescado_seco_arrobas": 60,
+        "sal_fanegas": 30,
+        "huevos": 30,
+        "costales": 60
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Qaña Yunga",
+      "category": "repartimiento",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 200,
+        "vestidos_algodon": 1400,
+        "maiz_fanegas": 35,
+        "frijoles_fanegas": 2,
+        "puercos": 25,
+        "aves": 1200,
+        "pescado_seco_arrobas": 60,
+        "huevos": 100
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de la provingia de Guamachuco",
+      "category": "repartimiento",
+      "tributarios": 2000,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 4500,
+        "vestidos_algodon": 150,
+        "vestidos_lana_abasca": 50,
+        "vestidos_cumbi": 100,
+        "maiz_fanegas": 1000,
+        "trigo_fanegas": 500,
+        "papas_fanegas": 100,
+        "ovejas_carneros": 135,
+        "puercos": 25,
+        "aves": 800,
+        "huevos": 30,
+        "costales": 46,
+        "alpargatas_pares": 150
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Guamachuco",
+      "category": "repartimiento",
+      "tributarios": 1990,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 3000,
+        "vestidos_algodon": 100,
+        "vestidos_lana_abasca": 30,
+        "maiz_fanegas": 4,
+        "papas_fanegas": 100,
+        "ovejas_carneros": 45,
+        "puercos": 25,
+        "aves": 600,
+        "huevos": 40,
+        "costales": 21,
+        "alpargatas_pares": 30
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de la provincia de los Cañares",
+      "category": "repartimiento",
+      "tributarios": 420,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 1000,
+        "maiz_fanegas": 500,
+        "trigo_fanegas": 150,
+        "papas_fanegas": 120,
+        "puercos": 120,
+        "huevos": 100
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Chanbo",
+      "category": "repartimiento",
+      "tributarios": 1330,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 3000,
+        "vestidos_algodon": 200,
+        "maiz_fanegas": 1500,
+        "trigo_fanegas": 300,
+        "puercos": 120,
+        "aves": 1200,
+        "huevos": 200,
+        "costales": 54,
+        "alpargatas_pares": 100
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de Otavala",
+      "category": "repartimiento",
+      "tributarios": 1167,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 1400,
+        "vestidos_algodon": 350,
+        "maiz_fanegas": 600,
+        "trigo_fanegas": 300,
+        "papas_fanegas": 100,
+        "frijoles_fanegas": 30,
+        "puercos": 140,
+        "aves": 1000
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chupachos (Huánuco)",
+      "category": "repartimiento",
+      "tributarios": 1202,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 600,
+        "vestidos_algodon": 1800,
+        "vestidos_lana_abasca": 45,
+        "vestidos_cumbi": 100,
+        "maiz_fanegas": 1000,
+        "frijoles_fanegas": 12,
+        "coca_cestos": 70,
+        "ovejas_carneros": 53,
+        "puercos": 50,
+        "aves": 700,
+        "sal_fanegas": 12,
+        "huevos": 30,
+        "costales": 90,
+        "alpargatas_pares": 450,
+        "trigo_fanegas": 200,
+        "papas_fanegas": 100,
+        "maiz_trigo_papas_total_fanegas": 1300
+      },
+      "sub_units": []
+    },
+    {
+      "name": "de los Yaros",
+      "category": "repartimiento",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_o_plata_pesos": 1000,
+        "vestidos_algodon": 600,
+        "vestidos_lana_abasca": 400,
+        "vestidos_cumbi": 100,
+        "maiz_fanegas": 500,
+        "trigo_fanegas": 300,
+        "papas_fanegas": 100,
+        "coca_cestos": 120,
+        "ovejas_carneros": 120,
+        "puercos": 50,
+        "aves": 500,
+        "sal_fanegas": 30,
+        "huevos": 30,
+        "costales": 60,
+        "alpargatas_pares": 180
+      },
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "repartimientos_extracted": 29,
+    "repartimientos_with_tributarios": 19,
+    "repartimientos_with_tribute_items": 29
+  }
+}

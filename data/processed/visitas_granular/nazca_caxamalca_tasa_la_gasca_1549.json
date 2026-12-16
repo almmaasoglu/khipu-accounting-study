@@ -1,0 +1,140 @@
+{
+  "visita_id": "nazca_caxamalca_tasa_la_gasca_1549",
+  "title": "Tasa ordenada por el Licenciado Pedro de La Gasca (1549): Repartimiento de Caxamalca, Provincia de la Nasca (Pedro Gutiérrez)",
+  "year": 1549,
+  "valley_cluster": "Ica / Ocucaje / Callango / Pisco / Nazca / Paracas",
+  "repartimiento": "Caxamalca, provincia de la Nasca (encomienda de Pedro Gutiérrez)",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5349",
+  "source_citation": "Rostworowski de Diez Canseco, María (1983-1984). 'La tasa ordenada por el Licenciado Pedro de La Gasca (1549)'. Revista Histórica, Tomo XXXIV, pp. 53-102 (transcripción: Laura Gutiérrez A., from AHN Madrid / British Library Add. 33,983; reprinted in Rostworowski 1993, Ensayos de Historia Andina, IEP, pp. 293-348). pp. 84-85 (f. 18v-19v).",
+  "granularity_type": "itemized_tribute_and_labor_quota",
+  "vectors": [
+    {
+      "label": "itemized_annual_tribute_and_service_quotas_1549",
+      "unit": "mixed_colonial_tribute_units",
+      "values": [
+        {
+          "name": "indios_visitados_tributarios",
+          "value": 1627,
+          "notes": "un mil y seiscientos y veynte e siete yndios"
+        },
+        {
+          "name": "plata_oro_pesos_ley_perfecta",
+          "value": 1400,
+          "notes": "1,400 pesos (reduced to 1,000 if 50 indios serve sugar mill)"
+        },
+        {
+          "name": "vestidos_ropa_algodon",
+          "value": 500,
+          "notes": "quinientos bestidos de algodon, mitad hombre y mujer"
+        },
+        {
+          "name": "toldos_algodon",
+          "value": 4,
+          "notes": "quatro toldos de algodon"
+        },
+        {
+          "name": "colchones_algodon",
+          "value": 4,
+          "notes": "quatro colchones de algodon"
+        },
+        {
+          "name": "sabanas_algodon",
+          "value": 8,
+          "notes": "ocho savanas de algodon"
+        },
+        {
+          "name": "tablas_manteles_algodon",
+          "value": 8,
+          "notes": "ocho tablas de manteles"
+        },
+        {
+          "name": "panizuelos_algodon",
+          "value": 100,
+          "notes": "cient panizuelos de algodon"
+        },
+        {
+          "name": "hilo_algodon_pabilo_libras",
+          "value": 60,
+          "notes": "sesenta libras de hilo de algodon para pavilo"
+        },
+        {
+          "name": "trigo_fanegas",
+          "value": 600,
+          "notes": "seiscientas fanegas de trigo"
+        },
+        {
+          "name": "maiz_fanegas",
+          "value": 600,
+          "notes": "seiscientas fanegas de mayz"
+        },
+        {
+          "name": "frijoles_fanegas",
+          "value": 20,
+          "notes": "veynte fanegas de frisoles"
+        },
+        {
+          "name": "ovejas_unidades",
+          "value": 30,
+          "notes": "treynta ovejas"
+        },
+        {
+          "name": "puercos_unidades",
+          "value": 30,
+          "notes": "treynta puercos"
+        },
+        {
+          "name": "aves_en_puerto_unidades",
+          "value": 300,
+          "notes": "trezientas aves en el puerto"
+        },
+        {
+          "name": "aves_en_sus_tierras_unidades",
+          "value": 300,
+          "notes": "otras trezientas aves en sus tierras (total 600)"
+        },
+        {
+          "name": "huevos_cuaresma_semanal",
+          "value": 200,
+          "notes": "dozientos huevos/semana en cuaresma (30/dia viernes fuera cuaresma)"
+        },
+        {
+          "name": "pescado_fresco_arreldes_por_dia",
+          "value": 4,
+          "notes": "quatro arreldes de pescado cada dia de pescado"
+        },
+        {
+          "name": "pescado_salado_arrobas",
+          "value": 40,
+          "notes": "quarenta arrobas de pescado salado cada año"
+        },
+        {
+          "name": "sal_fanegas",
+          "value": 10,
+          "notes": "diez fanegas de sal en sus tierras"
+        },
+        {
+          "name": "indios_guarda_ganados_tierras",
+          "value": 30,
+          "notes": "treynta yndios en sus tierras"
+        },
+        {
+          "name": "indios_guarda_ganados_lima",
+          "value": 5,
+          "notes": "cinco yndios en Los Reyes"
+        },
+        {
+          "name": "indios_mitimaes_lima",
+          "value": 40,
+          "notes": "quarenta yndios casados para mitimaes en Lima (15 servicio casa; siembran 9 trigo + 6 maiz = 15 fanegas)"
+        },
+        {
+          "name": "indios_ingenio_azucar_nasca_opcion",
+          "value": 50,
+          "notes": "cinquenta yndios ordinarios para ingenio de azucar de la Nasca (en sustitucion de 40 mitimaes y 400 pesos)"
+        }
+      ],
+      "stated_total": null
+    }
+  ],
+  "raw_notes": "65 leagues from Lima; port 15 leagues away; no mines. Verified verbatim from Revista Histórica XXXIV pp. 84-85 (f. 18v-19v)."
+}

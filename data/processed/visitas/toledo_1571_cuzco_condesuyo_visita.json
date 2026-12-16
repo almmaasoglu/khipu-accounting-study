@@ -1,0 +1,420 @@
+{
+  "visita_id": "toledo_1571_cuzco_condesuyo",
+  "title": "Visita General de los Indios del Cuzco (Condesuyo / Chilques / Paruro, Año de 1571 — Lic. Luis Mejía y Lic. Herrero)",
+  "year": 1571,
+  "region": "South Sierra",
+  "valley": "Cuzco / Condesuyo / Paruro / Accha / Chilques",
+  "repartimiento": "Reducciones del Distrito de Condesuyo del Cuzco (26 pueblos)",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/6913",
+  "source_citation": "Documentos del Virrey Toledo: 'Visita General de los indios del Cuzco, año de 1571', Revista Histórica (Academia Nacional de la Historia del Perú), pp. 332-347.",
+  "units": [
+    {
+      "name": "santiago de cuchiraipampa",
+      "category": "reduccion_pueblo",
+      "tributarios": 485,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": [
+        {
+          "name": "Encomienda de juan de berrio",
+          "category": "encomienda_subdivision",
+          "tributarios": 180,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de don tristán de silva",
+          "category": "encomienda_subdivision",
+          "tributarios": 45,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de doña paula de silva",
+          "category": "encomienda_subdivision",
+          "tributarios": 25,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de baca de castro",
+          "category": "encomienda_subdivision",
+          "tributarios": 87,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "santo domingo de araypalpa",
+      "category": "reduccion_pueblo",
+      "tributarios": 121,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": 4,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "hatun papre",
+      "category": "reduccion_pueblo",
+      "tributarios": 240,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "quiguarpampa",
+      "category": "reduccion_pueblo",
+      "tributarios": 150,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "san pablo de yenrizqué (?)",
+      "category": "reduccion_pueblo",
+      "tributarios": 265,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "san pedro de quino ca",
+      "category": "reduccion_pueblo",
+      "tributarios": 218,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "guamiquito",
+      "category": "reduccion_pueblo",
+      "tributarios": 266,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": [
+        {
+          "name": "Encomienda de villacastín",
+          "category": "encomienda_subdivision",
+          "tributarios": 205,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de antonio de quiñones",
+          "category": "encomienda_subdivision",
+          "tributarios": 26,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "la concención de nuestra señora délos quemarca",
+      "category": "reduccion_pueblo",
+      "tributarios": 490,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "santo Thomásdelos hilata",
+      "category": "reduccion_pueblo",
+      "tributarios": 432,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "los reyes de omancha",
+      "category": "reduccion_pueblo",
+      "tributarios": 200,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "la candelaria délos chumbebilcas",
+      "category": "reduccion_pueblo",
+      "tributarios": 245,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "san Sebastián de ocoroma",
+      "category": "reduccion_pueblo",
+      "tributarios": 610,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "de la asunción de bibille",
+      "category": "reduccion_pueblo",
+      "tributarios": 201,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "santiago de pomatambo",
+      "category": "reduccion_pueblo",
+      "tributarios": 533,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "de san juan de pomatambo === PAGE 8 === DOCUMENTOS DEL VIRREY TOLEDO 339",
+      "category": "reduccion_pueblo",
+      "tributarios": 52,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "san pedro de pomatambo",
+      "category": "reduccion_pueblo",
+      "tributarios": 442,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "san martín de pomatambo",
+      "category": "reduccion_pueblo",
+      "tributarios": 388,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "chipalca",
+      "category": "reduccion_pueblo",
+      "tributarios": 80,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "san francisco de yachanquillo",
+      "category": "reduccion_pueblo",
+      "tributarios": 763,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": [
+        {
+          "name": "Encomienda de vaca de castro",
+          "category": "encomienda_subdivision",
+          "tributarios": 114,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de antonio de llanos",
+          "category": "encomienda_subdivision",
+          "tributarios": 169,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de martín de meneses",
+          "category": "encomienda_subdivision",
+          "tributarios": 50,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "san juan de achamarca",
+      "category": "reduccion_pueblo",
+      "tributarios": 300,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": [
+        {
+          "name": "Encomienda de antonio de llanos",
+          "category": "encomienda_subdivision",
+          "tributarios": 219,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de vaca de castro",
+          "category": "encomienda_subdivision",
+          "tributarios": 81,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "san antón de chuas",
+      "category": "reduccion_pueblo",
+      "tributarios": 207,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": [
+        {
+          "name": "Encomienda de doña paula de silba",
+          "category": "encomienda_subdivision",
+          "tributarios": 181,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de pedro vásquez",
+          "category": "encomienda_subdivision",
+          "tributarios": 25,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "la villa de chinchón de achanbí",
+      "category": "reduccion_pueblo",
+      "tributarios": 437,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": [
+        {
+          "name": "Encomienda de baca de castro",
+          "category": "encomienda_subdivision",
+          "tributarios": 375,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de martín de meneses",
+          "category": "encomienda_subdivision",
+          "tributarios": 38,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de mansio sierra",
+          "category": "encomienda_subdivision",
+          "tributarios": 24,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "nuestra señora de yngaropampa",
+      "category": "reduccion_pueblo",
+      "tributarios": 335,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "santa cruz de hontiveros de 18 pueblos que son churca guatapa cupi cunichu vinche puicacalla ayrambo rumani achurca zonso ticnay zariaga marcaguaci ayaguaciro quiorca yar (inteligible)",
+      "category": "reduccion_pueblo",
+      "tributarios": 806,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "san salvador de guainacota",
+      "category": "reduccion_pueblo",
+      "tributarios": 700,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": [
+        {
+          "name": "Encomienda de doña paula de sylba",
+          "category": "encomienda_subdivision",
+          "tributarios": 63,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de mansyo syerra",
+          "category": "encomienda_subdivision",
+          "tributarios": 68,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "san luis de pampa",
+      "category": "reduccion_pueblo",
+      "tributarios": 500,
+      "total_pop": null,
+      "pre_reduccion_pueblos_count": null,
+      "tribute_items": {},
+      "sub_units": [
+        {
+          "name": "Encomienda de doña paula de sylba",
+          "category": "encomienda_subdivision",
+          "tributarios": 472,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de mansio sierra",
+          "category": "encomienda_subdivision",
+          "tributarios": 23,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ]
+    }
+  ],
+  "grand_totals": {
+    "pueblos": 26,
+    "tributarios_sum": 9466,
+    "pueblos_with_encomendero_sub_units": 8,
+    "exact_encomendero_sum_splits": 2
+  }
+}

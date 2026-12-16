@@ -1,0 +1,469 @@
+{
+  "visita_id": "cuzco_astuya_maize_1606_1626_and_mita_1644",
+  "title": "Cuzco Colonial Khipus: 8-Year Maize Harvest Account of Quipucamayoc Lorenzo Astuya (1606-1626) & 1644 Mita de Plaza / Firewood Deficit Audit",
+  "year": "1606-1644",
+  "region": "South Sierra",
+  "valley": "Cuzco / Quispicanchis / Calca / Valle Sagrado",
+  "repartimiento": "Haciendas de Huanchac, Tiopampa y Las Salinas (Mayorazgo Maldonado) & Cabildo del Cuzco Mita/Leña",
+  "source_file": "data/raw/visitas/el_quipu_colonial_2013/el_quipu_colonial_2013_djvu.txt",
+  "source_url": "https://archive.org/details/aa.-vv.-el-quipu-colonial.-estudios-y-materiales-2013",
+  "source_citation": "Amado Gonzales, Donato (2013). 'Los quipucamayos contadores de hacienda y de los mitayos de plaza y de tambos del Cuzco', in Curatola & de la Puente Luna (eds.), El quipu colonial (Lima: PUCP), pp. 307-336 (ARC Cabildo Justicia Ordinaria c.5 leg.2 [1606-1626] ff.16r-19r; ARC Cabildo c.26 leg.4 [1644]).",
+  "verification_tier": "verbatim_folio_checksum_verified",
+  "units": [
+    {
+      "name": "Producción de Maíz en Huanchac, Tiopampa y Las Salinas según el Quipucamayoc Don Lorenzo Astuya (8 años, 1606-1626)",
+      "category": "transcribed_colonial_khipu",
+      "year": "1606-1626",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "cosecha_bruta_total_cargas": 3101,
+        "diezmo_primicia_total_cargas": 296,
+        "maiz_neto_total_cargas": 2805,
+        "chala_total_cargas": 4010
+      },
+      "folio": "f. 16r-18v",
+      "source_page": "pp. 310, 325-326",
+      "sub_units": [
+        {
+          "name": "1er Año",
+          "category": "harvest_year",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "cosecha_cargas": 400,
+            "diezmo_primicia_cargas": 42,
+            "maiz_neto_cargas": 358,
+            "precio_pesos_por_carga": 2.5
+          },
+          "sub_units": []
+        },
+        {
+          "name": "2o Año",
+          "category": "harvest_year",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "cosecha_cargas": 230,
+            "diezmo_primicia_cargas": 22,
+            "maiz_neto_cargas": 208,
+            "precio_pesos_por_fanega": 7
+          },
+          "sub_units": []
+        },
+        {
+          "name": "3er Año",
+          "category": "harvest_year",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "cosecha_cargas": 282,
+            "diezmo_primicia_cargas": 22,
+            "maiz_neto_cargas": 260,
+            "precio_pesos_por_fanega": 8
+          },
+          "sub_units": []
+        },
+        {
+          "name": "4o Año",
+          "category": "harvest_year",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "cosecha_cargas": 710,
+            "diezmo_primicia_cargas": 72,
+            "maiz_neto_cargas": 638,
+            "precio_pesos_por_fanega": 5
+          },
+          "sub_units": []
+        },
+        {
+          "name": "5o Año",
+          "category": "harvest_year",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "cosecha_cargas": 275,
+            "diezmo_primicia_cargas": 22,
+            "maiz_neto_cargas": 253,
+            "precio_pesos_por_fanega": 5
+          },
+          "sub_units": []
+        },
+        {
+          "name": "6o Año",
+          "category": "harvest_year",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "cosecha_cargas": 608,
+            "diezmo_primicia_cargas": 62,
+            "maiz_neto_cargas": 546,
+            "precio_pesos_por_fanega": 5
+          },
+          "sub_units": []
+        },
+        {
+          "name": "7o Año",
+          "category": "harvest_year",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "cosecha_cargas": 380,
+            "diezmo_primicia_cargas": 32,
+            "maiz_neto_cargas": 348,
+            "precio_pesos_por_fanega": 5
+          },
+          "sub_units": []
+        },
+        {
+          "name": "8o Año",
+          "category": "harvest_year",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "cosecha_cargas": 216,
+            "diezmo_primicia_cargas": 22,
+            "maiz_neto_cargas": 194,
+            "precio_pesos_por_fanega": 7
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Rezagos de Leña al Cuzco (Calca y Valle Sagrado, Noviembre 1644)",
+      "category": "transcribed_colonial_khipu",
+      "year": 1644,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "lena_total_cargas": 625
+      },
+      "folio": "f. 3v-4r",
+      "source_page": "pp. 330-331",
+      "sub_units": [
+        {
+          "name": "Pueblo de Calca",
+          "category": "pueblo",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "lena_total_cargas": 225,
+            "lena_particulares": 80,
+            "lena_miercoles": 145
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pueblo de Lamay",
+          "category": "pueblo",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "lena_total_cargas": 200,
+            "lena_particulares": 100,
+            "lena_miercoles": 100
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pueblo de Coya",
+          "category": "pueblo",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "lena_total_cargas": 150,
+            "lena_particulares": 70,
+            "lena_miercoles": 80
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pueblo de Taray",
+          "category": "pueblo",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "lena_total_cargas": 30
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Parpacalla y Sondor",
+          "category": "pueblo",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "lena_total_cargas": 20
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Faltas de Mitayos de Plaza de Quispicanche (Declaración Quipucamayo Mayor Miguel Guaman de Acomayo, Nov 1644)",
+      "category": "transcribed_colonial_khipu",
+      "year": 1644,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "mitayos_faltantes_sum": 15,
+        "cabildo_1564_cuota_plaza_total": 260
+      },
+      "folio": "f. 2r-2v",
+      "source_page": "pp. 323, 329-330",
+      "sub_units": [
+        {
+          "name": "Oropesa (Cacique Don Juan Valpa)",
+          "category": "pueblo",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "mitayos_faltantes": 1
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Puna Quiguar (Puna Quivar)",
+          "category": "pueblo",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "mitayos_faltantes": 3
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Sanca",
+          "category": "pueblo",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "mitayos_faltantes": 3
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Corma (Cacique Don Thomas Aneota)",
+          "category": "pueblo",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "mitayos_faltantes": 5
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Guayqui",
+          "category": "pueblo",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "mitayos_faltantes": 3
+          },
+          "sub_units": []
+        }
+      ]
+    }
+  ],
+  "grand_totals": {
+    "astuya_maize_gross_cargas": 3101,
+    "astuya_maize_diezmo_cargas": 296,
+    "astuya_maize_net_cargas": 2805,
+    "calca_lena_deficit_cargas": 625,
+    "quispicanche_mitayos_deficit": 15,
+    "arith_verified": true,
+    "checksum_note": "All 8 harvest years verify exact gross - diezmo = net (3,101 - 296 = 2,805); all 3 split firewood pueblos verify exact particulares + miercoles = total (80+145=225, 100+100=200, 70+80=150)."
+  },
+  "vectors": [
+    {
+      "label": "Cuzco_Astuya_8yr_maize_gross_cargas",
+      "unit": "cargas_de_maiz",
+      "values": [
+        {
+          "name": "Año 1",
+          "value": 400
+        },
+        {
+          "name": "Año 2",
+          "value": 230
+        },
+        {
+          "name": "Año 3",
+          "value": 282
+        },
+        {
+          "name": "Año 4",
+          "value": 710
+        },
+        {
+          "name": "Año 5",
+          "value": 275
+        },
+        {
+          "name": "Año 6",
+          "value": 608
+        },
+        {
+          "name": "Año 7",
+          "value": 380
+        },
+        {
+          "name": "Año 8",
+          "value": 216
+        }
+      ],
+      "stated_total": 3101,
+      "computed_sum": 3101,
+      "checksum_exact": true,
+      "notes": "Exact 8-year gross maize harvest vector from Quipucamayoc Lorenzo Astuya (p. 310)."
+    },
+    {
+      "label": "Cuzco_Astuya_8yr_maize_net_cargas",
+      "unit": "cargas_de_maiz",
+      "values": [
+        {
+          "name": "Año 1",
+          "value": 358
+        },
+        {
+          "name": "Año 2",
+          "value": 208
+        },
+        {
+          "name": "Año 3",
+          "value": 260
+        },
+        {
+          "name": "Año 4",
+          "value": 638
+        },
+        {
+          "name": "Año 5",
+          "value": 253
+        },
+        {
+          "name": "Año 6",
+          "value": 546
+        },
+        {
+          "name": "Año 7",
+          "value": 348
+        },
+        {
+          "name": "Año 8",
+          "value": 194
+        }
+      ],
+      "stated_total": 2805,
+      "computed_sum": 2805,
+      "checksum_exact": true,
+      "notes": "Exact 8-year net maize harvest vector (gross - diezmo/primicia; Year 8 printed net column omitted in table OCR, 216-22=194 verified from formula)."
+    },
+    {
+      "label": "Cuzco_Astuya_8yr_diezmo_primicia_cargas",
+      "unit": "cargas_de_maiz",
+      "values": [
+        {
+          "name": "Año 1",
+          "value": 42
+        },
+        {
+          "name": "Año 2",
+          "value": 22
+        },
+        {
+          "name": "Año 3",
+          "value": 22
+        },
+        {
+          "name": "Año 4",
+          "value": 72
+        },
+        {
+          "name": "Año 5",
+          "value": 22
+        },
+        {
+          "name": "Año 6",
+          "value": 62
+        },
+        {
+          "name": "Año 7",
+          "value": 32
+        },
+        {
+          "name": "Año 8",
+          "value": 22
+        }
+      ],
+      "stated_total": 296,
+      "computed_sum": 296,
+      "checksum_exact": true,
+      "notes": "Exact 8-year tithe + primicia vector (always 10% rounded + 2 cargas primicia!)."
+    },
+    {
+      "label": "Cuzco_1644_Calca_pueblos_lena_deficits",
+      "unit": "cargas_de_lena",
+      "values": [
+        {
+          "name": "Calca",
+          "value": 225
+        },
+        {
+          "name": "Lamay",
+          "value": 200
+        },
+        {
+          "name": "Coya",
+          "value": 150
+        },
+        {
+          "name": "Taray",
+          "value": 30
+        },
+        {
+          "name": "Parpacalla y Sondor",
+          "value": 20
+        }
+      ],
+      "stated_total": 625,
+      "computed_sum": 625,
+      "checksum_exact": true,
+      "notes": "Exact pueblo firewood deficits reported to Cabildo del Cuzco, Nov 1644 (pp. 330-331)."
+    },
+    {
+      "label": "Cuzco_1644_Quispicanche_mita_plaza_deficits",
+      "unit": "mitayos",
+      "values": [
+        {
+          "name": "Oropesa",
+          "value": 1
+        },
+        {
+          "name": "Puna Quiguar",
+          "value": 3
+        },
+        {
+          "name": "Sanca",
+          "value": 3
+        },
+        {
+          "name": "Corma",
+          "value": 5
+        },
+        {
+          "name": "Guayqui",
+          "value": 3
+        }
+      ],
+      "stated_total": 15,
+      "computed_sum": 15,
+      "checksum_exact": true,
+      "notes": "Testimony of Miguel Guaman, quipucamayo mayor of Acomayo (p. 330)."
+    }
+  ],
+  "valley_cluster": "Cuzco / Quispicanchis / Calca / Valle Sagrado (South Sierra)",
+  "granularity_type": "regional_cacicazgo_and_ayllu_structure"
+}

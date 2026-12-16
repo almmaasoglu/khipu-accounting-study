@@ -1,0 +1,856 @@
+{
+  "visita_id": "toledo_1575_arequipa",
+  "title": "Tasa de la Visita General de Francisco de Toledo (1570-1575): Provincia de Arequipa",
+  "year": 1575,
+  "region": "South Coast & Sierra",
+  "valley": "Arequipa / Arica / Lluta / Tarapacá / Moquegua / Collaguas / Condesuyos",
+  "repartimiento": "Distrito de la Ciudad de Arequipa (50 repartimientos)",
+  "source_url": "https://archive.org/details/cook-noble-david-ed.-tasa-de-la-visita-general-de-francisco-de-toledo-1975_202011",
+  "source_citation": "Cook, Noble David (ed.) (1975). Tasa de la Visita General de Francisco de Toledo (1570-1575), con estudios de Alejandro Málaga Medina y Thérèse Bouysse-Cassagne. Lima: Universidad Nacional Mayor de San Marcos.",
+  "units": [
+    {
+      "name": "REPARTIMIENTO DE LOS COLLAGUAS DE SU MAJESTAD",
+      "category": "repartimiento",
+      "tributarios": 4026,
+      "viejos": 641,
+      "muchachos": 3966,
+      "mujeres": 8915,
+      "total_pop": 17548,
+      "tribute_items": {
+        "ropa_abasca_piezas": 1220,
+        "carneros_tierra": 295,
+        "trigo_fanegas": 34,
+        "maiz_fanegas": 70,
+        "caciques_exempt": 30
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L37011-L37237"
+    },
+    {
+      "name": "USINAS BE SU MAJESTAD",
+      "category": "repartimiento",
+      "tributarios": 532,
+      "viejos": 164,
+      "muchachos": 568,
+      "mujeres": 1481,
+      "total_pop": 2745,
+      "tribute_items": {
+        "ropa_abasca_piezas": 160,
+        "caciques_exempt": 6
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L37238-L37314"
+    },
+    {
+      "name": "ARONES DE SU MAJESTAD",
+      "category": "repartimiento",
+      "tributarios": 434,
+      "viejos": 109,
+      "muchachos": 409,
+      "mujeres": 1035,
+      "total_pop": 1987,
+      "tribute_items": {
+        "ropa_abasca_piezas": 49,
+        "carneros_tierra": 80
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L37315-L37407"
+    },
+    {
+      "name": "MAGES DE SU MAJESTAD",
+      "category": "repartimiento",
+      "tributarios": 667,
+      "viejos": 15,
+      "muchachos": 98,
+      "mujeres": 289,
+      "total_pop": 566,
+      "tribute_items": {
+        "coca_cestos": 80
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_1069_vs_566",
+      "source_lines": "L37408-L37484"
+    },
+    {
+      "name": "L ARICOLLAGU A",
+      "category": "repartimiento",
+      "tributarios": 1333,
+      "viejos": 245,
+      "muchachos": 1279,
+      "mujeres": 2801,
+      "total_pop": 5658,
+      "tribute_items": {
+        "ropa_abasca_piezas": 1325,
+        "carneros_tierra": 265,
+        "caciques_exempt": 8
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L37485-L37578"
+    },
+    {
+      "name": "CHIMBA DE AREQUIPA",
+      "category": "repartimiento",
+      "tributarios": 159,
+      "viejos": 9,
+      "muchachos": 159,
+      "mujeres": 312,
+      "total_pop": 639,
+      "tribute_items": {
+        "trigo_fanegas": 40,
+        "aves": 136
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L37581-L37669"
+    },
+    {
+      "name": "COLLAGUAS DE ALONSO RODRIGUEZ PICADO",
+      "category": "repartimiento",
+      "tributarios": 1218,
+      "viejos": 193,
+      "muchachos": 1083,
+      "mujeres": 2354,
+      "total_pop": 4848,
+      "tribute_items": {
+        "ropa_abasca_piezas": 1212,
+        "carneros_tierra": 242,
+        "caciques_exempt": 6
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L37670-L37750"
+    },
+    {
+      "name": "COLLAGUAS DEL DICHO ALONSO PICADO EN LA CHIÍÍlBA",
+      "category": "repartimiento",
+      "tributarios": 181,
+      "viejos": 11,
+      "muchachos": 192,
+      "mujeres": 421,
+      "total_pop": 85,
+      "tribute_items": {
+        "tasa_total_pesos": 1029,
+        "trigo_fanegas": 36,
+        "maiz_fanegas": 62
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_805_vs_85",
+      "source_lines": "L37751-L37837"
+    },
+    {
+      "name": "CHIMBA Y VALLE BE TIYAVAYA",
+      "category": "repartimiento",
+      "tributarios": 1059,
+      "viejos": 51,
+      "muchachos": 869,
+      "mujeres": 2243,
+      "total_pop": 4223,
+      "tribute_items": {
+        "trigo_fanegas": 200,
+        "maiz_fanegas": 500,
+        "caciques_exempt": 6
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_4222_vs_4223",
+      "source_lines": "L37838-L37939"
+    },
+    {
+      "name": "INDIOS DE LUIS CORNEJO EN LA CHIMBA DE AREQUIPA",
+      "category": "repartimiento",
+      "tributarios": 442,
+      "viejos": 21,
+      "muchachos": 403,
+      "mujeres": 934,
+      "total_pop": 1807,
+      "tribute_items": {
+        "maiz_fanegas": 165,
+        "aves": 34,
+        "caciques_exempt": 3
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_1800_vs_1807",
+      "source_lines": "L37940-L38028"
+    },
+    {
+      "name": "QUILCA, VITOR,\"SOCAVAYA, PORONGOCHE Y QUISPILLATA [",
+      "category": "repartimiento",
+      "tributarios": 183,
+      "viejos": 24,
+      "muchachos": 242,
+      "mujeres": 209,
+      "total_pop": 658,
+      "tribute_items": {
+        "maiz_fanegas": 40,
+        "caciques_exempt": 2
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L38029-L38188"
+    },
+    {
+      "name": "DE LA CUEVA",
+      "category": "repartimiento",
+      "tributarios": 778,
+      "viejos": 91,
+      "muchachos": 814,
+      "mujeres": 1799,
+      "total_pop": 3482,
+      "tribute_items": {
+        "ropa_abasca_piezas": 200,
+        "trigo_fanegas": 100,
+        "maiz_fanegas": 100,
+        "aves": 176,
+        "caciques_exempt": 8
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L38189-L38311"
+    },
+    {
+      "name": "LA OTRA MITAD DE CAYANA DE FERNANDO DE LA TORRE",
+      "category": "repartimiento",
+      "tributarios": 567,
+      "viejos": 99,
+      "muchachos": 596,
+      "mujeres": 1102,
+      "total_pop": 2364,
+      "tribute_items": {
+        "ropa_abasca_piezas": 95,
+        "trigo_fanegas": 90,
+        "maiz_fanegas": 90,
+        "caciques_exempt": 5
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L38312-L38407"
+    },
+    {
+      "name": "TORRE EN CAMAN",
+      "category": "repartimiento",
+      "tributarios": 25,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": 25,
+      "total_pop": null,
+      "tribute_items": {
+        "pescado_arrobas": 16
+      },
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L38410-L38440"
+    },
+    {
+      "name": "ACHAMARCA",
+      "category": "repartimiento",
+      "tributarios": 385,
+      "viejos": 51,
+      "muchachos": 271,
+      "mujeres": null,
+      "total_pop": 899,
+      "tribute_items": {
+        "trigo_fanegas": 120,
+        "maiz_fanegas": 120
+      },
+      "sub_units": [],
+      "arith_status": "tribs_and_total",
+      "source_lines": "L38441-L38535"
+    },
+    {
+      "name": "CHILFACAS DEL DICHO ANTONIO DE LLANOS",
+      "category": "repartimiento",
+      "tributarios": 269,
+      "viejos": 32,
+      "muchachos": 225,
+      "mujeres": 590,
+      "total_pop": 1116,
+      "tribute_items": {
+        "tasa_total_pesos": 100596,
+        "aves": 104,
+        "caciques_exempt": 3
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L38536-L38609"
+    },
+    {
+      "name": "ARONES DE GERONIMO PACHECO",
+      "category": "repartimiento",
+      "tributarios": 573,
+      "viejos": 124,
+      "muchachos": 529,
+      "mujeres": 1204,
+      "total_pop": null,
+      "tribute_items": {
+        "ropa_abasca_piezas": 60,
+        "carneros_tierra": 80,
+        "aves": 176,
+        "caciques_exempt": 4
+      },
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L38610-L38709"
+    },
+    {
+      "name": "OCAÑA DEL DICHO",
+      "category": "repartimiento",
+      "tributarios": 109,
+      "viejos": 109,
+      "muchachos": 64,
+      "mujeres": 122,
+      "total_pop": 304,
+      "tribute_items": {
+        "tasa_total_pesos": 648,
+        "trigo_fanegas": 40
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_404_vs_304",
+      "source_lines": "L38710-L38782"
+    },
+    {
+      "name": "C0LAN1 DEL DICHO",
+      "category": "repartimiento",
+      "tributarios": 46,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": 46,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L38783-L38819"
+    },
+    {
+      "name": "OCAÑA DE SU MAJESTAD",
+      "category": "repartimiento",
+      "tributarios": 110,
+      "viejos": 17,
+      "muchachos": 62,
+      "mujeres": 187,
+      "total_pop": 376,
+      "tribute_items": {
+        "tasa_total_pesos": 654,
+        "maiz_fanegas": 80
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L38820-L38853"
+    },
+    {
+      "name": "ANTONIO DE LLANOS",
+      "category": "repartimiento",
+      "tributarios": 101,
+      "viejos": 12,
+      "muchachos": 103,
+      "mujeres": 271,
+      "total_pop": 487,
+      "tribute_items": {
+        "tasa_total_pesos": 550,
+        "maiz_fanegas": 50
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L38893-L38966"
+    },
+    {
+      "name": "CHACHAS Y UCUCHACHAS",
+      "category": "repartimiento",
+      "tributarios": 507,
+      "viejos": 100,
+      "muchachos": 600,
+      "mujeres": 1223,
+      "total_pop": 2461,
+      "tribute_items": {
+        "ropa_abasca_piezas": 103,
+        "ropa_cumbi_piezas": 20,
+        "carneros_tierra": 100,
+        "trigo_fanegas": 92,
+        "maiz_fanegas": 150,
+        "papas_fanegas": 40,
+        "aves": 300,
+        "caciques_exempt": 5
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_2430_vs_2461",
+      "source_lines": "L38967-L39082"
+    },
+    {
+      "name": "POMFACOLCA",
+      "category": "repartimiento",
+      "tributarios": 810,
+      "viejos": 177,
+      "muchachos": 871,
+      "mujeres": 2149,
+      "total_pop": 4016,
+      "tribute_items": {
+        "ropa_abasca_piezas": 300,
+        "aves": 488,
+        "caciques_exempt": 8
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_4007_vs_4016",
+      "source_lines": "L39083-L39171"
+    },
+    {
+      "name": "MITAD BE CHBQUIEAMBA",
+      "category": "repartimiento",
+      "tributarios": 585,
+      "viejos": 119,
+      "muchachos": 657,
+      "mujeres": 1814,
+      "total_pop": 3175,
+      "tribute_items": {
+        "ropa_abasca_piezas": 40,
+        "trigo_fanegas": 30,
+        "maiz_fanegas": 50,
+        "caciques_exempt": 5
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L39172-L39236"
+    },
+    {
+      "name": "LA OTRA MITAD",
+      "category": "repartimiento",
+      "tributarios": 426,
+      "viejos": 87,
+      "muchachos": 430,
+      "mujeres": 1154,
+      "total_pop": 2098,
+      "tribute_items": {
+        "trigo_fanegas": 20,
+        "maiz_fanegas": 30,
+        "caciques_exempt": 4
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_2097_vs_2098",
+      "source_lines": "L39237-L39370"
+    },
+    {
+      "name": "ANDAGUAYCHICHA",
+      "category": "repartimiento",
+      "tributarios": 547,
+      "viejos": 120,
+      "muchachos": 537,
+      "mujeres": 1178,
+      "total_pop": 2082,
+      "tribute_items": {
+        "ropa_abasca_piezas": 128,
+        "caciques_exempt": 5
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_2382_vs_2082",
+      "source_lines": "L39371-L39462"
+    },
+    {
+      "name": "MACHAGUAY",
+      "category": "repartimiento",
+      "tributarios": 382,
+      "viejos": 62,
+      "muchachos": 170,
+      "mujeres": 600,
+      "total_pop": 1151,
+      "tribute_items": {
+        "trigo_fanegas": 20,
+        "maiz_fanegas": 20,
+        "caciques_exempt": 3
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_1214_vs_1151",
+      "source_lines": "L39463-L39560"
+    },
+    {
+      "name": "VIRAGO",
+      "category": "repartimiento",
+      "tributarios": 558,
+      "viejos": 98,
+      "muchachos": 677,
+      "mujeres": 1288,
+      "total_pop": 2621,
+      "tribute_items": {
+        "ropa_abasca_piezas": 100,
+        "trigo_fanegas": 20,
+        "maiz_fanegas": 20,
+        "aves": 144,
+        "caciques_exempt": 5
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L39561-L39673"
+    },
+    {
+      "name": "YUMINAS Y CANCHl'S",
+      "category": "repartimiento",
+      "tributarios": 265,
+      "viejos": null,
+      "muchachos": 60,
+      "mujeres": 142,
+      "total_pop": 265,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "tribs_and_total",
+      "source_lines": "L39674-L39725"
+    },
+    {
+      "name": "TARAPAeA PICA Y LOA Y LOS DEMAS REPARTIMIENTOS QUE FUERON DE LUCAS DE MARTINEZ VEGASO",
+      "category": "repartimiento",
+      "tributarios": 761,
+      "viejos": 195,
+      "muchachos": 1004,
+      "mujeres": 1973,
+      "total_pop": 3933,
+      "tribute_items": {
+        "tasa_total_pesos": 3780,
+        "trigo_fanegas": 30,
+        "maiz_fanegas": 64,
+        "aves": 656,
+        "pescado_arrobas": 428,
+        "caciques_exempt": 6
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L39726-L40078"
+    },
+    {
+      "name": "CARUMAS DE HERNAN BUENO",
+      "category": "repartimiento",
+      "tributarios": 216,
+      "viejos": 59,
+      "muchachos": 229,
+      "mujeres": 617,
+      "total_pop": 1121,
+      "tribute_items": {
+        "trigo_fanegas": 40,
+        "maiz_fanegas": 20,
+        "caciques_exempt": 2
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L40079-L40163"
+    },
+    {
+      "name": "TACNA",
+      "category": "repartimiento",
+      "tributarios": 660,
+      "viejos": 134,
+      "muchachos": 683,
+      "mujeres": 1372,
+      "total_pop": 2849,
+      "tribute_items": {
+        "trigo_fanegas": 160,
+        "maiz_fanegas": 100,
+        "aves": 178,
+        "pescado_arrobas": 80,
+        "caciques_exempt": 4
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L40164-L40257"
+    },
+    {
+      "name": "CUQUIVAYA Y CÜLANI DEL DICHO PEDRO PIZARRO",
+      "category": "repartimiento",
+      "tributarios": 90,
+      "viejos": 8,
+      "muchachos": 87,
+      "mujeres": 224,
+      "total_pop": 409,
+      "tribute_items": {
+        "tasa_total_pesos": 396,
+        "maiz_fanegas": 60
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L40258-L40325"
+    },
+    {
+      "name": "HILA VAYA",
+      "category": "repartimiento",
+      "tributarios": 299,
+      "viejos": 72,
+      "muchachos": 342,
+      "mujeres": 755,
+      "total_pop": 1468,
+      "tribute_items": {
+        "trigo_fanegas": 80,
+        "maiz_fanegas": 60,
+        "aves": 120,
+        "caciques_exempt": 4
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L40326-L40413"
+    },
+    {
+      "name": "FOCOSI",
+      "category": "repartimiento",
+      "tributarios": 440,
+      "viejos": 134,
+      "muchachos": 500,
+      "mujeres": 1179,
+      "total_pop": 2257,
+      "tribute_items": {
+        "trigo_fanegas": 460,
+        "maiz_fanegas": 419,
+        "aves": 240,
+        "caciques_exempt": 4
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_2253_vs_2257",
+      "source_lines": "L40414-L40506"
+    },
+    {
+      "name": "CHULE",
+      "category": "repartimiento",
+      "tributarios": 60,
+      "viejos": 9,
+      "muchachos": 26,
+      "mujeres": 60,
+      "total_pop": null,
+      "tribute_items": {
+        "pescado_arrobas": 24
+      },
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L40507-L40550"
+    },
+    {
+      "name": "FU QUIMAS Y ARAVAYA Y'LOS DEMAS REPARTIMIENTOS DE DIEGO DE FORRES",
+      "category": "repartimiento",
+      "tributarios": 125,
+      "viejos": 40,
+      "muchachos": 131,
+      "mujeres": 346,
+      "total_pop": 642,
+      "tribute_items": {
+        "trigo_fanegas": 168,
+        "maiz_fanegas": 181,
+        "aves": 100
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L40551-L40874"
+    },
+    {
+      "name": "CHIGUATA",
+      "category": "repartimiento",
+      "tributarios": 113,
+      "viejos": 18,
+      "muchachos": 124,
+      "mujeres": 267,
+      "total_pop": 532,
+      "tribute_items": {
+        "trigo_fanegas": 444,
+        "maiz_fanegas": 49
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_522_vs_532",
+      "source_lines": "L40875-L40957"
+    },
+    {
+      "name": "PAUCARPATA",
+      "category": "repartimiento",
+      "tributarios": 127,
+      "viejos": 23,
+      "muchachos": 168,
+      "mujeres": 233,
+      "total_pop": 551,
+      "tribute_items": {
+        "tasa_total_pesos": 594,
+        "trigo_fanegas": 100,
+        "maiz_fanegas": 80,
+        "aves": 170,
+        "caciques_exempt": 2
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L40958-L41044"
+    },
+    {
+      "name": "GMATE",
+      "category": "repartimiento",
+      "tributarios": 100,
+      "viejos": 26,
+      "muchachos": 102,
+      "mujeres": 287,
+      "total_pop": 543,
+      "tribute_items": {
+        "trigo_fanegas": 200,
+        "maiz_fanegas": 100
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_515_vs_543",
+      "source_lines": "L41045-L41115"
+    },
+    {
+      "name": "QUIMISTACA",
+      "category": "repartimiento",
+      "tributarios": 206,
+      "viejos": 48,
+      "muchachos": 227,
+      "mujeres": 483,
+      "total_pop": 964,
+      "tribute_items": {
+        "tasa_total_pesos": 1122,
+        "trigo_fanegas": 38,
+        "maiz_fanegas": 60,
+        "caciques_exempt": 2
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L41116-L41201"
+    },
+    {
+      "name": "CHEQUE",
+      "category": "repartimiento",
+      "tributarios": 16,
+      "viejos": 3,
+      "muchachos": 7,
+      "mujeres": 33,
+      "total_pop": 69,
+      "tribute_items": {
+        "trigo_fanegas": 6,
+        "maiz_fanegas": 12
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_59_vs_69",
+      "source_lines": "L41202-L41241"
+    },
+    {
+      "name": "COCHUNA, SOCAVAYA Y PORONGOCHE",
+      "category": "repartimiento",
+      "tributarios": 73,
+      "viejos": 14,
+      "muchachos": 62,
+      "mujeres": 195,
+      "total_pop": 343,
+      "tribute_items": {
+        "trigo_fanegas": 80,
+        "maiz_fanegas": 129
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_344_vs_343",
+      "source_lines": "L41242-L41366"
+    },
+    {
+      "name": "CMARACAT©",
+      "category": "repartimiento",
+      "tributarios": 245,
+      "viejos": 44,
+      "muchachos": 247,
+      "mujeres": 442,
+      "total_pop": 978,
+      "tribute_items": {
+        "tasa_total_pesos": 1215,
+        "trigo_fanegas": 200,
+        "maiz_fanegas": 200
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L41367-L41453"
+    },
+    {
+      "name": "DE BUITRON",
+      "category": "repartimiento",
+      "tributarios": 139,
+      "viejos": 13,
+      "muchachos": 32,
+      "mujeres": 150,
+      "total_pop": 334,
+      "tribute_items": {
+        "trigo_fanegas": 30,
+        "maiz_fanegas": 30,
+        "coca_cestos": 3,
+        "pescado_arrobas": 9,
+        "caciques_exempt": 1
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L41456-L41571"
+    },
+    {
+      "name": "CARAVELI Y ATICO Y MOLLEGUACA",
+      "category": "repartimiento",
+      "tributarios": 417,
+      "viejos": 63,
+      "muchachos": 927,
+      "mujeres": 840,
+      "total_pop": 2247,
+      "tribute_items": {
+        "trigo_fanegas": 150,
+        "maiz_fanegas": 150
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L41572-L41687"
+    },
+    {
+      "name": "HACABI",
+      "category": "repartimiento",
+      "tributarios": 625,
+      "viejos": 93,
+      "muchachos": 482,
+      "mujeres": 1204,
+      "total_pop": 2404,
+      "tribute_items": {
+        "trigo_fanegas": 44,
+        "caciques_exempt": 6
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L41688-L41782"
+    },
+    {
+      "name": "ATIQUIPA",
+      "category": "repartimiento",
+      "tributarios": null,
+      "viejos": 20,
+      "muchachos": 103,
+      "mujeres": 321,
+      "total_pop": 649,
+      "tribute_items": {
+        "caciques_exempt": 2
+      },
+      "sub_units": [],
+      "arith_status": "incomplete",
+      "source_lines": "L41783-L41839"
+    },
+    {
+      "name": "MITÍSIMAS DE DA NASGA DE LA ENCOMIENDA • DE ALONSO GUTIERREZ",
+      "category": "repartimiento",
+      "tributarios": 21,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": null,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L41840-L41895"
+    },
+    {
+      "name": "YANACONAS DE AREQUIPA",
+      "category": "repartimiento",
+      "tributarios": 514,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": null,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L41896-L42010"
+    }
+  ],
+  "grand_totals": {
+    "repartimientos_extracted": 50,
+    "exact_4cat_sum_verified": 26,
+    "repartimientos_with_sub_units": 0,
+    "repartimientos_with_tribute_items": 46,
+    "tributarios_sum": 22524,
+    "total_pop_sum": 89954
+  }
+}

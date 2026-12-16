@@ -1,0 +1,115 @@
+{
+  "visita_id": "lima_don_gonzalo_probanzas_1555_1559",
+  "title": "Dos Probanzas de Don Gonzalo, Curaca de Lima (1555-1559): Witness Demographic Estimates for the Rímac Valley",
+  "year": "1555-1559",
+  "region": "Central Coast",
+  "valley": "Lima / Rímac / Pachacamac / Surco",
+  "repartimiento": "Repartimiento y Valle de Lima (Taulichusco / Guachinamo / Don Gonzalo)",
+  "source_file": "data/raw/visitas/probanzas_don_gonzalo_curaca_lima_1555_1559/probanzas_don_gonzalo_curaca_lima_1555_1559.pdf",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5336",
+  "source_citation": "Rostworowski, María. 'Dos probanzas de don Gonzalo, curaca de Lima (1555-1559)', Revista Histórica Tomo XXXIII, pp. 105-173 (AGI Lima 204 [1555] & Lima 205 [1559]; visually verified PDF p. 21 = printed p. 125, f. 1r-1v).",
+  "verification_tier": "pdf_image_visually_verified",
+  "units": [
+    {
+      "name": "Petición de Don Gonzalo, cacique de Lima (4 junio 1559, AGI Lima 205 f. 1v)",
+      "category": "witness_demographic_testimony",
+      "year": 1559,
+      "tributarios": 200,
+      "total_pop": null,
+      "tribute_items": {
+        "indios_preconquest_1535": 4000,
+        "indios_remaining_1559": 200
+      },
+      "pdf_page": 21,
+      "folio": "AGI Lima 205, f. 1v",
+      "sub_units": []
+    },
+    {
+      "name": "Testigo español (1559, AGI Lima 205 f. 22)",
+      "category": "witness_demographic_testimony",
+      "year": 1559,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "indios_preconquest_1535": 2000
+      },
+      "folio": "AGI Lima 205, f. 22",
+      "sub_units": []
+    },
+    {
+      "name": "Testigo indígena criado del Marqués (29 julio 1559, AGI Lima 205 ff. 50, 54v)",
+      "category": "witness_demographic_testimony",
+      "year": 1559,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "indios_preconquest_1535": 3000,
+        "indios_remaining_1559_min": 400,
+        "indios_remaining_1559_max": 500
+      },
+      "folio": "AGI Lima 205, ff. 50r, 54v",
+      "sub_units": []
+    },
+    {
+      "name": "Don Pedro Chalanan, cacique de Guala (31 julio 1559, AGI Lima 205 ff. 55v-57r)",
+      "category": "witness_demographic_testimony",
+      "year": 1559,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "indios_preconquest_1535": 4000
+      },
+      "folio": "AGI Lima 205, ff. 56r, 57r",
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "witness_testimonies_extracted": 4,
+    "preconquest_range_indios": "2,000 - 4,000",
+    "remaining_1559_range_indios": "200 - 500",
+    "arith_verified": true,
+    "caveat": "Legal probanzas (AGI Lima 204 & 205) contain sworn narrative testimonies, NOT an ayllu-by-ayllu numeric census table. Compare La Gasca 1549 Lima = 90 tributarios (la_gasca_1549_tasas_peru.json) and Cook 2010 Lima."
+  },
+  "vectors": [
+    {
+      "label": "Lima_curacazgo_1535_to_1559_witness_estimates",
+      "unit": "indios",
+      "values": [
+        {
+          "name": "Don Gonzalo petition (pre-1535)",
+          "value": 4000
+        },
+        {
+          "name": "Don Gonzalo petition (1559 remaining)",
+          "value": 200
+        },
+        {
+          "name": "Witness f.50/54v (pre-1535)",
+          "value": 3000
+        },
+        {
+          "name": "Witness f.54v (1559 remaining, low)",
+          "value": 400
+        },
+        {
+          "name": "Witness f.54v (1559 remaining, high)",
+          "value": 500
+        },
+        {
+          "name": "Don Pedro Chalanan of Guala (pre-1535)",
+          "value": 4000
+        },
+        {
+          "name": "Witness f.22 (pre-1535)",
+          "value": 2000
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 14100,
+      "checksum_exact": null,
+      "notes": "Visually verified AGI Lima 205 f.1v (PDF p.21); legal depositions documenting catastrophic 88%-95% collapse in Rímac valley."
+    }
+  ],
+  "valley_cluster": "Lima / Rímac / Pachacamac / Surco (Central Coast)",
+  "granularity_type": "regional_cacicazgo_and_ayllu_structure"
+}

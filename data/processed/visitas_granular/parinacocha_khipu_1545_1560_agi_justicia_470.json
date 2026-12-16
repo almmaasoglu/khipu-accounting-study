@@ -1,0 +1,167 @@
+{
+  "visita_id": "parinacocha_khipu_1545_1560_agi_justicia_470",
+  "title": "El quipu que los indios de Parinacocha presentaron al Licenciado Polo de Ondegardo (Cuzco, 21 Aug 1560; tributos 1545-1550 a Martín de Robles)",
+  "year": 1560,
+  "valley_cluster": "Parinacocha (Highland Headwaters directly above Nazca / Acarí)",
+  "repartimiento": "Parinacocha (parcialidad de Don Juan Chancavilca / Don Francisco Caquillamoca)",
+  "source_url": "https://archive.org/details/aa.-vv.-el-quipu-colonial.-estudios-y-materiales-2013",
+  "source_citation": "AGI, Justicia 470 (1559-1563), transcribed by Luis Miguel Glave, 'El quipu que los indios de Parinacocha presentaron al licenciado Polo', in Marco Curatola Petrocchi & José Carlos de la Puente Luna (eds.) (2013), El quipu colonial: estudios y materiales, Lima: Fondo Editorial PUCP, Anexo, pp. 302-306.",
+  "granularity_type": "verbatim_colonial_khipu_transcription",
+  "vectors": [
+    {
+      "label": "parinacocha_khipu_1545_1550_exact_cord_readings",
+      "unit": "mixed_khipu_recorded_items",
+      "values": [
+        {
+          "name": "oro_en_polvo_semanal_pesos",
+          "value": 240,
+          "notes": "240 pesos cada semana en oro en polvo"
+        },
+        {
+          "name": "semanas_por_ano",
+          "value": 52,
+          "notes": "52 semanas"
+        },
+        {
+          "name": "oro_en_polvo_anual_pesos",
+          "value": 12480,
+          "notes": "240 * 52 = 12,480 pesos/año"
+        },
+        {
+          "name": "oro_en_polvo_5_anos_pesos",
+          "value": 62400,
+          "notes": "12,480 * 5 = 62,400 pesos en 5 años"
+        },
+        {
+          "name": "pacos_a_antonio_robles_entrega_1",
+          "value": 40,
+          "notes": "40 pacos viniendo de Lima"
+        },
+        {
+          "name": "pacos_a_antonio_robles_entrega_2",
+          "value": 20,
+          "notes": "más 20 pacos"
+        },
+        {
+          "name": "carneros_llevados_a_lima",
+          "value": 100,
+          "notes": "Don Juan llevó 100 carneros a Lima"
+        },
+        {
+          "name": "carneros_en_pocra_huamanga",
+          "value": 50,
+          "notes": "50 carneros estando Gasca en Pocra"
+        },
+        {
+          "name": "pacos_en_andahuaylas",
+          "value": 50,
+          "notes": "Don Francisco llevó 50 pacos en Andahuaylas"
+        },
+        {
+          "name": "lana_arrobas_a_lima",
+          "value": 8,
+          "notes": "ocho arrobas de lana"
+        },
+        {
+          "name": "costales_a_lima",
+          "value": 8,
+          "notes": "ocho costales"
+        },
+        {
+          "name": "guascas_a_lima",
+          "value": 8,
+          "notes": "ocho guascas"
+        },
+        {
+          "name": "pacos_ovejas_carneros_a_villasana",
+          "value": 292,
+          "notes": "292 pacos y ovejas y carneros para comer"
+        },
+        {
+          "name": "sebo_arrobas",
+          "value": 162,
+          "notes": "162 arrobas de sebo en veces"
+        },
+        {
+          "name": "maiz_fanegas",
+          "value": 8000,
+          "notes": "8,000 fanegas de maíz poco más o menos"
+        },
+        {
+          "name": "aji_cestos",
+          "value": 535,
+          "notes": "535 cestos de ají en veces"
+        },
+        {
+          "name": "sal_arrobas",
+          "value": 800,
+          "notes": "800 arrobas de sal en veces"
+        },
+        {
+          "name": "alpargatas_pares",
+          "value": 1219,
+          "notes": "1,219 pares de alpargatas"
+        },
+        {
+          "name": "cabestros_y_cinchas_piezas",
+          "value": 2931,
+          "notes": "2,931 piezas de cabestros y cinchas para jáquimas y sueltas"
+        },
+        {
+          "name": "ojotas_pares",
+          "value": 8000,
+          "notes": "8,000 pares de ojotas de hombres, mujeres y muchachos"
+        },
+        {
+          "name": "mantas_de_caballo",
+          "value": 40,
+          "notes": "40 mantas de caballo"
+        },
+        {
+          "name": "lonas_mandiles_algodon",
+          "value": 290,
+          "notes": "290 lonas / mantillas de algodón para mandiles de caballos"
+        }
+      ],
+      "stated_total": null
+    },
+    {
+      "label": "parinacocha_khipu_camelid_deliveries",
+      "unit": "camelids",
+      "values": [
+        {
+          "name": "pacos_antonio_robles_1",
+          "value": 40,
+          "notes": "viniendo de Lima"
+        },
+        {
+          "name": "pacos_antonio_robles_2",
+          "value": 20,
+          "notes": "al dicho"
+        },
+        {
+          "name": "carneros_lima",
+          "value": 100,
+          "notes": "Don Juan en Lima"
+        },
+        {
+          "name": "carneros_pocra",
+          "value": 50,
+          "notes": "Pocra junto a Huamanga"
+        },
+        {
+          "name": "pacos_andahuaylas",
+          "value": 50,
+          "notes": "Don Francisco en Andahuaylas"
+        },
+        {
+          "name": "pacos_ovejas_carneros_villasana",
+          "value": 292,
+          "notes": "a Villasana en Parinacocha"
+        }
+      ],
+      "stated_total": 552
+    }
+  ],
+  "raw_notes": "Verbatim Spanish court reading of actual knotted khipus brought to Cuzco on 21 August 1560 by four Parinacocha principales (Don Francisco Ulta, Don Carlos Paco, Chilchilla, Supacalde) on behalf of Don Juan Chancavilca before Licenciado Polo de Ondegardo. Contains extraordinarily high-entropy non-round numbers (292, 162, 535, 1219, 2931, 290). Verified verbatim from El quipu colonial (2013), pp. 303-305."
+}

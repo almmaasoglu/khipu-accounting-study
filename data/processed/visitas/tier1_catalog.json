@@ -1,0 +1,2497 @@
+{
+  "catalog_version": "1.0",
+  "task_id": "KHP-03",
+  "generated_by": "neon-visitas-tier1",
+  "generated_at": "2026-12-15",
+  "canonical_schema": {
+    "top_level_keys": [
+      "visita_id",
+      "title",
+      "year",
+      "region",
+      "valley",
+      "repartimiento",
+      "source_url",
+      "source_citation",
+      "units",
+      "grand_totals"
+    ],
+    "unit_keys": [
+      "name",
+      "category",
+      "tributarios",
+      "total_pop",
+      "tribute_items",
+      "sub_units"
+    ],
+    "optional_unit_keys": [
+      "viejos",
+      "muchachos",
+      "mujeres",
+      "hombres",
+      "year",
+      "primary_year",
+      "archival_source",
+      "arith_status",
+      "reduccion_pueblos",
+      "encomendero"
+    ]
+  },
+  "summary_stats": {
+    "parsed_json_files": 80,
+    "total_top_level_units": 1339,
+    "total_nested_sub_units": 2933,
+    "raw_sources_downloaded": 18,
+    "okr_top15_provenance_coverage": "15 / 15 (100% of astra-okr revised top 15 priority provenances covered by >=2 independent datasets)",
+    "schema_validation_errors": 0
+  },
+  "okr_top15_provenance_map": {
+    "1_Pachacamac": [
+      "vazquez_espinosa_1629_cercado_lima.json",
+      "cook_2010_corregimientos/cook_2010_el_cercado_de_lima.json",
+      "miranda_1583_all_peru.json"
+    ],
+    "2_Ica": [
+      "vazquez_espinosa_1629_valle_ica.json",
+      "cook_2010_corregimientos/cook_2010_ica.json",
+      "miranda_1583_all_peru.json"
+    ],
+    "3_Incahuasi_Canete": [
+      "vazquez_espinosa_1629_canete_chincha.json",
+      "cook_2010_corregimientos/cook_2010_canete.json",
+      "la_gasca_1549_tasas_peru.json",
+      "miranda_1583_all_peru.json"
+    ],
+    "4_Leymebamba_Chachapoyas": [
+      "vazquez_espinosa_1629_cajamarquilla_leymebamba.json",
+      "cook_2010_corregimientos/cook_2010_cajamarquilla.json",
+      "chachapoyas_1549_repartimientos_cook.json",
+      "miranda_1583_all_peru.json"
+    ],
+    "5_Huaquerones_Puruchuco": [
+      "vazquez_espinosa_1629_cercado_lima.json",
+      "cook_2010_corregimientos/cook_2010_el_cercado_de_lima.json",
+      "miranda_1583_all_peru.json"
+    ],
+    "6_Nazca": [
+      "vazquez_espinosa_1629_valle_ica.json",
+      "vazquez_espinosa_1629_camana_majes.json",
+      "la_gasca_1549_tasas_peru.json",
+      "cook_2010_corregimientos/cook_2010_ica.json",
+      "acari_1593_demography_cook.json"
+    ],
+    "7_Huacho_Huaura": [
+      "vazquez_espinosa_1629_chancay_huaura.json",
+      "cook_2010_corregimientos/cook_2010_chancay.json",
+      "miranda_1583_all_peru.json"
+    ],
+    "8_Armatambo_Surco": [
+      "vazquez_espinosa_1629_cercado_lima.json",
+      "cook_2010_corregimientos/cook_2010_el_cercado_de_lima.json",
+      "lima_1613_padron_origins_cook.json"
+    ],
+    "9_Lluta_Valley_Arica": [
+      "vazquez_espinosa_1629_arica.json",
+      "cook_2010_corregimientos/cook_2010_arica.json",
+      "toledo_1575_arequipa.json",
+      "miranda_1583_all_peru.json"
+    ],
+    "10_11_Ocucaje_Callango": [
+      "vazquez_espinosa_1629_valle_ica.json",
+      "cook_2010_corregimientos/cook_2010_ica.json",
+      "miranda_1583_all_peru.json"
+    ],
+    "12_14_Paracas_Pisco": [
+      "vazquez_espinosa_1629_valle_ica.json",
+      "cook_2010_corregimientos/cook_2010_ica.json",
+      "miranda_1583_all_peru.json"
+    ],
+    "13_15_Huaca_Perez_Chuquitanta": [
+      "vazquez_espinosa_1629_cercado_lima.json",
+      "cook_2010_corregimientos/cook_2010_el_cercado_de_lima.json",
+      "vazquez_espinosa_1629_canta.json",
+      "miranda_1583_all_peru.json"
+    ],
+    "Santa_Calibration": [
+      "vazquez_espinosa_1629_santa.json",
+      "cook_2010_corregimientos/cook_2010_santa.json",
+      "miranda_1583_all_peru.json"
+    ]
+  },
+  "parsed_datasets": [
+    {
+      "visita_id": "acari_1593_cook_c38",
+      "file": "acari_1593_demography_cook.json",
+      "title": "Visita de Acarí (1593 — Age/Sex Cohort Census, Cook 2010 Cuadro 38)",
+      "year": 1593,
+      "region": "South Coast",
+      "valley": "Acarí Valley",
+      "unit_count": 10,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Nazca"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620. Lima: Fondo Editorial PUCP (extracted directly from born-digital PDF tables). Cuadro 38, p. 226.",
+      "grand_totals": {
+        "hombres": 527,
+        "mujeres": 571,
+        "total_pop": 1098,
+        "arith_verified": true
+      }
+    },
+    {
+      "visita_id": "angaraes_1550_tasa",
+      "file": "angaraes_1550_tasa_khipu.json",
+      "title": "Tasa de la Encomienda de los Angaraes (10 de marzo de 1550 — El Quipu Colonial Cuadro 1)",
+      "year": 1550,
+      "region": "Central Sierra",
+      "valley": "Angaraes / Huancavelica / Huamanga",
+      "unit_count": 1,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "manual_arithmetic_checksum_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/aa.-vv.-el-quipu-colonial.-estudios-y-materiales-2013",
+      "source_citation": "Medelius, Mónica (2013), in Curatola & de la Puente Luna (eds.), El quipu colonial: Estudios y materiales (Lima: PUCP), Cuadro 1, p. 248.",
+      "grand_totals": {
+        "tribute_item_categories": 15
+      }
+    },
+    {
+      "visita_id": "capachica_1575_tasa_detailed",
+      "file": "capachica_1575_tasa_detailed.json",
+      "title": "La Tasa Toledana de Capachica (1575): Dual Aymara / Uru Demographics, Tribute & Curaca Hierarchy",
+      "year": 1575,
+      "region": "Altiplano / Collao",
+      "valley": "Capachica / Lake Titicaca / Amantaní",
+      "unit_count": 2,
+      "nested_sub_unit_count": 6,
+      "verification_tier": "manual_arithmetic_checksum_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5359",
+      "source_citation": "Rostworowski, María (ed.), 'La tasa toledana de Capachica de 1575 [Incluye apéndice documental]', Revista Histórica Tomo XXXV, ff. 267r-274v (Visita by Diego de Barrantes Perero).",
+      "grand_totals": {
+        "tributarios": 1303,
+        "viejos": 245,
+        "muchachos": 1038,
+        "mujeres": 2774,
+        "total_pop": 5360,
+        "manuscript_stated_total_pop": 5370,
+        "pre_reduccion_pueblos_count": 70,
+        "tribute_items": {
+          "plata_pesos_total": 5380.5,
+          "ropa_abasca_piezas_total": 600,
+          "chuno_fanegas_total": 116
+        },
+        "arith_verified": true
+      }
+    },
+    {
+      "visita_id": "chachapoyas_1549_cook_c44",
+      "file": "chachapoyas_1549_repartimientos_cook.json",
+      "title": "Relación de los Repartimientos de Chachapoyas (c. 1549, Cook 2010 Cuadro 44)",
+      "year": 1549,
+      "region": "Northeast (Chachapoyas)",
+      "valley": "Chachapoyas / Leymebamba / Bagua / Pacllas",
+      "unit_count": 34,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Leymebamba / Chachapoyas"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620. Lima: Fondo Editorial PUCP (extracted directly from born-digital PDF tables). Cuadro 44, p. 254 (PDF p. 255).",
+      "grand_totals": {
+        "repartimientos": 34,
+        "tributarios": 17550,
+        "arith_verified": true
+      }
+    },
+    {
+      "visita_id": "collaguas_1591_urinsaya",
+      "file": "collaguas_1591_urinsaya_demography_cook.json",
+      "title": "Visita de Yanque Collaguas, Parcialidad Urinsaya (1591, Gaspar de Colmenares — Age/Sex Cohorts, Cook 2010 Cuadro 52)",
+      "year": 1591,
+      "region": "South Sierra",
+      "valley": "Colca Valley / Yanque Collaguas",
+      "unit_count": 10,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620. Lima: Fondo Editorial PUCP (extracted directly from born-digital PDF tables). Cuadro 52, p. 295 (PDF p. 296).",
+      "grand_totals": {
+        "hombres_row_sum": 1166,
+        "hombres_printed": 1116,
+        "mujeres": 1072,
+        "total_pop_row_sum": 2238
+      }
+    },
+    {
+      "visita_id": "cook2010_peru_revisita_wave_1590_1618",
+      "file": "cook2010_peru_revisita_wave_1590_1618.json",
+      "title": "All-Peru Colonial Census Snapshot: Late 16th-Early 17th c. Revisitas / Vázquez de Espinosa Wave (1590-1618, Cook 2010)",
+      "year": 1602,
+      "region": "Peru (All 50 Corregimientos: Coast, Sierra & Altiplano)",
+      "valley": "Multi-valley Viceroyalty of Peru",
+      "unit_count": 49,
+      "nested_sub_unit_count": 431,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Pachacamac",
+        "Ica / Ocucaje / Callango",
+        "Incahuasi / Cañete / Lunahuaná / Chincha",
+        "Leymebamba / Chachapoyas",
+        "Huaquerones / Puruchuco / Rímac",
+        "Nazca",
+        "Huacho / Huaura / Chancay",
+        "Armatambo / Surco",
+        "Lluta Valley / Arica / Tacna / Tarapacá",
+        "Paracas / Pisco",
+        "Huaca Pérez / Chuquitanta / Chillón",
+        "Santa (calibration benchmark)"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "corregimientos": 49,
+        "repartimientos": 431,
+        "tributarios": 150208,
+        "viejos_partial_sum": 45534,
+        "muchachos_partial_sum": 128559,
+        "mujeres_partial_sum": 311679,
+        "total_pop_reporting_sum": 607905
+      }
+    },
+    {
+      "visita_id": "cook2010_peru_toledo_wave_1570_1578",
+      "file": "cook2010_peru_toledo_wave_1570_1578.json",
+      "title": "All-Peru Colonial Census Snapshot: Viceroy Toledo Wave (1570-1578, Cook 2010)",
+      "year": 1575,
+      "region": "Peru (All 50 Corregimientos: Coast, Sierra & Altiplano)",
+      "valley": "Multi-valley Viceroyalty of Peru",
+      "unit_count": 50,
+      "nested_sub_unit_count": 535,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Pachacamac",
+        "Ica / Ocucaje / Callango",
+        "Incahuasi / Cañete / Lunahuaná / Chincha",
+        "Leymebamba / Chachapoyas",
+        "Huaquerones / Puruchuco / Rímac",
+        "Nazca",
+        "Huacho / Huaura / Chancay",
+        "Armatambo / Surco",
+        "Lluta Valley / Arica / Tacna / Tarapacá",
+        "Paracas / Pisco",
+        "Huaca Pérez / Chuquitanta / Chillón",
+        "Santa (calibration benchmark)"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "corregimientos": 50,
+        "repartimientos": 535,
+        "tributarios": 238994,
+        "viejos_partial_sum": 37265,
+        "muchachos_partial_sum": 162219,
+        "mujeres_partial_sum": 405757,
+        "total_pop_reporting_sum": 1147429
+      }
+    },
+    {
+      "visita_id": "cook2010_abancay",
+      "file": "cook_2010_corregimientos/cook_2010_abancay.json",
+      "title": "Colonial Demographic Series for Corregimiento of Abancay (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Abancay",
+      "unit_count": 22,
+      "nested_sub_unit_count": 43,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 22,
+        "observation_count": 43,
+        "toledo_wave_1570_1578_tributarios_sum": 3489,
+        "toledo_wave_1570_1578_total_pop_sum": 19468,
+        "toledo_wave_repartimientos_reporting": 22,
+        "revisita_wave_1590_1618_tributarios_sum": 2009,
+        "revisita_wave_1590_1618_total_pop_sum": 9346,
+        "revisita_wave_repartimientos_reporting": 11
+      }
+    },
+    {
+      "visita_id": "cook2010_andaguaylas",
+      "file": "cook_2010_corregimientos/cook_2010_andaguaylas.json",
+      "title": "Colonial Demographic Series for Corregimiento of Andaguaylas (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Andahuaylas",
+      "unit_count": 6,
+      "nested_sub_unit_count": 20,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 6,
+        "observation_count": 20,
+        "toledo_wave_1570_1578_tributarios_sum": 6836,
+        "toledo_wave_1570_1578_total_pop_sum": 36275,
+        "toledo_wave_repartimientos_reporting": 5,
+        "revisita_wave_1590_1618_tributarios_sum": 3721,
+        "revisita_wave_1590_1618_total_pop_sum": 22090,
+        "revisita_wave_repartimientos_reporting": 6
+      }
+    },
+    {
+      "visita_id": "cook2010_arica",
+      "file": "cook_2010_corregimientos/cook_2010_arica.json",
+      "title": "Colonial Demographic Series for Corregimiento of Arica (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Far South Coast",
+      "valley": "Arica / Lluta / Tarapacá",
+      "unit_count": 5,
+      "nested_sub_unit_count": 11,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Lluta Valley / Arica / Tacna / Tarapacá"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 5,
+        "observation_count": 11,
+        "toledo_wave_1570_1578_tributarios_sum": 2116,
+        "toledo_wave_1570_1578_total_pop_sum": 9870,
+        "toledo_wave_repartimientos_reporting": 5,
+        "revisita_wave_1590_1618_tributarios_sum": 1706,
+        "revisita_wave_1590_1618_total_pop_sum": 6906,
+        "revisita_wave_repartimientos_reporting": 4
+      }
+    },
+    {
+      "visita_id": "cook2010_aymaraes",
+      "file": "cook_2010_corregimientos/cook_2010_aymaraes.json",
+      "title": "Colonial Demographic Series for Corregimiento of Aymaraes (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Aymaraes",
+      "unit_count": 8,
+      "nested_sub_unit_count": 30,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 8,
+        "observation_count": 30,
+        "toledo_wave_1570_1578_tributarios_sum": 8702,
+        "toledo_wave_1570_1578_total_pop_sum": 49416,
+        "toledo_wave_repartimientos_reporting": 8,
+        "revisita_wave_1590_1618_tributarios_sum": 7533,
+        "revisita_wave_1590_1618_total_pop_sum": 11573,
+        "revisita_wave_repartimientos_reporting": 8
+      }
+    },
+    {
+      "visita_id": "cook2010_azangaro",
+      "file": "cook_2010_corregimientos/cook_2010_azangaro.json",
+      "title": "Colonial Demographic Series for Corregimiento of Azángaro (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Azángaro",
+      "unit_count": 11,
+      "nested_sub_unit_count": 15,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 11,
+        "observation_count": 15,
+        "toledo_wave_1570_1578_tributarios_sum": 6283,
+        "toledo_wave_1570_1578_total_pop_sum": 28941,
+        "toledo_wave_repartimientos_reporting": 11,
+        "revisita_wave_1590_1618_tributarios_sum": 2082,
+        "revisita_wave_1590_1618_total_pop_sum": 6692,
+        "revisita_wave_repartimientos_reporting": 2
+      }
+    },
+    {
+      "visita_id": "cook2010_cajamarca",
+      "file": "cook_2010_corregimientos/cook_2010_cajamarca.json",
+      "title": "Colonial Demographic Series for Corregimiento of Cajamarca (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "North Sierra",
+      "valley": "Cajamarca / Huamachuco",
+      "unit_count": 7,
+      "nested_sub_unit_count": 18,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 7,
+        "observation_count": 18,
+        "toledo_wave_1570_1578_tributarios_sum": 7769,
+        "toledo_wave_1570_1578_total_pop_sum": 41743,
+        "toledo_wave_repartimientos_reporting": 7,
+        "revisita_wave_1590_1618_tributarios_sum": 6866,
+        "revisita_wave_1590_1618_total_pop_sum": 34822,
+        "revisita_wave_repartimientos_reporting": 6
+      }
+    },
+    {
+      "visita_id": "cook2010_cajamarquilla",
+      "file": "cook_2010_corregimientos/cook_2010_cajamarquilla.json",
+      "title": "Colonial Demographic Series for Corregimiento of Cajamarquilla (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Northeast",
+      "valley": "Chachapoyas / Leymebamba / Cajamarquilla",
+      "unit_count": 5,
+      "nested_sub_unit_count": 18,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Leymebamba / Chachapoyas"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 5,
+        "observation_count": 18,
+        "toledo_wave_1570_1578_tributarios_sum": 2657,
+        "toledo_wave_1570_1578_total_pop_sum": 13451,
+        "toledo_wave_repartimientos_reporting": 5,
+        "revisita_wave_1590_1618_tributarios_sum": 1387,
+        "revisita_wave_1590_1618_total_pop_sum": 6453,
+        "revisita_wave_repartimientos_reporting": 5
+      }
+    },
+    {
+      "visita_id": "cook2010_cajatambo",
+      "file": "cook_2010_corregimientos/cook_2010_cajatambo.json",
+      "title": "Colonial Demographic Series for Corregimiento of Cajatambo (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central Sierra",
+      "valley": "Cajatambo",
+      "unit_count": 5,
+      "nested_sub_unit_count": 21,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 5,
+        "observation_count": 21,
+        "toledo_wave_1570_1578_tributarios_sum": 6402,
+        "toledo_wave_1570_1578_total_pop_sum": 23450,
+        "toledo_wave_repartimientos_reporting": 5,
+        "revisita_wave_1590_1618_tributarios_sum": 4814,
+        "revisita_wave_1590_1618_total_pop_sum": 24577,
+        "revisita_wave_repartimientos_reporting": 5
+      }
+    },
+    {
+      "visita_id": "cook2010_camana_y_majes",
+      "file": "cook_2010_corregimientos/cook_2010_camana_y_majes.json",
+      "title": "Colonial Demographic Series for Corregimiento of Camaná y Majes (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Coast",
+      "valley": "Camaná / Majes / Acarí",
+      "unit_count": 13,
+      "nested_sub_unit_count": 26,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 13,
+        "observation_count": 26,
+        "toledo_wave_1570_1578_tributarios_sum": 2214,
+        "toledo_wave_1570_1578_total_pop_sum": 7868,
+        "toledo_wave_repartimientos_reporting": 12,
+        "revisita_wave_1590_1618_tributarios_sum": 735,
+        "revisita_wave_1590_1618_total_pop_sum": 2710,
+        "revisita_wave_repartimientos_reporting": 12
+      }
+    },
+    {
+      "visita_id": "cook2010_canas_y_canches",
+      "file": "cook_2010_corregimientos/cook_2010_canas_y_canches.json",
+      "title": "Colonial Demographic Series for Corregimiento of Canas y Canches (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Canas y Canchis",
+      "unit_count": 18,
+      "nested_sub_unit_count": 29,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 18,
+        "observation_count": 29,
+        "toledo_wave_1570_1578_tributarios_sum": 6180,
+        "toledo_wave_1570_1578_total_pop_sum": 35115,
+        "toledo_wave_repartimientos_reporting": 18,
+        "revisita_wave_1590_1618_tributarios_sum": 4923,
+        "revisita_wave_1590_1618_total_pop_sum": 20603,
+        "revisita_wave_repartimientos_reporting": 10
+      }
+    },
+    {
+      "visita_id": "cook2010_canete",
+      "file": "cook_2010_corregimientos/cook_2010_canete.json",
+      "title": "Colonial Demographic Series for Corregimiento of Cañete (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South-Central Coast",
+      "valley": "Cañete / Lunahuaná / Chincha",
+      "unit_count": 5,
+      "nested_sub_unit_count": 24,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Incahuasi / Cañete / Lunahuaná / Chincha"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 5,
+        "observation_count": 24,
+        "toledo_wave_1570_1578_tributarios_sum": 2362,
+        "toledo_wave_1570_1578_total_pop_sum": 9785,
+        "toledo_wave_repartimientos_reporting": 5,
+        "revisita_wave_1590_1618_tributarios_sum": 1033,
+        "revisita_wave_1590_1618_total_pop_sum": 3979,
+        "revisita_wave_repartimientos_reporting": 5
+      }
+    },
+    {
+      "visita_id": "cook2010_canta",
+      "file": "cook_2010_corregimientos/cook_2010_canta.json",
+      "title": "Colonial Demographic Series for Corregimiento of Canta (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central Sierra",
+      "valley": "Canta",
+      "unit_count": 5,
+      "nested_sub_unit_count": 15,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Huaca Pérez / Chuquitanta / Chillón"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 5,
+        "observation_count": 15,
+        "toledo_wave_1570_1578_tributarios_sum": 3104,
+        "toledo_wave_1570_1578_total_pop_sum": 17260,
+        "toledo_wave_repartimientos_reporting": 5,
+        "revisita_wave_1590_1618_tributarios_sum": 1560,
+        "revisita_wave_1590_1618_total_pop_sum": 9804,
+        "revisita_wave_repartimientos_reporting": 3
+      }
+    },
+    {
+      "visita_id": "cook2010_carabaya",
+      "file": "cook_2010_corregimientos/cook_2010_carabaya.json",
+      "title": "Colonial Demographic Series for Corregimiento of Carabaya (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Carabaya",
+      "unit_count": 6,
+      "nested_sub_unit_count": 7,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 6,
+        "observation_count": 7,
+        "toledo_wave_1570_1578_tributarios_sum": 581,
+        "toledo_wave_1570_1578_total_pop_sum": 2815,
+        "toledo_wave_repartimientos_reporting": 6,
+        "revisita_wave_1590_1618_tributarios_sum": null,
+        "revisita_wave_1590_1618_total_pop_sum": null,
+        "revisita_wave_repartimientos_reporting": 0
+      }
+    },
+    {
+      "visita_id": "cook2010_caracoto_y_vitor",
+      "file": "cook_2010_corregimientos/cook_2010_caracoto_y_vitor.json",
+      "title": "Colonial Demographic Series for Corregimiento of Caracoto y Vítor (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Coast",
+      "valley": "Arequipa / Vítor",
+      "unit_count": 21,
+      "nested_sub_unit_count": 33,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 21,
+        "observation_count": 33,
+        "toledo_wave_1570_1578_tributarios_sum": 3746,
+        "toledo_wave_1570_1578_total_pop_sum": 13570,
+        "toledo_wave_repartimientos_reporting": 21,
+        "revisita_wave_1590_1618_tributarios_sum": 175,
+        "revisita_wave_1590_1618_total_pop_sum": null,
+        "revisita_wave_repartimientos_reporting": 1
+      }
+    },
+    {
+      "visita_id": "cook2010_chancay",
+      "file": "cook_2010_corregimientos/cook_2010_chancay.json",
+      "title": "Colonial Demographic Series for Corregimiento of Chancay (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central Coast",
+      "valley": "Chancay / Huaura",
+      "unit_count": 8,
+      "nested_sub_unit_count": 23,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Huacho / Huaura / Chancay"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 8,
+        "observation_count": 23,
+        "toledo_wave_1570_1578_tributarios_sum": 2626,
+        "toledo_wave_1570_1578_total_pop_sum": 12770,
+        "toledo_wave_repartimientos_reporting": 8,
+        "revisita_wave_1590_1618_tributarios_sum": 1662,
+        "revisita_wave_1590_1618_total_pop_sum": 8739,
+        "revisita_wave_repartimientos_reporting": 8
+      }
+    },
+    {
+      "visita_id": "cook2010_chicama",
+      "file": "cook_2010_corregimientos/cook_2010_chicama.json",
+      "title": "Colonial Demographic Series for Corregimiento of Chicama (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "North Coast",
+      "valley": "Chicama / Trujillo",
+      "unit_count": 13,
+      "nested_sub_unit_count": 78,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 13,
+        "observation_count": 78,
+        "toledo_wave_1570_1578_tributarios_sum": 4862,
+        "toledo_wave_1570_1578_total_pop_sum": 14544,
+        "toledo_wave_repartimientos_reporting": 10,
+        "revisita_wave_1590_1618_tributarios_sum": 3076,
+        "revisita_wave_1590_1618_total_pop_sum": 12807,
+        "revisita_wave_repartimientos_reporting": 12
+      }
+    },
+    {
+      "visita_id": "cook2010_chilques",
+      "file": "cook_2010_corregimientos/cook_2010_chilques.json",
+      "title": "Colonial Demographic Series for Corregimiento of Chilques (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Chilques y Masques / Paruro",
+      "unit_count": 28,
+      "nested_sub_unit_count": 61,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 28,
+        "observation_count": 61,
+        "toledo_wave_1570_1578_tributarios_sum": 4552,
+        "toledo_wave_1570_1578_total_pop_sum": 22583,
+        "toledo_wave_repartimientos_reporting": 27,
+        "revisita_wave_1590_1618_tributarios_sum": 3011,
+        "revisita_wave_1590_1618_total_pop_sum": 14539,
+        "revisita_wave_repartimientos_reporting": 16
+      }
+    },
+    {
+      "visita_id": "cook2010_chucuito",
+      "file": "cook_2010_corregimientos/cook_2010_chucuito.json",
+      "title": "Colonial Demographic Series for Corregimiento of Chucuito (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Altiplano",
+      "valley": "Chucuito / Titicaca",
+      "unit_count": 1,
+      "nested_sub_unit_count": 5,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 1,
+        "observation_count": 5,
+        "toledo_wave_1570_1578_tributarios_sum": 17779,
+        "toledo_wave_1570_1578_total_pop_sum": 74988,
+        "toledo_wave_repartimientos_reporting": 1,
+        "revisita_wave_1590_1618_tributarios_sum": 13364,
+        "revisita_wave_1590_1618_total_pop_sum": null,
+        "revisita_wave_repartimientos_reporting": 1
+      }
+    },
+    {
+      "visita_id": "cook2010_chumbivilcas",
+      "file": "cook_2010_corregimientos/cook_2010_chumbivilcas.json",
+      "title": "Colonial Demographic Series for Corregimiento of Chumbivilcas (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Chumbivilcas",
+      "unit_count": 10,
+      "nested_sub_unit_count": 29,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 10,
+        "observation_count": 29,
+        "toledo_wave_1570_1578_tributarios_sum": 6512,
+        "toledo_wave_1570_1578_total_pop_sum": 30304,
+        "toledo_wave_repartimientos_reporting": 10,
+        "revisita_wave_1590_1618_tributarios_sum": 4601,
+        "revisita_wave_1590_1618_total_pop_sum": 23160,
+        "revisita_wave_repartimientos_reporting": 10
+      }
+    },
+    {
+      "visita_id": "cook2010_conchucos",
+      "file": "cook_2010_corregimientos/cook_2010_conchucos.json",
+      "title": "Colonial Demographic Series for Corregimiento of Conchucos (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "North-Central Sierra",
+      "valley": "Conchucos",
+      "unit_count": 8,
+      "nested_sub_unit_count": 25,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 8,
+        "observation_count": 25,
+        "toledo_wave_1570_1578_tributarios_sum": 5108,
+        "toledo_wave_1570_1578_total_pop_sum": 29282,
+        "toledo_wave_repartimientos_reporting": 8,
+        "revisita_wave_1590_1618_tributarios_sum": 3160,
+        "revisita_wave_1590_1618_total_pop_sum": 12783,
+        "revisita_wave_repartimientos_reporting": 6
+      }
+    },
+    {
+      "visita_id": "cook2010_condesuyos",
+      "file": "cook_2010_corregimientos/cook_2010_condesuyos.json",
+      "title": "Colonial Demographic Series for Corregimiento of Condesuyos (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Condesuyos",
+      "unit_count": 12,
+      "nested_sub_unit_count": 43,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 12,
+        "observation_count": 43,
+        "toledo_wave_1570_1578_tributarios_sum": 5656,
+        "toledo_wave_1570_1578_total_pop_sum": 26370,
+        "toledo_wave_repartimientos_reporting": 12,
+        "revisita_wave_1590_1618_tributarios_sum": 3452,
+        "revisita_wave_1590_1618_total_pop_sum": 18172,
+        "revisita_wave_repartimientos_reporting": 12
+      }
+    },
+    {
+      "visita_id": "cook2010_cotabambas",
+      "file": "cook_2010_corregimientos/cook_2010_cotabambas.json",
+      "title": "Colonial Demographic Series for Corregimiento of Cotabambas (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Cotabambas",
+      "unit_count": 9,
+      "nested_sub_unit_count": 30,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 9,
+        "observation_count": 30,
+        "toledo_wave_1570_1578_tributarios_sum": 6934,
+        "toledo_wave_1570_1578_total_pop_sum": 40819,
+        "toledo_wave_repartimientos_reporting": 9,
+        "revisita_wave_1590_1618_tributarios_sum": 4711,
+        "revisita_wave_1590_1618_total_pop_sum": 25260,
+        "revisita_wave_repartimientos_reporting": 7
+      }
+    },
+    {
+      "visita_id": "cook2010_cuzco",
+      "file": "cook_2010_corregimientos/cook_2010_cuzco.json",
+      "title": "Colonial Demographic Series for Corregimiento of Cuzco (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Cuzco",
+      "unit_count": 18,
+      "nested_sub_unit_count": 31,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 18,
+        "observation_count": 31,
+        "toledo_wave_1570_1578_tributarios_sum": 3554,
+        "toledo_wave_1570_1578_total_pop_sum": 3183,
+        "toledo_wave_repartimientos_reporting": 18,
+        "revisita_wave_1590_1618_tributarios_sum": 418,
+        "revisita_wave_1590_1618_total_pop_sum": 954,
+        "revisita_wave_repartimientos_reporting": 5
+      }
+    },
+    {
+      "visita_id": "cook2010_el_cercado_de_lima",
+      "file": "cook_2010_corregimientos/cook_2010_el_cercado_de_lima.json",
+      "title": "Colonial Demographic Series for Corregimiento of El Cercado de Lima (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central Coast",
+      "valley": "Lima / Pachacamac / Lurín",
+      "unit_count": 13,
+      "nested_sub_unit_count": 32,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Pachacamac",
+        "Huaquerones / Puruchuco / Rímac",
+        "Armatambo / Surco",
+        "Huaca Pérez / Chuquitanta / Chillón"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 13,
+        "observation_count": 32,
+        "toledo_wave_1570_1578_tributarios_sum": 1361,
+        "toledo_wave_1570_1578_total_pop_sum": 5217,
+        "toledo_wave_repartimientos_reporting": 10,
+        "revisita_wave_1590_1618_tributarios_sum": 595,
+        "revisita_wave_1590_1618_total_pop_sum": 2060,
+        "revisita_wave_repartimientos_reporting": 13
+      }
+    },
+    {
+      "visita_id": "cook2010_huarochiri",
+      "file": "cook_2010_corregimientos/cook_2010_huarochiri.json",
+      "title": "Colonial Demographic Series for Corregimiento of Huarochirí (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central Sierra",
+      "valley": "Huarochirí",
+      "unit_count": 3,
+      "nested_sub_unit_count": 12,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 3,
+        "observation_count": 12,
+        "toledo_wave_1570_1578_tributarios_sum": 4224,
+        "toledo_wave_1570_1578_total_pop_sum": 24612,
+        "toledo_wave_repartimientos_reporting": 3,
+        "revisita_wave_1590_1618_tributarios_sum": 2886,
+        "revisita_wave_1590_1618_total_pop_sum": 15835,
+        "revisita_wave_repartimientos_reporting": 3
+      }
+    },
+    {
+      "visita_id": "cook2010_huaylas",
+      "file": "cook_2010_corregimientos/cook_2010_huaylas.json",
+      "title": "Colonial Demographic Series for Corregimiento of Huaylas (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "North-Central Sierra",
+      "valley": "Huaylas / Callejón de Huaylas",
+      "unit_count": 5,
+      "nested_sub_unit_count": 24,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 5,
+        "observation_count": 24,
+        "toledo_wave_1570_1578_tributarios_sum": 7759,
+        "toledo_wave_1570_1578_total_pop_sum": 27166,
+        "toledo_wave_repartimientos_reporting": 5,
+        "revisita_wave_1590_1618_tributarios_sum": 4918,
+        "revisita_wave_1590_1618_total_pop_sum": 28779,
+        "revisita_wave_repartimientos_reporting": 5
+      }
+    },
+    {
+      "visita_id": "cook2010_ica",
+      "file": "cook_2010_corregimientos/cook_2010_ica.json",
+      "title": "Colonial Demographic Series for Corregimiento of Ica (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Coast",
+      "valley": "Ica / Pisco / Nazca",
+      "unit_count": 5,
+      "nested_sub_unit_count": 25,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Ica / Ocucaje / Callango",
+        "Nazca",
+        "Paracas / Pisco"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 5,
+        "observation_count": 25,
+        "toledo_wave_1570_1578_tributarios_sum": 2522,
+        "toledo_wave_1570_1578_total_pop_sum": 20787,
+        "toledo_wave_repartimientos_reporting": 5,
+        "revisita_wave_1590_1618_tributarios_sum": 1292,
+        "revisita_wave_1590_1618_total_pop_sum": 4225,
+        "revisita_wave_repartimientos_reporting": 5
+      }
+    },
+    {
+      "visita_id": "cook2010_jaen",
+      "file": "cook_2010_corregimientos/cook_2010_jaen.json",
+      "title": "Colonial Demographic Series for Corregimiento of Jaén (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "North Sierra",
+      "valley": "Jaén",
+      "unit_count": 32,
+      "nested_sub_unit_count": 64,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 32,
+        "observation_count": 64,
+        "toledo_wave_1570_1578_tributarios_sum": 28,
+        "toledo_wave_1570_1578_total_pop_sum": null,
+        "toledo_wave_repartimientos_reporting": 1,
+        "revisita_wave_1590_1618_tributarios_sum": 1643,
+        "revisita_wave_1590_1618_total_pop_sum": 4846,
+        "revisita_wave_repartimientos_reporting": 32
+      }
+    },
+    {
+      "visita_id": "cook2010_jauja",
+      "file": "cook_2010_corregimientos/cook_2010_jauja.json",
+      "title": "Colonial Demographic Series for Corregimiento of Jauja (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central Sierra",
+      "valley": "Jauja / Mantaro",
+      "unit_count": 7,
+      "nested_sub_unit_count": 25,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 7,
+        "observation_count": 25,
+        "toledo_wave_1570_1578_tributarios_sum": 7491,
+        "toledo_wave_1570_1578_total_pop_sum": 44778,
+        "toledo_wave_repartimientos_reporting": 7,
+        "revisita_wave_1590_1618_tributarios_sum": 4930,
+        "revisita_wave_1590_1618_total_pop_sum": 32171,
+        "revisita_wave_repartimientos_reporting": 7
+      }
+    },
+    {
+      "visita_id": "cook2010_los_angaraes",
+      "file": "cook_2010_corregimientos/cook_2010_los_angaraes.json",
+      "title": "Colonial Demographic Series for Corregimiento of Los Angaraes (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central Sierra",
+      "valley": "Angaraes / Huancavelica",
+      "unit_count": 4,
+      "nested_sub_unit_count": 15,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 4,
+        "observation_count": 15,
+        "toledo_wave_1570_1578_tributarios_sum": 2647,
+        "toledo_wave_1570_1578_total_pop_sum": 15653,
+        "toledo_wave_repartimientos_reporting": 4,
+        "revisita_wave_1590_1618_tributarios_sum": 2084,
+        "revisita_wave_1590_1618_total_pop_sum": 10895,
+        "revisita_wave_repartimientos_reporting": 4
+      }
+    },
+    {
+      "visita_id": "cook2010_los_chocorvos",
+      "file": "cook_2010_corregimientos/cook_2010_los_chocorvos.json",
+      "title": "Colonial Demographic Series for Corregimiento of Los Chocorvos (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central Sierra",
+      "valley": "Chocorvos / Castrovirreyna",
+      "unit_count": 4,
+      "nested_sub_unit_count": 20,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 4,
+        "observation_count": 20,
+        "toledo_wave_1570_1578_tributarios_sum": 2282,
+        "toledo_wave_1570_1578_total_pop_sum": 14453,
+        "toledo_wave_repartimientos_reporting": 4,
+        "revisita_wave_1590_1618_tributarios_sum": 1680,
+        "revisita_wave_1590_1618_total_pop_sum": 9408,
+        "revisita_wave_repartimientos_reporting": 4
+      }
+    },
+    {
+      "visita_id": "cook2010_los_collaguas",
+      "file": "cook_2010_corregimientos/cook_2010_los_collaguas.json",
+      "title": "Colonial Demographic Series for Corregimiento of Los Collaguas (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Colca / Collaguas",
+      "unit_count": 5,
+      "nested_sub_unit_count": 10,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 5,
+        "observation_count": 10,
+        "toledo_wave_1570_1578_tributarios_sum": 7981,
+        "toledo_wave_1570_1578_total_pop_sum": 33959,
+        "toledo_wave_repartimientos_reporting": 5,
+        "revisita_wave_1590_1618_tributarios_sum": 6103,
+        "revisita_wave_1590_1618_total_pop_sum": 22869,
+        "revisita_wave_repartimientos_reporting": 5
+      }
+    },
+    {
+      "visita_id": "cook2010_los_huamalies",
+      "file": "cook_2010_corregimientos/cook_2010_los_huamalies.json",
+      "title": "Colonial Demographic Series for Corregimiento of Los Huamalíes (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central Sierra",
+      "valley": "Huamalíes / Huánuco",
+      "unit_count": 15,
+      "nested_sub_unit_count": 41,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 15,
+        "observation_count": 41,
+        "toledo_wave_1570_1578_tributarios_sum": 3378,
+        "toledo_wave_1570_1578_total_pop_sum": 16160,
+        "toledo_wave_repartimientos_reporting": 13,
+        "revisita_wave_1590_1618_tributarios_sum": 2518,
+        "revisita_wave_1590_1618_total_pop_sum": 11616,
+        "revisita_wave_repartimientos_reporting": 14
+      }
+    },
+    {
+      "visita_id": "cook2010_los_yauyos",
+      "file": "cook_2010_corregimientos/cook_2010_los_yauyos.json",
+      "title": "Colonial Demographic Series for Corregimiento of Los Yauyos (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central Sierra",
+      "valley": "Yauyos",
+      "unit_count": 7,
+      "nested_sub_unit_count": 20,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 7,
+        "observation_count": 20,
+        "toledo_wave_1570_1578_tributarios_sum": 2939,
+        "toledo_wave_1570_1578_total_pop_sum": 17428,
+        "toledo_wave_repartimientos_reporting": 7,
+        "revisita_wave_1590_1618_tributarios_sum": 2632,
+        "revisita_wave_1590_1618_total_pop_sum": 14490,
+        "revisita_wave_repartimientos_reporting": 7
+      }
+    },
+    {
+      "visita_id": "cook2010_lucanas",
+      "file": "cook_2010_corregimientos/cook_2010_lucanas.json",
+      "title": "Colonial Demographic Series for Corregimiento of Lucanas (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central-South Sierra",
+      "valley": "Lucanas / Soras",
+      "unit_count": 3,
+      "nested_sub_unit_count": 14,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 3,
+        "observation_count": 14,
+        "toledo_wave_1570_1578_tributarios_sum": 7351,
+        "toledo_wave_1570_1578_total_pop_sum": 42091,
+        "toledo_wave_repartimientos_reporting": 3,
+        "revisita_wave_1590_1618_tributarios_sum": 5240,
+        "revisita_wave_1590_1618_total_pop_sum": 28619,
+        "revisita_wave_repartimientos_reporting": 3
+      }
+    },
+    {
+      "visita_id": "cook2010_luya_y_chillaos",
+      "file": "cook_2010_corregimientos/cook_2010_luya_y_chillaos.json",
+      "title": "Colonial Demographic Series for Corregimiento of Luya y Chillaos (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Northeast",
+      "valley": "Chachapoyas / Luya y Chillaos",
+      "unit_count": 16,
+      "nested_sub_unit_count": 51,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Leymebamba / Chachapoyas"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 16,
+        "observation_count": 51,
+        "toledo_wave_1570_1578_tributarios_sum": 2056,
+        "toledo_wave_1570_1578_total_pop_sum": 9431,
+        "toledo_wave_repartimientos_reporting": 14,
+        "revisita_wave_1590_1618_tributarios_sum": 1219,
+        "revisita_wave_1590_1618_total_pop_sum": 3417,
+        "revisita_wave_repartimientos_reporting": 16
+      }
+    },
+    {
+      "visita_id": "cook2010_pacllas",
+      "file": "cook_2010_corregimientos/cook_2010_pacllas.json",
+      "title": "Colonial Demographic Series for Corregimiento of Pacllas (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Northeast",
+      "valley": "Chachapoyas / Pacllas",
+      "unit_count": 42,
+      "nested_sub_unit_count": 117,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Leymebamba / Chachapoyas"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 42,
+        "observation_count": 117,
+        "toledo_wave_1570_1578_tributarios_sum": 6261,
+        "toledo_wave_1570_1578_total_pop_sum": 28125,
+        "toledo_wave_repartimientos_reporting": 40,
+        "revisita_wave_1590_1618_tributarios_sum": 2408,
+        "revisita_wave_1590_1618_total_pop_sum": 6369,
+        "revisita_wave_repartimientos_reporting": 34
+      }
+    },
+    {
+      "visita_id": "cook2010_parinacochas",
+      "file": "cook_2010_corregimientos/cook_2010_parinacochas.json",
+      "title": "Colonial Demographic Series for Corregimiento of Parinacochas (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Parinacochas",
+      "unit_count": 5,
+      "nested_sub_unit_count": 13,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 5,
+        "observation_count": 13,
+        "toledo_wave_1570_1578_tributarios_sum": 6717,
+        "toledo_wave_1570_1578_total_pop_sum": 33968,
+        "toledo_wave_repartimientos_reporting": 4,
+        "revisita_wave_1590_1618_tributarios_sum": 4904,
+        "revisita_wave_1590_1618_total_pop_sum": 22595,
+        "revisita_wave_repartimientos_reporting": 4
+      }
+    },
+    {
+      "visita_id": "cook2010_paucarcolla",
+      "file": "cook_2010_corregimientos/cook_2010_paucarcolla.json",
+      "title": "Colonial Demographic Series for Corregimiento of Paucarcolla (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Altiplano",
+      "valley": "Paucarcolla / Puno",
+      "unit_count": 7,
+      "nested_sub_unit_count": 8,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 7,
+        "observation_count": 8,
+        "toledo_wave_1570_1578_tributarios_sum": 5400,
+        "toledo_wave_1570_1578_total_pop_sum": 23281,
+        "toledo_wave_repartimientos_reporting": 7,
+        "revisita_wave_1590_1618_tributarios_sum": 1083,
+        "revisita_wave_1590_1618_total_pop_sum": null,
+        "revisita_wave_repartimientos_reporting": 1
+      }
+    },
+    {
+      "visita_id": "cook2010_paucartambo",
+      "file": "cook_2010_corregimientos/cook_2010_paucartambo.json",
+      "title": "Colonial Demographic Series for Corregimiento of Paucartambo (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Paucartambo",
+      "unit_count": 13,
+      "nested_sub_unit_count": 18,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 13,
+        "observation_count": 18,
+        "toledo_wave_1570_1578_tributarios_sum": 1266,
+        "toledo_wave_1570_1578_total_pop_sum": 6311,
+        "toledo_wave_repartimientos_reporting": 13,
+        "revisita_wave_1590_1618_tributarios_sum": 342,
+        "revisita_wave_1590_1618_total_pop_sum": 1348,
+        "revisita_wave_repartimientos_reporting": 5
+      }
+    },
+    {
+      "visita_id": "cook2010_quispicanche",
+      "file": "cook_2010_corregimientos/cook_2010_quispicanche.json",
+      "title": "Colonial Demographic Series for Corregimiento of Quispicanche (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Quispicanchis",
+      "unit_count": 30,
+      "nested_sub_unit_count": 53,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 30,
+        "observation_count": 53,
+        "toledo_wave_1570_1578_tributarios_sum": 4896,
+        "toledo_wave_1570_1578_total_pop_sum": 23563,
+        "toledo_wave_repartimientos_reporting": 30,
+        "revisita_wave_1590_1618_tributarios_sum": 2234,
+        "revisita_wave_1590_1618_total_pop_sum": 8124,
+        "revisita_wave_repartimientos_reporting": 14
+      }
+    },
+    {
+      "visita_id": "cook2010_san_miguel_de_piura",
+      "file": "cook_2010_corregimientos/cook_2010_san_miguel_de_piura.json",
+      "title": "Colonial Demographic Series for Corregimiento of San Miguel de Piura (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "North Coast",
+      "valley": "Piura",
+      "unit_count": 27,
+      "nested_sub_unit_count": 65,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 27,
+        "observation_count": 65,
+        "toledo_wave_1570_1578_tributarios_sum": 2510,
+        "toledo_wave_1570_1578_total_pop_sum": 5582,
+        "toledo_wave_repartimientos_reporting": 27,
+        "revisita_wave_1590_1618_tributarios_sum": 1266,
+        "revisita_wave_1590_1618_total_pop_sum": 1453,
+        "revisita_wave_repartimientos_reporting": 26
+      }
+    },
+    {
+      "visita_id": "cook2010_sana",
+      "file": "cook_2010_corregimientos/cook_2010_sana.json",
+      "title": "Colonial Demographic Series for Corregimiento of Saña (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "North Coast",
+      "valley": "Saña / Lambayeque",
+      "unit_count": 11,
+      "nested_sub_unit_count": 27,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 11,
+        "observation_count": 27,
+        "toledo_wave_1570_1578_tributarios_sum": 7530,
+        "toledo_wave_1570_1578_total_pop_sum": 30623,
+        "toledo_wave_repartimientos_reporting": 11,
+        "revisita_wave_1590_1618_tributarios_sum": 3340,
+        "revisita_wave_1590_1618_total_pop_sum": 16141,
+        "revisita_wave_repartimientos_reporting": 10
+      }
+    },
+    {
+      "visita_id": "cook2010_santa",
+      "file": "cook_2010_corregimientos/cook_2010_santa.json",
+      "title": "Colonial Demographic Series for Corregimiento of Santa (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "North Coast",
+      "valley": "Santa / Casma / Nepeña",
+      "unit_count": 10,
+      "nested_sub_unit_count": 22,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Santa (calibration benchmark)"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 10,
+        "observation_count": 22,
+        "toledo_wave_1570_1578_tributarios_sum": 1644,
+        "toledo_wave_1570_1578_total_pop_sum": 6479,
+        "toledo_wave_repartimientos_reporting": 8,
+        "revisita_wave_1590_1618_tributarios_sum": 683,
+        "revisita_wave_1590_1618_total_pop_sum": 3103,
+        "revisita_wave_repartimientos_reporting": 9
+      }
+    },
+    {
+      "visita_id": "cook2010_tarma",
+      "file": "cook_2010_corregimientos/cook_2010_tarma.json",
+      "title": "Colonial Demographic Series for Corregimiento of Tarma (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central Sierra",
+      "valley": "Tarma / Chinchaycocha / Huánuco",
+      "unit_count": 13,
+      "nested_sub_unit_count": 35,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 13,
+        "observation_count": 35,
+        "toledo_wave_1570_1578_tributarios_sum": 6581,
+        "toledo_wave_1570_1578_total_pop_sum": 34516,
+        "toledo_wave_repartimientos_reporting": 12,
+        "revisita_wave_1590_1618_tributarios_sum": 5306,
+        "revisita_wave_1590_1618_total_pop_sum": 23776,
+        "revisita_wave_repartimientos_reporting": 12
+      }
+    },
+    {
+      "visita_id": "cook2010_ubinas",
+      "file": "cook_2010_corregimientos/cook_2010_ubinas.json",
+      "title": "Colonial Demographic Series for Corregimiento of Ubinas (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Moquegua / Ubinas / Colesuyo",
+      "unit_count": 10,
+      "nested_sub_unit_count": 23,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 10,
+        "observation_count": 23,
+        "toledo_wave_1570_1578_tributarios_sum": 1935,
+        "toledo_wave_1570_1578_total_pop_sum": 9661,
+        "toledo_wave_repartimientos_reporting": 9,
+        "revisita_wave_1590_1618_tributarios_sum": 1454,
+        "revisita_wave_1590_1618_total_pop_sum": 7286,
+        "revisita_wave_repartimientos_reporting": 9
+      }
+    },
+    {
+      "visita_id": "cook2010_urcosuyo",
+      "file": "cook_2010_corregimientos/cook_2010_urcosuyo.json",
+      "title": "Colonial Demographic Series for Corregimiento of Urcosuyo (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Collao / Urcosuyo",
+      "unit_count": 18,
+      "nested_sub_unit_count": 26,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 18,
+        "observation_count": 26,
+        "toledo_wave_1570_1578_tributarios_sum": 7931,
+        "toledo_wave_1570_1578_total_pop_sum": 37652,
+        "toledo_wave_repartimientos_reporting": 18,
+        "revisita_wave_1590_1618_tributarios_sum": 3909,
+        "revisita_wave_1590_1618_total_pop_sum": 6975,
+        "revisita_wave_repartimientos_reporting": 8
+      }
+    },
+    {
+      "visita_id": "cook2010_vilcas",
+      "file": "cook_2010_corregimientos/cook_2010_vilcas.json",
+      "title": "Colonial Demographic Series for Corregimiento of Vilcas (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central Sierra",
+      "valley": "Vilcashuamán / Huamanga",
+      "unit_count": 7,
+      "nested_sub_unit_count": 31,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 7,
+        "observation_count": 31,
+        "toledo_wave_1570_1578_tributarios_sum": 5672,
+        "toledo_wave_1570_1578_total_pop_sum": 25129,
+        "toledo_wave_repartimientos_reporting": 7,
+        "revisita_wave_1590_1618_tributarios_sum": 4431,
+        "revisita_wave_1590_1618_total_pop_sum": 21810,
+        "revisita_wave_repartimientos_reporting": 7
+      }
+    },
+    {
+      "visita_id": "cook2010_yucay",
+      "file": "cook_2010_corregimientos/cook_2010_yucay.json",
+      "title": "Colonial Demographic Series for Corregimiento of Yucay (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "South Sierra",
+      "valley": "Urubamba / Yucay",
+      "unit_count": 25,
+      "nested_sub_unit_count": 51,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 25,
+        "observation_count": 51,
+        "toledo_wave_1570_1578_tributarios_sum": 4400,
+        "toledo_wave_1570_1578_total_pop_sum": 21901,
+        "toledo_wave_repartimientos_reporting": 25,
+        "revisita_wave_1590_1618_tributarios_sum": 2049,
+        "revisita_wave_1590_1618_total_pop_sum": 7883,
+        "revisita_wave_repartimientos_reporting": 13
+      }
+    },
+    {
+      "visita_id": "cook2010_zangaro_y_huanta",
+      "file": "cook_2010_corregimientos/cook_2010_zangaro_y_huanta.json",
+      "title": "Colonial Demographic Series for Corregimiento of Zángaro y Huanta (1532-1694, Cook 2010 Appendix)",
+      "year": "1570-1620",
+      "region": "Central Sierra",
+      "valley": "Huanta / Huamanga",
+      "unit_count": 5,
+      "nested_sub_unit_count": 16,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+      "grand_totals": {
+        "repartimiento_count": 5,
+        "observation_count": 16,
+        "toledo_wave_1570_1578_tributarios_sum": 4208,
+        "toledo_wave_1570_1578_total_pop_sum": 25033,
+        "toledo_wave_repartimientos_reporting": 5,
+        "revisita_wave_1590_1618_tributarios_sum": 3060,
+        "revisita_wave_1590_1618_total_pop_sum": 12173,
+        "revisita_wave_repartimientos_reporting": 5
+      }
+    },
+    {
+      "visita_id": "cuzco_parishes_1572_toledo",
+      "file": "cuzco_parishes_1572_toledo_cook.json",
+      "title": "Parroquias Indígenas de la Ciudad del Cuzco en la Visita General de Toledo (1572, Cook 2010 Cuadro 49)",
+      "year": 1572,
+      "region": "South Sierra",
+      "valley": "Cuzco (Urban Parishes)",
+      "unit_count": 8,
+      "nested_sub_unit_count": 17,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620. Lima: Fondo Editorial PUCP (extracted directly from born-digital PDF tables). Cuadro 49, p. 278 (PDF p. 279).",
+      "grand_totals": {
+        "parroquias": 8,
+        "tributarios_all_incl_exempt": 3133,
+        "tributarios_paying": 2868,
+        "printed_total_tributarios_cook": 2892,
+        "tribute_items": {
+          "plata_pesos": 8694
+        },
+        "arith_verified": true
+      }
+    },
+    {
+      "visita_id": "la_gasca_1549_tasas_peru",
+      "file": "la_gasca_1549_tasas_peru.json",
+      "title": "La Tasa Ordenada por el Licenciado Pedro de La Gasca (1549 — Earliest Colonial Tribute Rolls across Peru)",
+      "year": 1549,
+      "region": "Peru (Coast & Sierra: Lima, Chincha, Nasca, Acarí, Xauxa, Chupachos/Huánuco, Trujillo/Chicama/Saña, Huamachuco, Cuzco, Chucuito, Collaguas, Charcas)",
+      "valley": "Multi-valley Viceroyalty of Peru",
+      "unit_count": 29,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "ocr_parsed_spot_verified",
+      "matching_okr_provenances": [
+        "Pachacamac",
+        "Incahuasi / Cañete / Lunahuaná / Chincha",
+        "Nazca"
+      ],
+      "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5349",
+      "source_citation": "Rostworowski, María (1983-1984), 'La Tasa ordenada por el licenciado Pedro de La Gasca (1549) [Incluye apéndice documental]', Revista Histórica Tomo XXXIV, pp. 53-102 (AGI Audiencia de Lima 28-A / Miscelánea de Ayala).",
+      "grand_totals": {
+        "repartimientos_extracted": 29,
+        "repartimientos_with_tributarios": 19,
+        "repartimientos_with_tribute_items": 29
+      }
+    },
+    {
+      "visita_id": "lima_1613_padron_origins",
+      "file": "lima_1613_padron_origins_cook.json",
+      "title": "Padrón de los Indios de Lima (1613, Miguel de Contreras — Regional Origins, Cook 2010 Cuadro 37)",
+      "year": 1613,
+      "region": "Central Coast",
+      "valley": "Lima / Rímac",
+      "unit_count": 22,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "born_digital_pdf_coordinate_verified",
+      "matching_okr_provenances": [
+        "Pachacamac",
+        "Huaquerones / Puruchuco / Rímac",
+        "Armatambo / Surco"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620. Lima: Fondo Editorial PUCP (extracted directly from born-digital PDF tables). Cuadro 37, p. 211 (PDF p. 212).",
+      "grand_totals": {
+        "total_pop": 1930,
+        "arith_verified": true
+      }
+    },
+    {
+      "visita_id": "miranda_1583_all_peru",
+      "file": "miranda_1583_all_peru.json",
+      "title": "Relación de los oficios y repartimientos del Perú (Cristóbal de Miranda, 1583)",
+      "year": 1583,
+      "region": "Viceroyalty of Peru (La Plata to Quito)",
+      "valley": "All Coast, Sierra & Altiplano Valleys",
+      "unit_count": 49,
+      "nested_sub_unit_count": 362,
+      "verification_tier": "ocr_parsed_spot_verified",
+      "matching_okr_provenances": [
+        "Pachacamac",
+        "Ica / Ocucaje / Callango",
+        "Incahuasi / Cañete / Lunahuaná / Chincha",
+        "Leymebamba / Chachapoyas",
+        "Huaquerones / Puruchuco / Rímac",
+        "Nazca",
+        "Huacho / Huaura / Chancay",
+        "Armatambo / Surco",
+        "Lluta Valley / Arica / Tacna / Tarapacá",
+        "Paracas / Pisco",
+        "Huaca Pérez / Chuquitanta / Chillón",
+        "Santa (calibration benchmark)"
+      ],
+      "source_url": "https://archive.org/details/gobernantesdelpe09peru",
+      "source_citation": "Miranda, Cristóbal de (1583). 'Relación de los oficios que se proveen en la gobernación de los reinos y provincias del Perú', in Roberto Levillier (ed.), Gobernantes del Perú: Cartas y papeles, siglo XVI, Vol. IX (Madrid, 1925), pp. 114-230.",
+      "grand_totals": {
+        "corregimientos": 49,
+        "repartimientos": 362,
+        "tributarios": 206292,
+        "total_pop": 1097027
+      }
+    },
+    {
+      "visita_id": "toledo_1571_cuzco_condesuyo",
+      "file": "toledo_1571_cuzco_condesuyo_visita.json",
+      "title": "Visita General de los Indios del Cuzco (Condesuyo / Chilques / Paruro, Año de 1571 — Lic. Luis Mejía y Lic. Herrero)",
+      "year": 1571,
+      "region": "South Sierra",
+      "valley": "Cuzco / Condesuyo / Paruro / Accha / Chilques",
+      "unit_count": 26,
+      "nested_sub_unit_count": 20,
+      "verification_tier": "ocr_parsed_spot_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/6913",
+      "source_citation": "Documentos del Virrey Toledo: 'Visita General de los indios del Cuzco, año de 1571', Revista Histórica (Academia Nacional de la Historia del Perú), pp. 332-347.",
+      "grand_totals": {
+        "pueblos": 26,
+        "tributarios_sum": 9466,
+        "pueblos_with_encomendero_sub_units": 8,
+        "exact_encomendero_sum_splits": 2
+      }
+    },
+    {
+      "visita_id": "toledo_1575_arequipa",
+      "file": "toledo_1575_arequipa.json",
+      "title": "Tasa de la Visita General de Francisco de Toledo (1570-1575): Provincia de Arequipa",
+      "year": 1575,
+      "region": "South Coast & Sierra",
+      "valley": "Arequipa / Arica / Lluta / Tarapacá / Moquegua / Collaguas / Condesuyos",
+      "unit_count": 50,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "ocr_parsed_with_4cat_checksum_flags",
+      "matching_okr_provenances": [
+        "Nazca",
+        "Lluta Valley / Arica / Tacna / Tarapacá"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david-ed.-tasa-de-la-visita-general-de-francisco-de-toledo-1975_202011",
+      "source_citation": "Cook, Noble David (ed.) (1975). Tasa de la Visita General de Francisco de Toledo (1570-1575), con estudios de Alejandro Málaga Medina y Thérèse Bouysse-Cassagne. Lima: Universidad Nacional Mayor de San Marcos.",
+      "grand_totals": {
+        "repartimientos_extracted": 50,
+        "exact_4cat_sum_verified": 26,
+        "repartimientos_with_sub_units": 0,
+        "repartimientos_with_tribute_items": 46,
+        "tributarios_sum": 22524,
+        "total_pop_sum": 89954
+      }
+    },
+    {
+      "visita_id": "toledo_1575_chucuito_detailed",
+      "file": "toledo_1575_chucuito_detailed.json",
+      "title": "Provincia de Chucuito (Lupaca): Complete Multi-Tier Tasa de la Visita General de Toledo (1572-1575)",
+      "year": 1572,
+      "region": "Altiplano / Collao",
+      "valley": "Chucuito / Lake Titicaca (with Yunga Mitimaes in Moquegua, Sama, Hinchura/Arica, Larecaja, Chicanoma)",
+      "unit_count": 2,
+      "nested_sub_unit_count": 10,
+      "verification_tier": "manual_arithmetic_checksum_verified",
+      "matching_okr_provenances": [
+        "Lluta Valley / Arica / Tacna / Tarapacá"
+      ],
+      "source_url": "https://archive.org/details/cook-noble-david-ed.-tasa-de-la-visita-general-de-francisco-de-toledo-1975_202011",
+      "source_citation": "Cook, Noble David (ed.) (1975). Tasa de la Visita General de Francisco de Toledo (1570-1575), Provincia de Chucuyto, ff. 100c-107b, pp. 78-83.",
+      "grand_totals": {
+        "tributarios": 17779,
+        "viejos": 1644,
+        "muchachos": 16650,
+        "mujeres": 38915,
+        "total_pop": 74988,
+        "tribute_items": {
+          "plata_total_pesos": 77224.4375,
+          "ropa_abasca_piezas_total": 2367,
+          "ropa_valor_pesos": 4734.5,
+          "ganado_comunidad_contribucion_pesos": 1000.0,
+          "tasa_total_pesos": 81958.4375,
+          "maiz_hospitales_fanegas": 710
+        },
+        "arith_verified": true
+      }
+    },
+    {
+      "visita_id": "toledo_1575_cuzco",
+      "file": "toledo_1575_cuzco.json",
+      "title": "Tasa de la Visita General de Francisco de Toledo (1570-1575): Provincia de Cuzco",
+      "year": 1575,
+      "region": "South Sierra",
+      "valley": "Cuzco / Collao / Abancay / Yucay / Andahuaylas / Canas / Chumbivilcas",
+      "unit_count": 202,
+      "nested_sub_unit_count": 22,
+      "verification_tier": "ocr_parsed_with_4cat_checksum_flags",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david-ed.-tasa-de-la-visita-general-de-francisco-de-toledo-1975_202011",
+      "source_citation": "Cook, Noble David (ed.) (1975). Tasa de la Visita General de Francisco de Toledo (1570-1575), con estudios de Alejandro Málaga Medina y Thérèse Bouysse-Cassagne. Lima: Universidad Nacional Mayor de San Marcos.",
+      "grand_totals": {
+        "repartimientos_extracted": 202,
+        "exact_4cat_sum_verified": 113,
+        "repartimientos_with_sub_units": 11,
+        "repartimientos_with_tribute_items": 185,
+        "tributarios_sum": 65669,
+        "total_pop_sum": 329529
+      }
+    },
+    {
+      "visita_id": "toledo_1575_guamanga",
+      "file": "toledo_1575_guamanga.json",
+      "title": "Tasa de la Visita General de Francisco de Toledo (1570-1575): Provincia de Guamanga",
+      "year": 1575,
+      "region": "Central-South Sierra",
+      "valley": "Guamanga / Jauja / Lucanas / Soras / Angaraes / Chocorvos / Vilcas",
+      "unit_count": 33,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "ocr_parsed_with_4cat_checksum_flags",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david-ed.-tasa-de-la-visita-general-de-francisco-de-toledo-1975_202011",
+      "source_citation": "Cook, Noble David (ed.) (1975). Tasa de la Visita General de Francisco de Toledo (1570-1575), con estudios de Alejandro Málaga Medina y Thérèse Bouysse-Cassagne. Lima: Universidad Nacional Mayor de San Marcos.",
+      "grand_totals": {
+        "repartimientos_extracted": 33,
+        "exact_4cat_sum_verified": 14,
+        "repartimientos_with_sub_units": 0,
+        "repartimientos_with_tribute_items": 32,
+        "tributarios_sum": 27750,
+        "total_pop_sum": 120447
+      }
+    },
+    {
+      "visita_id": "toledo_1575_la_paz",
+      "file": "toledo_1575_la_paz.json",
+      "title": "Tasa de la Visita General de Francisco de Toledo (1570-1575): Provincia de La Paz",
+      "year": 1575,
+      "region": "Altiplano",
+      "valley": "La Paz / Titicaca / Pacajes / Omasuyos / Paucarcolla",
+      "unit_count": 45,
+      "nested_sub_unit_count": 20,
+      "verification_tier": "ocr_parsed_with_4cat_checksum_flags",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david-ed.-tasa-de-la-visita-general-de-francisco-de-toledo-1975_202011",
+      "source_citation": "Cook, Noble David (ed.) (1975). Tasa de la Visita General de Francisco de Toledo (1570-1575), con estudios de Alejandro Málaga Medina y Thérèse Bouysse-Cassagne. Lima: Universidad Nacional Mayor de San Marcos.",
+      "grand_totals": {
+        "repartimientos_extracted": 45,
+        "exact_4cat_sum_verified": 21,
+        "repartimientos_with_sub_units": 10,
+        "repartimientos_with_tribute_items": 41,
+        "tributarios_sum": 40040,
+        "total_pop_sum": 176593
+      }
+    },
+    {
+      "visita_id": "toledo_1575_la_plata",
+      "file": "toledo_1575_la_plata.json",
+      "title": "Tasa de la Visita General de Francisco de Toledo (1570-1575): Provincia de La Plata",
+      "year": 1575,
+      "region": "Altiplano / Charcas",
+      "valley": "La Plata / Potosí / Cochabamba / Paria / Carangas",
+      "unit_count": 26,
+      "nested_sub_unit_count": 7,
+      "verification_tier": "ocr_parsed_with_4cat_checksum_flags",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/cook-noble-david-ed.-tasa-de-la-visita-general-de-francisco-de-toledo-1975_202011",
+      "source_citation": "Cook, Noble David (ed.) (1975). Tasa de la Visita General de Francisco de Toledo (1570-1575), con estudios de Alejandro Málaga Medina y Thérèse Bouysse-Cassagne. Lima: Universidad Nacional Mayor de San Marcos.",
+      "grand_totals": {
+        "repartimientos_extracted": 26,
+        "exact_4cat_sum_verified": 9,
+        "repartimientos_with_sub_units": 3,
+        "repartimientos_with_tribute_items": 17,
+        "tributarios_sum": 20352,
+        "total_pop_sum": 76374
+      }
+    },
+    {
+      "visita_id": "tulpo_yamobamba_1611_khipu",
+      "file": "tulpo_yamobamba_1611_khipu_livestock.json",
+      "title": "Cuentas de Ganado por Quipocamayos de Tulpo y Yamobamba (9-30 abril 1611, Cajamarca/Huamachuco)",
+      "year": 1611,
+      "region": "North Sierra",
+      "valley": "Huamachuco / Santiago de Chuco / Cajamarca",
+      "unit_count": 4,
+      "nested_sub_unit_count": 10,
+      "verification_tier": "manual_arithmetic_checksum_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/aa.-vv.-el-quipu-colonial.-estudios-y-materiales-2013",
+      "source_citation": "Castro de Trelles, Lucila (2013), 'Quipus coloniales para el conteo del ganado', in Curatola & de la Puente Luna (eds.), El quipu colonial: Estudios y materiales (Lima: PUCP), Cuadro 2, pp. 368-369 (ARC leg. 4, exp. 56 [1611], ff. 8v-13v).",
+      "grand_totals": {
+        "ganado_ovejuno": 8331,
+        "ganado_vacuno": 1217,
+        "ganado_caballar_yeguas_potros": 412,
+        "caballos_mansos_y_potros": 32,
+        "all_livestock_sum": 9992,
+        "arith_verified": true
+      }
+    },
+    {
+      "visita_id": "ve_1629_arica",
+      "file": "vazquez_espinosa_1629_arica.json",
+      "title": "Corregimiento de Arica y sus Anejos (Lluta y Arica, Tarapacá y Pica, Ilo, Tacna, Ilabaya — Vázquez de Espinosa §1863)",
+      "year": "c. 1591-1614 (compiled c. 1629)",
+      "region": "Far South Coast",
+      "valley": "Arica / Lluta / Tacna / Tarapacá / Ilo",
+      "unit_count": 5,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "pdf_image_visually_verified",
+      "matching_okr_provenances": [
+        "Lluta Valley / Arica / Tacna / Tarapacá"
+      ],
+      "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+      "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1863, PDF p.677)",
+      "grand_totals": {
+        "repartimientos": 5,
+        "tributarios_row_sum": 1756,
+        "viejos_row_sum": 223,
+        "muchachos_row_sum": 1680,
+        "mujeres_row_sum": 3446,
+        "total_pop_complete_rows_sum": 7105,
+        "printed_totals": {
+          "tributarios": 1758,
+          "viejos": 223,
+          "muchachos": 1680,
+          "mujeres": 3446,
+          "tributo_con_costas": "8,636 ps. 5 t. 4 gr.",
+          "tributo_sin_costas": "5,235 ps. 1 t. 11 gr.",
+          "note": "Row sums: tribs=1756 (printed 1758), viejos=223 (exact), muchachos=1680 (exact), mujeres=3446 (exact)."
+        },
+        "tribute_rate_note": "5 pesos 2 tomines 2 granos ensayados per tributario + 1 real hospital",
+        "verified_from": "vazquez_espinosa_1629.pdf p.677 (Smithsonian 1948 §1863)"
+      }
+    },
+    {
+      "visita_id": "ve_1629_cajamarquilla_leymebamba",
+      "file": "vazquez_espinosa_1629_cajamarquilla_leymebamba.json",
+      "title": "Corregimiento de Caxamarquilla del Collay (Leymebamba, Collay, Chilchos, Cajamarquilla, Buldibuyo — Vázquez de Espinosa §1848)",
+      "year": "c. 1591-1614 (compiled c. 1629)",
+      "region": "Northeast (Chachapoyas)",
+      "valley": "Chachapoyas / Leymebamba / Cajamarquilla",
+      "unit_count": 5,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "pdf_image_visually_verified",
+      "matching_okr_provenances": [
+        "Leymebamba / Chachapoyas"
+      ],
+      "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+      "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1848, PDF p.670)",
+      "grand_totals": {
+        "repartimientos": 5,
+        "tributarios_row_sum": 1387,
+        "viejos_row_sum": 536,
+        "muchachos_row_sum": 1339,
+        "mujeres_row_sum": 3191,
+        "total_pop_complete_rows_sum": 6453,
+        "printed_totals": {
+          "tributarios": 1387,
+          "viejos": 536,
+          "muchachos": 1339,
+          "mujeres": 3191,
+          "total_pop": 6453,
+          "tributo_con_costas": "4,815 ps. 5 t. 2 gr.",
+          "tributo_sin_costas": "2,021 ps. 2 t. 2 gr."
+        },
+        "tribute_rate_note": "3 pesos 4 tomines ensayados per tributario + 1 tomín hospital (all 4 demographic totals match row sums exactly!)",
+        "verified_from": "vazquez_espinosa_1629.pdf p.670 (Smithsonian 1948 §1848)"
+      }
+    },
+    {
+      "visita_id": "ve_1629_camana_majes",
+      "file": "vazquez_espinosa_1629_camana_majes.json",
+      "title": "Corregimiento de Camaná y Majes (incl. Acarí, Caravelí, Atiquipa, Mitimas de la Nazca — Vázquez de Espinosa §1862)",
+      "year": "c. 1591-1614 (compiled c. 1629)",
+      "region": "South Coast",
+      "valley": "Camaná / Majes / Acarí / Ocoña / Caravelí",
+      "unit_count": 13,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "pdf_image_visually_verified",
+      "matching_okr_provenances": [
+        "Nazca"
+      ],
+      "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+      "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1862, PDF p.676)",
+      "grand_totals": {
+        "repartimientos": 13,
+        "tributarios_row_sum": 793,
+        "viejos_row_sum": 199,
+        "muchachos_row_sum": 491,
+        "mujeres_row_sum": 1285,
+        "total_pop_complete_rows_sum": 2710,
+        "printed_totals": {
+          "tributarios": 777,
+          "viejos": 199,
+          "muchachos": 491,
+          "mujeres": 1285,
+          "tributo_con_costas": "4,013 ps. 6 t.",
+          "tributo_sin_costas": "1,485 ps. 6 t. 7 gr."
+        },
+        "tribute_rate_note": "6 doctrinas (5 clérigos, 1 Dominico)",
+        "verified_from": "vazquez_espinosa_1629.pdf p.676 (Smithsonian 1948 §1862)"
+      }
+    },
+    {
+      "visita_id": "ve_1629_canete_chincha",
+      "file": "vazquez_espinosa_1629_canete_chincha.json",
+      "title": "Corregimiento de la Villa de Cañete (Lunahuaná/Incahuasi, Chincha, Chilca y Mala, Coayllo y Calango, Guarco — Vázquez de Espinosa §1836)",
+      "year": "c. 1591-1614 (compiled c. 1629)",
+      "region": "South-Central Coast",
+      "valley": "Cañete / Lunahuaná / Chincha / Mala",
+      "unit_count": 5,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "pdf_image_visually_verified",
+      "matching_okr_provenances": [
+        "Incahuasi / Cañete / Lunahuaná / Chincha"
+      ],
+      "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+      "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1836, PDF p.665)",
+      "grand_totals": {
+        "repartimientos": 5,
+        "tributarios_row_sum": 1033,
+        "viejos_row_sum": 257,
+        "muchachos_row_sum": 810,
+        "mujeres_row_sum": 1884,
+        "total_pop_complete_rows_sum": 3979,
+        "printed_totals": {
+          "tributarios": 1033,
+          "viejos": 257,
+          "muchachos": 810,
+          "mujeres": 1884,
+          "tributo_con_costas": "4,815 ps. 8 gr.",
+          "tributo_sin_costas": "2,136 ps. 5 t. 1 gr."
+        },
+        "tribute_rate_note": "6 doctrineros (3 clérigos, 3 Dominicos)",
+        "verified_from": "vazquez_espinosa_1629.pdf p.665 (Smithsonian 1948 §1836)"
+      }
+    },
+    {
+      "visita_id": "ve_1629_canta",
+      "file": "vazquez_espinosa_1629_canta.json",
+      "title": "Corregimiento y Provincia de Canta (Vázquez de Espinosa §1835)",
+      "year": "c. 1591-1614 (compiled c. 1629)",
+      "region": "Central Sierra",
+      "valley": "Canta / Chillón",
+      "unit_count": 5,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "pdf_image_visually_verified",
+      "matching_okr_provenances": [
+        "Huaca Pérez / Chuquitanta / Chillón"
+      ],
+      "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+      "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1835, PDF p.665)",
+      "grand_totals": {
+        "repartimientos": 5,
+        "tributarios_row_sum": 2435,
+        "viejos_row_sum": 949,
+        "muchachos_row_sum": 3750,
+        "mujeres_row_sum": 8364,
+        "total_pop_complete_rows_sum": 15498,
+        "printed_totals": {
+          "tributarios": 2435,
+          "viejos": 969,
+          "muchachos": 3750,
+          "mujeres": 8364,
+          "tributo_con_costas": "9,628 ps. 4 t.",
+          "tributo_sin_costas": "4,831 ps. 7 t. 2 gr."
+        },
+        "tribute_rate_note": "8 doctrineros (4 clérigos, 4 Mercedarios)",
+        "verified_from": "vazquez_espinosa_1629.pdf p.665 (Smithsonian 1948 §1835)"
+      }
+    },
+    {
+      "visita_id": "ve_1629_caracoto_vitor_arequipa",
+      "file": "vazquez_espinosa_1629_caracoto_vitor_arequipa.json",
+      "title": "Corregimiento de Caracoto y Vítor / Valle de Arequipa (21 repartimientos — Vázquez de Espinosa §1864)",
+      "year": "c. 1591-1614 (compiled c. 1629)",
+      "region": "South Coast & Sierra",
+      "valley": "Arequipa / Vítor / Tiabaya",
+      "unit_count": 21,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "pdf_image_visually_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+      "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1864, PDF p.677)",
+      "grand_totals": {
+        "repartimientos": 21,
+        "tributarios_row_sum": 3518,
+        "viejos_row_sum": 334,
+        "muchachos_row_sum": 3420,
+        "mujeres_row_sum": 7168,
+        "total_pop_complete_rows_sum": 14394,
+        "printed_totals": {
+          "tributarios": 3518,
+          "viejos": 334,
+          "muchachos": 3420,
+          "mujeres": 7168,
+          "tributo_con_costas": "17,852 ps.",
+          "tributo_sin_costas": "13,029 ps."
+        },
+        "tribute_rate_note": "4 pesos 4 tomines ensayados per tributario + 1 tomín hospital (all 4 demographic printed totals match row sums exactly!)",
+        "verified_from": "vazquez_espinosa_1629.pdf p.677 (Smithsonian 1948 §1864)"
+      }
+    },
+    {
+      "visita_id": "ve_1629_cercado_lima",
+      "file": "vazquez_espinosa_1629_cercado_lima.json",
+      "title": "Corregimiento del Cercado de Lima (Pachacamac, Puruchuco, Surco, Maranga, Chuquitanta — Vázquez de Espinosa §1832)",
+      "year": "c. 1591-1614 (compiled c. 1629)",
+      "region": "Central Coast",
+      "valley": "Lima / Rímac / Lurín / Pachacamac / Chillón",
+      "unit_count": 13,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "pdf_image_visually_verified",
+      "matching_okr_provenances": [
+        "Pachacamac",
+        "Huaquerones / Puruchuco / Rímac",
+        "Armatambo / Surco",
+        "Huaca Pérez / Chuquitanta / Chillón"
+      ],
+      "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+      "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1832, PDF p.664)",
+      "grand_totals": {
+        "repartimientos": 13,
+        "tributarios_row_sum": 592,
+        "viejos_row_sum": 163,
+        "muchachos_row_sum": 414,
+        "mujeres_row_sum": 920,
+        "total_pop_complete_rows_sum": 2058,
+        "printed_totals": {
+          "tributarios": 482,
+          "viejos": 163,
+          "muchachos": 414,
+          "mujeres": 922,
+          "tributo_con_costas": "2,793 ps. 5 t. 7 gr. (prose: 2,793 ps. 3 t. 5 gr.)",
+          "tributo_sin_costas": "1,204 ps. 3 t. 5 gr.",
+          "note": "Printed tributarios total 482 vs row sum 592 (viejos/muchachos/mujeres printed totals match row sums exactly: 163/414/922)."
+        },
+        "tribute_rate_note": "5 pesos ensayados per tributario + 1 tomín for hospital",
+        "verified_from": "vazquez_espinosa_1629.pdf p.664 (Smithsonian 1948 §1832)"
+      }
+    },
+    {
+      "visita_id": "ve_1629_chancay_huaura",
+      "file": "vazquez_espinosa_1629_chancay_huaura.json",
+      "title": "Corregimiento de la Villa de Arnedo o Chancay (Huaura, Chancay, Checras, Barranca, Végueta — Vázquez de Espinosa §1834)",
+      "year": "c. 1591-1614 (compiled c. 1629)",
+      "region": "Central Coast",
+      "valley": "Chancay / Huaura / Barranca / Supe",
+      "unit_count": 8,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "pdf_image_visually_verified",
+      "matching_okr_provenances": [
+        "Huacho / Huaura / Chancay"
+      ],
+      "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+      "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1834, PDF p.665)",
+      "grand_totals": {
+        "repartimientos": 8,
+        "tributarios_row_sum": 1648,
+        "viejos_row_sum": 525,
+        "muchachos_row_sum": 1661,
+        "mujeres_row_sum": 4751,
+        "total_pop_complete_rows_sum": 8585,
+        "printed_totals": {
+          "tributarios": 1648,
+          "viejos": 525,
+          "muchachos": 1761,
+          "mujeres": 4751,
+          "tributo_con_costas": "6,666 ps. 3 t.",
+          "tributo_sin_costas": "3,354 ps. 1 t. 3 gr."
+        },
+        "tribute_rate_note": "Standard rate + 1 tomín hospital",
+        "verified_from": "vazquez_espinosa_1629.pdf p.665 (Smithsonian 1948 §1834)"
+      }
+    },
+    {
+      "visita_id": "ve_1629_chicama_trujillo",
+      "file": "vazquez_espinosa_1629_chicama_trujillo.json",
+      "title": "Corregimiento de Chicama y Trujillo (12 repartimientos — Vázquez de Espinosa §1846)",
+      "year": "c. 1591-1614 (compiled c. 1629)",
+      "region": "North Coast",
+      "valley": "Chicama / Moche / Jequetepeque / Lambayeque",
+      "unit_count": 12,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "pdf_image_visually_verified",
+      "matching_okr_provenances": [],
+      "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+      "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1846, PDF p.670)",
+      "grand_totals": {
+        "repartimientos": 12,
+        "tributarios_row_sum": 3115,
+        "viejos_row_sum": 1082,
+        "muchachos_row_sum": 2738,
+        "mujeres_row_sum": 6248,
+        "total_pop_complete_rows_sum": 12680,
+        "printed_totals": {
+          "tributarios": 3115,
+          "viejos": 1082,
+          "muchachos": 2738,
+          "mujeres": 6248,
+          "tributo_con_costas": "11,001 ps. 7 t. 4 gr.",
+          "tributo_sin_costas": "4,660 ps. 3 t. 11 gr."
+        },
+        "tribute_rate_note": "Printed totals match all 4 demographic column sums exactly!",
+        "verified_from": "vazquez_espinosa_1629.pdf p.670 (Smithsonian 1948 §1846)"
+      }
+    },
+    {
+      "visita_id": "ve_1629_santa",
+      "file": "vazquez_espinosa_1629_santa.json",
+      "title": "Corregimiento de la Villa de Santa (9 repartimientos — Vázquez de Espinosa §1847)",
+      "year": "c. 1591-1614 (compiled c. 1629)",
+      "region": "North Coast",
+      "valley": "Santa / Casma / Nepeña / Huarmey",
+      "unit_count": 9,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "pdf_image_visually_verified",
+      "matching_okr_provenances": [
+        "Santa (calibration benchmark)"
+      ],
+      "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+      "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1847, PDF p.670)",
+      "grand_totals": {
+        "repartimientos": 9,
+        "tributarios_row_sum": 683,
+        "viejos_row_sum": 163,
+        "muchachos_row_sum": 706,
+        "mujeres_row_sum": 1551,
+        "total_pop_complete_rows_sum": 3103,
+        "printed_totals": {
+          "tributarios": 753,
+          "viejos": 163,
+          "muchachos": 700,
+          "mujeres": 1551,
+          "tributo_con_costas": "2,904 ps. 15 gr.",
+          "tributo_sin_costas": "763 ps. 7 t. 2 gr.",
+          "note": "Row sums: tribs=683 (printed 753; diff 70), viejos=163 (exact), muchachos=706 (printed 700), mujeres=1551 (exact)."
+        },
+        "tribute_rate_note": "3 pesos 6 tomines ensayados per tributario + 1 tomín hospital",
+        "verified_from": "vazquez_espinosa_1629.pdf p.670 (Smithsonian 1948 §1847)"
+      }
+    },
+    {
+      "visita_id": "ve_1629_valle_ica",
+      "file": "vazquez_espinosa_1629_valle_ica.json",
+      "title": "Corregimiento del Valle de Ica (Hanan Ica, Lurin Ica, Humay, Nazca, Pisco y Cóndor — Vázquez de Espinosa §1833)",
+      "year": "c. 1591-1614 (compiled c. 1629)",
+      "region": "South Coast",
+      "valley": "Ica / Pisco / Nazca",
+      "unit_count": 5,
+      "nested_sub_unit_count": 0,
+      "verification_tier": "pdf_image_visually_verified",
+      "matching_okr_provenances": [
+        "Ica / Ocucaje / Callango",
+        "Nazca",
+        "Paracas / Pisco"
+      ],
+      "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+      "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1833, PDF p.664)",
+      "grand_totals": {
+        "repartimientos": 5,
+        "tributarios_row_sum": 1289,
+        "viejos_row_sum": 248,
+        "muchachos_row_sum": 924,
+        "mujeres_row_sum": 1761,
+        "total_pop_complete_rows_sum": 4222,
+        "printed_totals": {
+          "tributarios": 1289,
+          "viejos": 248,
+          "muchachos": 924,
+          "mujeres": 1761,
+          "total_pop": 4222,
+          "tributo_con_costas": "6,010 ps. 3 t. 8 gr.",
+          "tributo_sin_costas": "3,374 ps. 6 t. 8 gr."
+        },
+        "tribute_rate_note": "4 pesos ensayados 7 tomines per tributario + 1 tomín hospital, paid in silver and fruits of the land",
+        "verified_from": "vazquez_espinosa_1629.pdf p.664 (Smithsonian 1948 §1833)"
+      }
+    }
+  ],
+  "raw_sources": [
+    {
+      "source_id": "cook_2010_catastrofe_demografica",
+      "title": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP)",
+      "url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+      "local_dir": "data/raw/visitas/cook_2010_catastrofe_demografica/",
+      "formats_downloaded": [
+        "pdf (born-digital, 2.38 MB, 419 pp.)",
+        "djvu.txt (916 KB)"
+      ],
+      "extraction_status": "fully_parsed",
+      "parsed_outputs": [
+        "cook2010_peru_toledo_wave_1570_1578.json",
+        "cook2010_peru_revisita_wave_1590_1618.json",
+        "cook_2010_corregimientos/*.json (50 files)",
+        "chachapoyas_1549_repartimientos_cook.json",
+        "cuzco_parishes_1572_toledo_cook.json",
+        "collaguas_1591_urinsaya_demography_cook.json",
+        "acari_1593_demography_cook.json",
+        "lima_1613_padron_origins_cook.json"
+      ],
+      "notes": "Born-digital PDF yielded zero-OCR-error extraction of 1,493 observations across 586 repartimientos in all 50 Peruvian corregimientos (650 exact 5-col sums)."
+    },
+    {
+      "source_id": "toledo_1575_cook",
+      "title": "Cook, Noble David (ed.) (1975). Tasa de la Visita General de Francisco de Toledo (1570-1575) (Lima: UNMSM)",
+      "url": "https://archive.org/details/cook-noble-david-ed.-tasa-de-la-visita-general-de-francisco-de-toledo-1975_202011",
+      "local_dir": "data/raw/visitas/toledo_1575_cook/",
+      "formats_downloaded": [
+        "pdf (23.4 MB, 386 pp.)",
+        "djvu.txt (1.31 MB)"
+      ],
+      "extraction_status": "fully_parsed_with_khp03b_refinement_option",
+      "parsed_outputs": [
+        "toledo_1575_la_plata.json",
+        "toledo_1575_la_paz.json",
+        "toledo_1575_cuzco.json",
+        "toledo_1575_arequipa.json",
+        "toledo_1575_guamanga.json",
+        "toledo_1575_chucuito_detailed.json"
+      ],
+      "notes": "356 repartimientos extracted (183 exact 4-cat arithmetic verified, 321 with tribute items, 24 with sub-units). KHP-03B follow-up can visually verify remaining OCR-flagged rows against toledo_1575_cook.pdf."
+    },
+    {
+      "source_id": "levillier_vol9_miranda_1583",
+      "title": "Miranda, Cristóbal de (1583). Relación de los oficios que se proveen en la gobernación de los reinos y provincias del Perú (in Levillier, Gobernantes del Perú Vol. IX, 1925)",
+      "url": "https://archive.org/details/gobernantesdelpe09peru",
+      "local_dir": "data/raw/visitas/levillier_vol9_miranda_1583/",
+      "formats_downloaded": [
+        "djvu.txt (749 KB)"
+      ],
+      "extraction_status": "fully_parsed",
+      "parsed_outputs": [
+        "miranda_1583_all_peru.json"
+      ],
+      "notes": "362 repartimientos across 49 corregimientos in 7 distritos with exact tributarios, total_pop, and named reducción pueblos."
+    },
+    {
+      "source_id": "vazquez_espinosa_1629",
+      "title": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales (Smithsonian Misc. Coll. Vol. 108)",
+      "url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+      "local_dir": "data/raw/visitas/vazquez_espinosa_1629/",
+      "formats_downloaded": [
+        "pdf (45.9 MB, 830 pp.)",
+        "djvu.txt (2.22 MB)"
+      ],
+      "extraction_status": "priority_coastal_visually_verified_sierra_ready_for_khp03b",
+      "parsed_outputs": [
+        "vazquez_espinosa_1629_cercado_lima.json",
+        "vazquez_espinosa_1629_valle_ica.json",
+        "vazquez_espinosa_1629_chancay_huaura.json",
+        "vazquez_espinosa_1629_canta.json",
+        "vazquez_espinosa_1629_canete_chincha.json",
+        "vazquez_espinosa_1629_chicama_trujillo.json",
+        "vazquez_espinosa_1629_santa.json",
+        "vazquez_espinosa_1629_cajamarquilla_leymebamba.json",
+        "vazquez_espinosa_1629_arica.json",
+        "vazquez_espinosa_1629_camana_majes.json",
+        "vazquez_espinosa_1629_caracoto_vitor_arequipa.json"
+      ],
+      "notes": "11 priority coastal & Chachapoyas corregimientos (101 repartimientos) visually verified from PDF images including exact tribute pesos con/sin costas. Remaining ~40 sierra corregimientos (pp. 666-688) ready for KHP-03B if needed (their demographics are already in cook_2010_corregimientos)."
+    },
+    {
+      "source_id": "rostworowski_tasa_la_gasca_1549",
+      "title": "Rostworowski, María (1983-84). La Tasa ordenada por el licenciado Pedro de La Gasca (1549) [Revista Histórica XXXIV]",
+      "url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5349",
+      "local_dir": "data/raw/visitas/rostworowski_tasa_la_gasca_1549/",
+      "formats_downloaded": [
+        "pdf (24.3 MB, 50 pp.)",
+        "pymupdf.txt (131 KB)"
+      ],
+      "extraction_status": "parsed_spot_verified",
+      "parsed_outputs": [
+        "la_gasca_1549_tasas_peru.json"
+      ],
+      "notes": "29 repartimientos from 1549 incl. Chincha (2,543 visually verified), Nasca/Caxamalca (1,627), Lima (90), Chupachos (1,202), Chucuito (14,176), Collaguas (1,100), Xauxa, Soras, Lucanas, Acarí, Chicama, Saña, Huamachuco."
+    },
+    {
+      "source_id": "toledo_1571_visita_general_cuzco",
+      "title": "Documentos del Virrey Toledo: Visita General de los indios del Cuzco, año de 1571 [Revista Histórica]",
+      "url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/6913",
+      "local_dir": "data/raw/visitas/toledo_1571_visita_general_cuzco/",
+      "formats_downloaded": [
+        "pdf (7.2 MB, 16 pp.)",
+        "pymupdf.txt (34 KB)"
+      ],
+      "extraction_status": "parsed",
+      "parsed_outputs": [
+        "toledo_1571_cuzco_condesuyo_visita.json"
+      ],
+      "notes": "26 reducción pueblos (9,466 tributarios) with pre-reducción ayllu/pueblo lists and encomendero splits."
+    },
+    {
+      "source_id": "tasa_toledana_capachica_1575",
+      "title": "Rostworowski, María. La tasa toledana de Capachica de 1575 [Revista Histórica XXXV]",
+      "url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5359",
+      "local_dir": "data/raw/visitas/tasa_toledana_capachica_1575/",
+      "formats_downloaded": [
+        "pdf (17.6 MB, 37 pp.)",
+        "pymupdf.txt (79 KB)"
+      ],
+      "extraction_status": "fully_parsed",
+      "parsed_outputs": [
+        "capachica_1575_tasa_detailed.json"
+      ],
+      "notes": "100% verified Aymara (3,358) vs Uru (2,002) demographics, tribute items, and curaca salary hierarchy."
+    },
+    {
+      "source_id": "el_quipu_colonial_2013",
+      "title": "Curatola & de la Puente Luna (eds.) (2013). El quipu colonial: Estudios y materiales (Lima: PUCP)",
+      "url": "https://archive.org/details/aa.-vv.-el-quipu-colonial.-estudios-y-materiales-2013",
+      "local_dir": "data/raw/visitas/el_quipu_colonial_2013/",
+      "formats_downloaded": [
+        "djvu.txt (1.12 MB)"
+      ],
+      "extraction_status": "partially_parsed_ready_for_khp03b",
+      "parsed_outputs": [
+        "tulpo_yamobamba_1611_khipu_livestock.json",
+        "angaraes_1550_tasa_khipu.json"
+      ],
+      "notes": "Parsed 1611 Tulpo/Yamobamba khipu livestock audit & 1550 Angaraes tasa. Additional khipu transcriptions in Part II (Materiales) ready for KHP-03B."
+    },
+    {
+      "source_id": "espinoza_1967_chachapoyas_visitas_1572_1574",
+      "title": "Espinoza Soriano, Waldemar (1967). Los señoríos étnicos de Chachapoyas y la alianza hispano-chacha. Visitas, informaciones y memoriales inéditos de 1572-1574 [Revista Histórica XXX]",
+      "url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5278",
+      "local_dir": "data/raw/visitas/espinoza_1967_chachapoyas_visitas_1572_1574/",
+      "formats_downloaded": [
+        "pdf (58.9 MB, 109 pp.)",
+        "pymupdf.txt (307 KB)"
+      ],
+      "extraction_status": "raw_ready_for_khp03b",
+      "parsed_outputs": [],
+      "notes": "Contains 11 named ayllus of Leymebamba/Cochabamba (Tulipe, Manco, Cuélap, Pausamarca, Lucana, Hutac, Llamachibán, Chibul, Chuquipampa, Timpui, Ampui), 8 huarancas, and 1572-74 documentary appendix; deep textual extraction recommended for KHP-03B (Leymebamba has 18 eligible OKR khipus)."
+    },
+    {
+      "source_id": "romero_1924_libro_visita_toledo_1570_1575",
+      "title": "Romero, Carlos Alberto (1924). Libro de la visita general del virrey Don Francisco de Toledo, 1570-1575 [Revista Histórica VII]",
+      "url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/4160",
+      "local_dir": "data/raw/visitas/romero_1924_libro_visita_toledo_1570_1575/",
+      "formats_downloaded": [
+        "pdf (47.8 MB, 105 pp.)",
+        "pymupdf.txt (215 KB)"
+      ],
+      "extraction_status": "raw_ready_for_khp03b",
+      "parsed_outputs": [],
+      "notes": "Toledo's Visita General administrative instructions, visitador commissions, and documentary decrees (1570-1575)."
+    },
+    {
+      "source_id": "cacicazgos_de_ica_rh",
+      "title": "Zevallos Quiñones, Jorge. Los cacicazgos de Ica [Incluye apéndice documental, Revista Histórica]",
+      "url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5402",
+      "local_dir": "data/raw/visitas/cacicazgos_de_ica_rh/",
+      "formats_downloaded": [
+        "pdf (15.1 MB, 34 pp.)",
+        "pymupdf.txt (83 KB)"
+      ],
+      "extraction_status": "raw_ready_for_khp03b",
+      "parsed_outputs": [],
+      "notes": "Succession & ayllu/parcialidad structure of Hanan-Ica, Lurin-Ica, Nazca, Palpa, and Chincha (priority region: 37+ eligible OKR khipus in Ica/Ocucaje/Nazca)."
+    },
+    {
+      "source_id": "probanzas_don_gonzalo_curaca_lima_1555_1559",
+      "title": "Rostworowski, María. Dos probanzas de don Gonzalo, curaca de Lima (1555-1559) [Revista Histórica]",
+      "url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5336",
+      "local_dir": "data/raw/visitas/probanzas_don_gonzalo_curaca_lima_1555_1559/",
+      "formats_downloaded": [
+        "pdf (41.4 MB, 69 pp.)",
+        "pymupdf.txt (221 KB)"
+      ],
+      "extraction_status": "raw_ready_for_khp03b",
+      "parsed_outputs": [],
+      "notes": "Early Lima/Rímac curacazgo testimony & indigenous population/tribute context (1555-1559)."
+    },
+    {
+      "source_id": "cacicazgo_de_tacna_ayllus_rh",
+      "title": "El cacicazgo de Tacna: Sus indios, sus ayllos, sus caciques [Revista Histórica]",
+      "url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/4146",
+      "local_dir": "data/raw/visitas/cacicazgo_de_tacna_ayllus_rh/",
+      "formats_downloaded": [
+        "pdf (4.6 MB, 16 pp.)",
+        "pymupdf.txt (21 KB)"
+      ],
+      "extraction_status": "raw_ready_for_khp03b",
+      "parsed_outputs": [],
+      "notes": "Hanansaya / Urinsaya ayllu structure of Tacna/Arica."
+    },
+    {
+      "source_id": "ilabaya_tacna_encomenderos_indios_rh",
+      "title": "Noticia histórica del pueblo de Ilabaya en el departamento de Tacna [Revista Histórica]",
+      "url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/6883",
+      "local_dir": "data/raw/visitas/ilabaya_tacna_encomenderos_indios_rh/",
+      "formats_downloaded": [
+        "pdf (5.7 MB, 15 pp.)",
+        "pymupdf.txt (27 KB)"
+      ],
+      "extraction_status": "raw_ready_for_khp03b",
+      "parsed_outputs": [],
+      "notes": "Arica/Tacna/Ilabaya encomienda and indigenous population history."
+    },
+    {
+      "source_id": "toledo_encomiendas_situaciones",
+      "title": "Documentos del Virrey Toledo: Encomiendas y situaciones proveídas (1571) [Revista Histórica]",
+      "url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/6912",
+      "local_dir": "data/raw/visitas/toledo_encomiendas_situaciones/",
+      "formats_downloaded": [
+        "pdf (8.7 MB, 19 pp.)",
+        "pymupdf.txt (43 KB)"
+      ],
+      "extraction_status": "raw_ready_for_khp03b",
+      "parsed_outputs": [],
+      "notes": "Early Toledan encomienda grants & renta situaciones (pesos ensayados)."
+    },
+    {
+      "source_id": "tributarios_sechura_1572_rh",
+      "title": "Onomástica Sec de los tributarios de la Capullana de Sechura, 1572 [Revista Histórica]",
+      "url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5342",
+      "local_dir": "data/raw/visitas/tributarios_sechura_1572_rh/",
+      "formats_downloaded": [
+        "pdf (0.9 MB, 3 pp.)",
+        "pymupdf.txt (4 KB)"
+      ],
+      "extraction_status": "raw_ready_for_khp03b",
+      "parsed_outputs": [],
+      "notes": "1572 Sechura (Piura) tributary name list."
+    },
+    {
+      "source_id": "yapa_chachapoyas_1617",
+      "title": "Ziemendorff & Rodríguez (2024). La revisita al repartimiento de Yapa en 1617 (Chachapoyas)",
+      "url": "https://archive.org/details/la-revisita-al-repartimiento-de-yapa-en",
+      "local_dir": "data/raw/visitas/yapa_chachapoyas_1617/",
+      "formats_downloaded": [
+        "djvu.txt (74 KB)"
+      ],
+      "extraction_status": "raw_ready_for_khp03b",
+      "parsed_outputs": [],
+      "notes": "7 sub-units/ayllus of Yapa (Chachapoyas): Yapa (Collonta, Santa Ana, Sonche), Coloc, Casquilón, Chibón."
+    },
+    {
+      "source_id": "murra_1975_formaciones",
+      "title": "Murra, John V. (1975). Formaciones económicas y políticas del mundo andino (Lima: IEP)",
+      "url": "https://archive.org/details/murra-john.-formaciones-economicas-y-politicas-del-mundo-andino-1975",
+      "local_dir": "data/raw/visitas/murra_1975_formaciones/",
+      "formats_downloaded": [
+        "djvu.txt (623 KB)"
+      ],
+      "extraction_status": "reference_and_khp03b",
+      "parsed_outputs": [],
+      "notes": "Contains Chucuito 1567 (20,270 total households / 15,404 tribs: 11,658 Aymara + 3,782 Uru; 60,341 community camelids) and Huánuco 1562 Chupaychu/Yacha discussions."
+    }
+  ],
+  "dead_ends": [
+    {
+      "source": "Melissa Dell (2010) Peru's Mining Mita replication files",
+      "url": "https://scholar.harvard.edu/files/dell/files/ecta8121_datafiles1.zip",
+      "reason": "HTTP 403 Forbidden (automated download blocked)"
+    },
+    {
+      "source": "Zenodo API search",
+      "url": "https://zenodo.org/api/records",
+      "reason": "HTTP 403 Forbidden"
+    },
+    {
+      "source": "Collaguas I-III (Pease 1977 / Cook) on Internet Archive",
+      "url": "https://archive.org/details/collaguas0000unse",
+      "reason": "Borrow-only (inlibrary/printdisabled restricted); age/sex 1591 Urinsaya table recovered instead from Cook 2010 Cuadro 52"
+    },
+    {
+      "source": "Estudios Atacameños OJS issue archive (Revisita de Atacama 1683)",
+      "url": "https://revistas.ucn.cl/index.php/estudios-atacamenos/issue/archive",
+      "reason": "HTTP 404 Not Found at legacy UCN OJS path"
+    }
+  ],
+  "recommended_khp03b_followups": [
+    "Visual PDF verification of remaining non-exact OCR rows in toledo_1575_*.json (173 of 356 rows) against toledo_1575_cook.pdf (already downloaded).",
+    "Deep ayllu/parcialidad extraction from espinoza_1967_chachapoyas_visitas_1572_1574.pdf (Leymebamba/Cochabamba), cacicazgos_de_ica_rh.pdf, probanzas_don_gonzalo_curaca_lima_1555_1559.pdf, and el_quipu_colonial_2013_djvu.txt Part II (all already downloaded).",
+    "Visual PDF extraction of tribute pesos con/sin costas for remaining ~40 sierra corregimientos in vazquez_espinosa_1629.pdf (pp. 666-688, already downloaded).",
+    "Locate open PDFs for Huánuco 1562 (Ortiz de Zúñiga) household/pachaca tables, Chucuito 1567 (Garci Diez de San Miguel) 7-cabecera Hanansaya/Urinsaya table, and Revisita de Atacama 1683 (Estudios Atacameños #10)."
+  ]
+}

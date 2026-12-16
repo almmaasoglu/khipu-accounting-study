@@ -1,0 +1,658 @@
+{
+  "visita_id": "lima_cercado_pachacamac_vazquez_espinosa_1602",
+  "title": "Corregimiento del Cercado de Lima (incl. Pachacamac, Manchay, Surco, Lati, Pocorucha, Maranga, Chuquitanta, Carabayllo, Lurigancho) — Vázquez de Espinosa §1832",
+  "year": 1602,
+  "valley_cluster": "Pachacamac / Lurín & Lima / Rímac / Puruchuco / Armatambo / Chuquitanta",
+  "repartimiento": "Corregimiento del Cercado de Lima (13 repartimientos)",
+  "source_url": "https://archive.org/details/compendioydescri00vzb",
+  "source_citation": "Vázquez de Espinosa, Antonio (1948 [c. 1629]). Compendio y descripción de las Indias Occidentales, transcrito del manuscrito original por Charles Upson Clark. Smithsonian Miscellaneous Collections, Vol. 108. Washington: Smithsonian Institution. (Tables §§1832-1864 reflect official c. 1575-1610 Toledo/post-Toledo AGI census registers.) Section §1832, p. 644 (visually verified from Smithsonian 1948 printed scan, PDF p. 664).",
+  "granularity_type": "repartimiento_multi_category_census_and_tribute",
+  "vectors": [
+    {
+      "label": "tributarios_by_repartimiento",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Surco",
+          "value": 192,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "La Madalena (Lima)",
+          "value": 89,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Guatea y Maranga (Guateaymarca)",
+          "value": 60,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Manchay",
+          "value": 12,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Guanchoguaylas",
+          "value": 7,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Lati (Ate / Puruchuco / Huaquerones)",
+          "value": 31,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Pocorucha (Puruchuco)",
+          "value": 6,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Guancayo",
+          "value": 45,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Chuquitanta",
+          "value": 20,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Comas y Carabayllo (Comascaruaillo)",
+          "value": 20,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Cacaguaci",
+          "value": 9,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Pachacama (Pachacamac)",
+          "value": 70,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Luringancho (Lurigancho)",
+          "value": 31,
+          "notes": "§1832 p.644"
+        }
+      ],
+      "stated_total": 482
+    },
+    {
+      "label": "viejos_by_repartimiento",
+      "unit": "viejos",
+      "values": [
+        {
+          "name": "Surco",
+          "value": 61,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "La Madalena (Lima)",
+          "value": 26,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Guatea y Maranga (Guateaymarca)",
+          "value": 13,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Manchay",
+          "value": 10,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Guanchoguaylas",
+          "value": 0,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Lati (Ate / Puruchuco / Huaquerones)",
+          "value": 9,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Pocorucha (Puruchuco)",
+          "value": 3,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Guancayo",
+          "value": 6,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Chuquitanta",
+          "value": 10,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Comas y Carabayllo (Comascaruaillo)",
+          "value": 3,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Cacaguaci",
+          "value": 5,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Pachacama (Pachacamac)",
+          "value": 17,
+          "notes": "§1832 p.644"
+        }
+      ],
+      "stated_total": 163
+    },
+    {
+      "label": "muchachos_by_repartimiento",
+      "unit": "muchachos",
+      "values": [
+        {
+          "name": "Surco",
+          "value": 147,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "La Madalena (Lima)",
+          "value": 50,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Guatea y Maranga (Guateaymarca)",
+          "value": 44,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Manchay",
+          "value": 6,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Guanchoguaylas",
+          "value": 3,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Lati (Ate / Puruchuco / Huaquerones)",
+          "value": 30,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Pocorucha (Puruchuco)",
+          "value": 7,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Guancayo",
+          "value": 37,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Chuquitanta",
+          "value": 23,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Comas y Carabayllo (Comascaruaillo)",
+          "value": 8,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Cacaguaci",
+          "value": 4,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Pachacama (Pachacamac)",
+          "value": 55,
+          "notes": "§1832 p.644"
+        }
+      ],
+      "stated_total": 414
+    },
+    {
+      "label": "mujeres_by_repartimiento",
+      "unit": "mujeres",
+      "values": [
+        {
+          "name": "Surco",
+          "value": 284,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "La Madalena (Lima)",
+          "value": 156,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Guatea y Maranga (Guateaymarca)",
+          "value": 133,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Manchay",
+          "value": 29,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Guanchoguaylas",
+          "value": 12,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Lati (Ate / Puruchuco / Huaquerones)",
+          "value": 78,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Pocorucha (Puruchuco)",
+          "value": 17,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Guancayo",
+          "value": 62,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Chuquitanta",
+          "value": 36,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Comas y Carabayllo (Comascaruaillo)",
+          "value": 24,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Cacaguaci",
+          "value": 17,
+          "notes": "§1832 p.644"
+        },
+        {
+          "name": "Pachacama (Pachacamac)",
+          "value": 72,
+          "notes": "§1832 p.644"
+        }
+      ],
+      "stated_total": 922
+    },
+    {
+      "label": "tributo_con_costas_pesos_ensayados",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Surco",
+          "value": 965,
+          "notes": "printed '965'"
+        },
+        {
+          "name": "La Madalena (Lima)",
+          "value": 445,
+          "notes": "printed '444-7t-8'"
+        },
+        {
+          "name": "Guatea y Maranga (Guateaymarca)",
+          "value": 292,
+          "notes": "printed '292-48 [4t/48]'"
+        },
+        {
+          "name": "Manchay",
+          "value": 60,
+          "notes": "printed '60'"
+        },
+        {
+          "name": "Guanchoguaylas",
+          "value": 35,
+          "notes": "printed '35'"
+        },
+        {
+          "name": "Lati (Ate / Puruchuco / Huaquerones)",
+          "value": 155,
+          "notes": "printed '155'"
+        },
+        {
+          "name": "Pocorucha (Puruchuco)",
+          "value": 30,
+          "notes": "printed '30'"
+        },
+        {
+          "name": "Guancayo",
+          "value": 248,
+          "notes": "printed '247-48 [4t]'"
+        },
+        {
+          "name": "Chuquitanta",
+          "value": 110,
+          "notes": "printed '110'"
+        },
+        {
+          "name": "Comas y Carabayllo (Comascaruaillo)",
+          "value": 55,
+          "notes": "printed '55'"
+        },
+        {
+          "name": "Cacaguaci",
+          "value": 40,
+          "notes": "printed '40'"
+        },
+        {
+          "name": "Pachacama (Pachacamac)",
+          "value": 359,
+          "notes": "printed '358-5-3'"
+        }
+      ],
+      "stated_total": 2793
+    },
+    {
+      "label": "tributo_sin_costas_pesos_ensayados",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Surco",
+          "value": 537,
+          "notes": "printed '536-7t'"
+        },
+        {
+          "name": "La Madalena (Lima)",
+          "value": 152,
+          "notes": "printed '151-5t-11'"
+        },
+        {
+          "name": "Guatea y Maranga (Guateaymarca)",
+          "value": 136,
+          "notes": "printed '136-2t-1'"
+        },
+        {
+          "name": "Manchay",
+          "value": 54,
+          "notes": "printed '53-4t'"
+        },
+        {
+          "name": "Lati (Ate / Puruchuco / Huaquerones)",
+          "value": 27,
+          "notes": "printed '26-7t-2'"
+        },
+        {
+          "name": "Pocorucha (Puruchuco)",
+          "value": 10,
+          "notes": "printed '10-1'"
+        },
+        {
+          "name": "Guancayo",
+          "value": 124,
+          "notes": "printed '123-4'"
+        },
+        {
+          "name": "Chuquitanta",
+          "value": 10,
+          "notes": "printed '9-6'"
+        },
+        {
+          "name": "Comas y Carabayllo (Comascaruaillo)",
+          "value": 6,
+          "notes": "printed '5-6'"
+        },
+        {
+          "name": "Cacaguaci",
+          "value": 24,
+          "notes": "printed '24'"
+        },
+        {
+          "name": "Pachacama (Pachacamac)",
+          "value": 126,
+          "notes": "printed '126-3-3'"
+        }
+      ],
+      "stated_total": 1204
+    },
+    {
+      "label": "pachacamac_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 70,
+          "notes": "Pachacama row, §1832 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 17,
+          "notes": "Pachacama row, §1832 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 55,
+          "notes": "Pachacama row, §1832 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 72,
+          "notes": "Pachacama row, §1832 p.644"
+        }
+      ],
+      "stated_total": 214
+    },
+    {
+      "label": "surco_armatambo_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 192,
+          "notes": "Surco row, §1832 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 61,
+          "notes": "Surco row, §1832 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 147,
+          "notes": "Surco row, §1832 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 284,
+          "notes": "Surco row, §1832 p.644"
+        }
+      ],
+      "stated_total": 684
+    },
+    {
+      "label": "lati_ate_puruchuco_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 31,
+          "notes": "Lati row, §1832 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 9,
+          "notes": "Lati row, §1832 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 30,
+          "notes": "Lati row, §1832 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 78,
+          "notes": "Lati row, §1832 p.644"
+        }
+      ],
+      "stated_total": 148
+    },
+    {
+      "label": "pocorucha_puruchuco_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 6,
+          "notes": "Pocorucha row, §1832 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 3,
+          "notes": "Pocorucha row, §1832 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 7,
+          "notes": "Pocorucha row, §1832 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 17,
+          "notes": "Pocorucha row, §1832 p.644"
+        }
+      ],
+      "stated_total": 33
+    },
+    {
+      "label": "guatea_maranga_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 60,
+          "notes": "Guateaymarca row, §1832 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 13,
+          "notes": "Guateaymarca row, §1832 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 44,
+          "notes": "Guateaymarca row, §1832 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 133,
+          "notes": "Guateaymarca row, §1832 p.644"
+        }
+      ],
+      "stated_total": 250
+    },
+    {
+      "label": "madalena_lima_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 89,
+          "notes": "La Madalena row, §1832 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 26,
+          "notes": "La Madalena row, §1832 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 50,
+          "notes": "La Madalena row, §1832 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 156,
+          "notes": "La Madalena row, §1832 p.644"
+        }
+      ],
+      "stated_total": 321
+    },
+    {
+      "label": "chuquitanta_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 20,
+          "notes": "Chuquitanta row, §1832 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 10,
+          "notes": "Chuquitanta row, §1832 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 23,
+          "notes": "Chuquitanta row, §1832 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 36,
+          "notes": "Chuquitanta row, §1832 p.644"
+        }
+      ],
+      "stated_total": 89
+    },
+    {
+      "label": "manchay_lurin_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 12,
+          "notes": "Manchay row, §1832 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 10,
+          "notes": "Manchay row, §1832 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 6,
+          "notes": "Manchay row, §1832 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 29,
+          "notes": "Manchay row, §1832 p.644"
+        }
+      ],
+      "stated_total": 57
+    },
+    {
+      "label": "comas_carabayllo_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 20,
+          "notes": "Comascaruaillo row, §1832 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 3,
+          "notes": "Comascaruaillo row, §1832 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 8,
+          "notes": "Comascaruaillo row, §1832 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 24,
+          "notes": "Comascaruaillo row, §1832 p.644"
+        }
+      ],
+      "stated_total": 55
+    }
+  ],
+  "raw_notes": "Visually verified directly from scanned Smithsonian 1948 p. 644. Each tributario paid 5 pesos ensayados/yr + 1 tomin hospital. Arithmetic audit: Viejos sum=163 (EXACT vs printed 163), Muchachos sum=414 (EXACT vs printed 414), Mujeres sum=920 vs printed 922 (-2 scribal slip in ms). Tributarios printed total is 482 whereas exact sum of the 13 listed rows is 592 (561 excluding Lurigancho 31 — scribal addition error of 110 in ms). Note Puente Brunke dates this exact census wave in Vázquez de Espinosa to c. 1602 (revisita wave following 1591 Morales Figueroa)."
+}

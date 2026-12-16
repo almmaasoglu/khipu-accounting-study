@@ -1,0 +1,5985 @@
+{
+  "source": "https://github.com/khipulab/open-khipu-repository/tree/4039ca51f4de661d80d0160596309c983a62a9c7/data",
+  "renaming": "https://github.com/khipulab/renaming/blob/d7b620886c8b4253efeb35ab892c65f6210e97d8/renaming.csv",
+  "sha256": {
+    "khipu.db": "607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db",
+    "okr-kh-numbers.csv": "d0453883762b2511f72bf48672a7c018084d67d59fe12a4a11bc3ab6b9708e5e",
+    "renaming.csv": "4870652ebb4045ab36e2c832f3c6ae1eda018f4ffa1bb3003fa834f03def55af"
+  },
+  "integrity_check": "ok",
+  "tables": {
+    "archive_dc": {
+      "rows": 6,
+      "ddl": "CREATE TABLE `archive_dc` (\n  `ARCHIVE_NUM` integer DEFAULT NULL\n,  `ARCHIVE_NAME` varchar(200) DEFAULT NULL\n,  `ARCHIVE_NOTES` varchar(2000) DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ARCHIVE_NUM",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 6
+        },
+        {
+          "cid": 1,
+          "name": "ARCHIVE_NAME",
+          "type": "varchar(200)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 6
+        },
+        {
+          "cid": 2,
+          "name": "ARCHIVE_NOTES",
+          "type": "varchar(2000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 6
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {},
+      "records": [
+        {
+          "_row": 1,
+          "archive_num": 100,
+          "archive_name": "Leymebamba",
+          "archive_notes": "Khipu from the Chachapoyas area discovered at Laguna de los Condores"
+        },
+        {
+          "_row": 2,
+          "archive_num": 200,
+          "archive_name": "Ica",
+          "archive_notes": "Khipu with provenance strictly Ica."
+        },
+        {
+          "_row": 3,
+          "archive_num": 201,
+          "archive_name": "Circum-Ica",
+          "archive_notes": "Khipu with provenance from places close to Ica: between Ica and Pisco, Ocucaje, Ullujalla y Callengo"
+        },
+        {
+          "_row": 4,
+          "archive_num": 300,
+          "archive_name": "Pachacamac",
+          "archive_notes": "Khipu with provenance listed as Pachacamac"
+        },
+        {
+          "_row": 5,
+          "archive_num": 202,
+          "archive_name": "Nazca",
+          "archive_notes": "Khipu with provenance stated as Nazca."
+        },
+        {
+          "_row": 6,
+          "archive_num": 301,
+          "archive_name": "Puruchuco",
+          "archive_notes": "khipu found at the site of Puruchuco"
+        }
+      ]
+    },
+    "ascher_canutito_color": {
+      "rows": 465,
+      "ddl": "CREATE TABLE `ascher_canutito_color` (\n  `CORD_ID` integer DEFAULT NULL\n,  `CANUTITO_ID` integer DEFAULT NULL\n,  `COLOR_CD_1` varchar(3) DEFAULT NULL\n,  `COLOR_CD_2` varchar(3) DEFAULT NULL\n,  `COLOR_CD_3` varchar(3) DEFAULT NULL\n,  `CANUTITO_FIBER` varchar(20) DEFAULT NULL\n,  `COLOR_RANGE` integer DEFAULT NULL\n,  `RANGE_BEG` float DEFAULT NULL\n,  `RANGE_END` float DEFAULT NULL\n,  `CREATED_BY` varchar(80) DEFAULT NULL\n,  `CREATED_ON` timestamp NOT NULL DEFAULT current_timestamp \n,  `CHANGED_BY` varchar(80) DEFAULT NULL\n,  `CHANGED_ON` timestamp NOT NULL DEFAULT '0000-00-00 00:00:00'\n,  `KHIPU_ID` integer DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "CORD_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 461
+        },
+        {
+          "cid": 1,
+          "name": "CANUTITO_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 461
+        },
+        {
+          "cid": 2,
+          "name": "COLOR_CD_1",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 31
+        },
+        {
+          "cid": 3,
+          "name": "COLOR_CD_2",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 4,
+          "name": "COLOR_CD_3",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 5,
+          "name": "CANUTITO_FIBER",
+          "type": "varchar(20)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 6,
+          "name": "COLOR_RANGE",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 3
+        },
+        {
+          "cid": 7,
+          "name": "RANGE_BEG",
+          "type": "float",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 4
+        },
+        {
+          "cid": 8,
+          "name": "RANGE_END",
+          "type": "float",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 25
+        },
+        {
+          "cid": 9,
+          "name": "CREATED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 2
+        },
+        {
+          "cid": 10,
+          "name": "CREATED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "current_timestamp",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 452
+        },
+        {
+          "cid": 11,
+          "name": "CHANGED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 3
+        },
+        {
+          "cid": 12,
+          "name": "CHANGED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "'0000-00-00 00:00:00'",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 19
+        },
+        {
+          "cid": 13,
+          "name": "KHIPU_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 7
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {}
+    },
+    "ascher_canuto_color": {
+      "rows": 994,
+      "ddl": "CREATE TABLE `ascher_canuto_color` (\n  `KHIPU_ID` integer DEFAULT NULL\n,  `CANUTO_ID` integer DEFAULT NULL\n,  `COLOR_CD_1` varchar(3) DEFAULT NULL\n,  `COLOR_CD_2` varchar(3) DEFAULT NULL\n,  `COLOR_CD_3` varchar(3) DEFAULT NULL\n,  `CTO_FIBER` varchar(20) DEFAULT NULL\n,  `COLOR_RANGE` integer DEFAULT NULL\n,  `RANGE_BEG` float DEFAULT NULL\n,  `RANGE_END` float DEFAULT NULL\n,  `CREATED_BY` varchar(80) DEFAULT NULL\n,  `CREATED_ON` timestamp NOT NULL DEFAULT current_timestamp \n,  `CHANGED_BY` varchar(80) DEFAULT NULL\n,  `CHANGED_ON` timestamp NOT NULL DEFAULT '0000-00-00 00:00:00'\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "KHIPU_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 8
+        },
+        {
+          "cid": 1,
+          "name": "CANUTO_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 173
+        },
+        {
+          "cid": 2,
+          "name": "COLOR_CD_1",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 27
+        },
+        {
+          "cid": 3,
+          "name": "COLOR_CD_2",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 2
+        },
+        {
+          "cid": 4,
+          "name": "COLOR_CD_3",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 5,
+          "name": "CTO_FIBER",
+          "type": "varchar(20)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 6,
+          "name": "COLOR_RANGE",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 4
+        },
+        {
+          "cid": 7,
+          "name": "RANGE_BEG",
+          "type": "float",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 31
+        },
+        {
+          "cid": 8,
+          "name": "RANGE_END",
+          "type": "float",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 31
+        },
+        {
+          "cid": 9,
+          "name": "CREATED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 2
+        },
+        {
+          "cid": 10,
+          "name": "CREATED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "current_timestamp",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 154
+        },
+        {
+          "cid": 11,
+          "name": "CHANGED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 12,
+          "name": "CHANGED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "'0000-00-00 00:00:00'",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {}
+    },
+    "ascher_color_dc": {
+      "rows": 64,
+      "ddl": "CREATE TABLE `ascher_color_dc` (\n  `ISCC_NBS_NUM` integer DEFAULT NULL\n,  `AS_COLOR_CD` varchar(20) NOT NULL DEFAULT 'na'\n,  `COLOR_DESCR` varchar(200) DEFAULT NULL\n,  `R_DEC` float DEFAULT NULL\n,  `G_DEC` float DEFAULT NULL\n,  `B_DEC` float DEFAULT NULL\n,  `COLOR` varchar(2) DEFAULT NULL\n,  `INTENSITY` integer DEFAULT NULL\n,  PRIMARY KEY (`AS_COLOR_CD`)\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ISCC_NBS_NUM",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 63
+        },
+        {
+          "cid": 1,
+          "name": "AS_COLOR_CD",
+          "type": "varchar(20)",
+          "notnull": 1,
+          "dflt_value": "'na'",
+          "pk": 1,
+          "nulls": 0,
+          "distinct_nonnull": 64
+        },
+        {
+          "cid": 2,
+          "name": "COLOR_DESCR",
+          "type": "varchar(200)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 64
+        },
+        {
+          "cid": 3,
+          "name": "R_DEC",
+          "type": "float",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 60
+        },
+        {
+          "cid": 4,
+          "name": "G_DEC",
+          "type": "float",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 48
+        },
+        {
+          "cid": 5,
+          "name": "B_DEC",
+          "type": "float",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 51
+        },
+        {
+          "cid": 6,
+          "name": "COLOR",
+          "type": "varchar(2)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 10
+        },
+        {
+          "cid": 7,
+          "name": "INTENSITY",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 5
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [
+        {
+          "seq": 0,
+          "name": "sqlite_autoindex_ascher_color_dc_1",
+          "unique": 1,
+          "origin": "pk",
+          "partial": 0
+        }
+      ],
+      "domains": {},
+      "records": [
+        {
+          "_row": 1,
+          "iscc_nbs_num": 95,
+          "as_color_cd": "0B",
+          "color_descr": "moderate olive brown",
+          "r_dec": 0.3922,
+          "g_dec": 0.251,
+          "b_dec": 0.0588,
+          "color": "B",
+          "intensity": 3
+        },
+        {
+          "_row": 2,
+          "iscc_nbs_num": 128,
+          "as_color_cd": "0D",
+          "color_descr": "dark grayish olive green",
+          "r_dec": 0.1529,
+          "g_dec": 0.149,
+          "b_dec": 0.102,
+          "color": "G",
+          "intensity": 4
+        },
+        {
+          "_row": 3,
+          "iscc_nbs_num": 109,
+          "as_color_cd": "0G",
+          "color_descr": "light grayish olive",
+          "r_dec": 0.5451,
+          "g_dec": 0.451,
+          "b_dec": 0.2941,
+          "color": "L",
+          "intensity": 2
+        },
+        {
+          "_row": 4,
+          "iscc_nbs_num": 114,
+          "as_color_cd": "0K",
+          "color_descr": "olive black",
+          "r_dec": 0.0706,
+          "g_dec": 0.098,
+          "b_dec": 0.0627,
+          "color": "Z",
+          "intensity": 5
+        },
+        {
+          "_row": 5,
+          "iscc_nbs_num": 111,
+          "as_color_cd": "0L",
+          "color_descr": "dark grayish olive",
+          "r_dec": 0.1686,
+          "g_dec": 0.1451,
+          "b_dec": 0.0902,
+          "color": "L",
+          "intensity": 4
+        },
+        {
+          "_row": 6,
+          "iscc_nbs_num": 51,
+          "as_color_cd": "0R",
+          "color_descr": "deep orange",
+          "r_dec": 0.7647,
+          "g_dec": 0.302,
+          "b_dec": 0.0392,
+          "color": "N",
+          "intensity": 3
+        },
+        {
+          "_row": 7,
+          "iscc_nbs_num": 72,
+          "as_color_cd": "0Y",
+          "color_descr": "dark orange yellow",
+          "r_dec": 0.7647,
+          "g_dec": 0.4628,
+          "b_dec": 0.1608,
+          "color": "Y",
+          "intensity": 3
+        },
+        {
+          "_row": 8,
+          "iscc_nbs_num": 57,
+          "as_color_cd": "AB",
+          "color_descr": "light brown",
+          "r_dec": 0.6588,
+          "g_dec": 0.3961,
+          "b_dec": 0.251,
+          "color": "B",
+          "intensity": 2
+        },
+        {
+          "_row": 9,
+          "iscc_nbs_num": 77,
+          "as_color_cd": "B",
+          "color_descr": "moderate yellowish brown",
+          "r_dec": 0.4902,
+          "g_dec": 0.3177,
+          "b_dec": 0.1765,
+          "color": "B",
+          "intensity": 3
+        },
+        {
+          "_row": 10,
+          "iscc_nbs_num": 78,
+          "as_color_cd": "BB",
+          "color_descr": "dark yellowish brown",
+          "r_dec": 0.2471,
+          "g_dec": 0.1451,
+          "b_dec": 0.0706,
+          "color": "B",
+          "intensity": 4
+        },
+        {
+          "_row": 11,
+          "iscc_nbs_num": 81,
+          "as_color_cd": "BD",
+          "color_descr": "dark grayish yellowish brown",
+          "r_dec": 0.2392,
+          "g_dec": 0.1686,
+          "b_dec": 0.1216,
+          "color": "B",
+          "intensity": 4
+        },
+        {
+          "_row": 12,
+          "iscc_nbs_num": 186,
+          "as_color_cd": "BG",
+          "color_descr": "grayish blue",
+          "r_dec": 0.2902,
+          "g_dec": 0.3294,
+          "b_dec": 0.3608,
+          "color": "H",
+          "intensity": 3
+        },
+        {
+          "_row": 13,
+          "iscc_nbs_num": 185,
+          "as_color_cd": "BL",
+          "color_descr": "pale blue",
+          "r_dec": 0.5686,
+          "g_dec": 0.5686,
+          "b_dec": 0.5726,
+          "color": "H",
+          "intensity": 2
+        },
+        {
+          "_row": 14,
+          "iscc_nbs_num": 55,
+          "as_color_cd": "BS",
+          "color_descr": "strong brown",
+          "r_dec": 0.4588,
+          "g_dec": 0.2,
+          "b_dec": 0.0745,
+          "color": "B",
+          "intensity": 3
+        },
+        {
+          "_row": 15,
+          "iscc_nbs_num": 79,
+          "as_color_cd": "BY",
+          "color_descr": "light grayish yellowish brown",
+          "r_dec": 0.7059,
+          "g_dec": 0.5294,
+          "b_dec": 0.3922,
+          "color": "B",
+          "intensity": 2
+        },
+        {
+          "_row": 16,
+          "iscc_nbs_num": 62,
+          "as_color_cd": "CB",
+          "color_descr": "dark grayish brown",
+          "r_dec": 0.1961,
+          "g_dec": 0.1333,
+          "b_dec": 0.102,
+          "color": "B",
+          "intensity": 4
+        },
+        {
+          "_row": 17,
+          "iscc_nbs_num": 108,
+          "as_color_cd": "D0",
+          "color_descr": "dark olive",
+          "r_dec": 0.2118,
+          "g_dec": 0.1726,
+          "b_dec": 0.0706,
+          "color": "L",
+          "intensity": 4
+        },
+        {
+          "_row": 18,
+          "iscc_nbs_num": 56,
+          "as_color_cd": "DB ",
+          "color_descr": "deep brown",
+          "r_dec": 0.302,
+          "g_dec": 0.1333,
+          "b_dec": 0.0549,
+          "color": "B",
+          "intensity": 4
+        },
+        {
+          "_row": 19,
+          "iscc_nbs_num": 126,
+          "as_color_cd": "DG",
+          "color_descr": "dark olive green",
+          "r_dec": 0.1373,
+          "g_dec": 0.1726,
+          "b_dec": 0.0863,
+          "color": "G",
+          "intensity": 4
+        },
+        {
+          "_row": 20,
+          "iscc_nbs_num": 80,
+          "as_color_cd": "EB",
+          "color_descr": "grayish yellowish brown",
+          "r_dec": 0.4706,
+          "g_dec": 0.3451,
+          "b_dec": 0.251,
+          "color": "B",
+          "intensity": 3
+        },
+        {
+          "_row": 21,
+          "iscc_nbs_num": 65,
+          "as_color_cd": "FB",
+          "color_descr": "brownish black",
+          "r_dec": 0.0784,
+          "g_dec": 0.0588,
+          "b_dec": 0.0431,
+          "color": "Z",
+          "intensity": 5
+        },
+        {
+          "_row": 22,
+          "iscc_nbs_num": 40,
+          "as_color_cd": "FR",
+          "color_descr": "strong reddish brown",
+          "r_dec": 0.498,
+          "g_dec": 0.0942,
+          "b_dec": 0.051,
+          "color": "B",
+          "intensity": 3
+        },
+        {
+          "_row": 23,
+          "iscc_nbs_num": 127,
+          "as_color_cd": "G",
+          "color_descr": "grayish olive green",
+          "r_dec": 0.2824,
+          "g_dec": 0.2667,
+          "b_dec": 0.1765,
+          "color": "L",
+          "intensity": 3
+        },
+        {
+          "_row": 24,
+          "iscc_nbs_num": 110,
+          "as_color_cd": "G0",
+          "color_descr": "grayish olive",
+          "r_dec": 0.3216,
+          "g_dec": 0.2667,
+          "b_dec": 0.1726,
+          "color": "L",
+          "intensity": 3
+        },
+        {
+          "_row": 25,
+          "iscc_nbs_num": 64,
+          "as_color_cd": "GA",
+          "color_descr": "brownish gray",
+          "r_dec": 0.3137,
+          "g_dec": 0.2392,
+          "b_dec": 0.2,
+          "color": "M",
+          "intensity": 4
+        },
+        {
+          "_row": 26,
+          "iscc_nbs_num": 45,
+          "as_color_cd": "GB",
+          "color_descr": "light grayish reddish brown",
+          "r_dec": 0.5882,
+          "g_dec": 0.4157,
+          "b_dec": 0.3412,
+          "color": "B",
+          "intensity": 2
+        },
+        {
+          "_row": 27,
+          "iscc_nbs_num": 150,
+          "as_color_cd": "GG",
+          "color_descr": "grayish green",
+          "r_dec": 0.3412,
+          "g_dec": 0.3686,
+          "b_dec": 0.3059,
+          "color": "G",
+          "intensity": 3
+        },
+        {
+          "_row": 28,
+          "iscc_nbs_num": 173,
+          "as_color_cd": "GL",
+          "color_descr": "moderate greenish blue",
+          "r_dec": 0.1882,
+          "g_dec": 0.3843,
+          "b_dec": 0.4196,
+          "color": "H",
+          "intensity": 3
+        },
+        {
+          "_row": 29,
+          "iscc_nbs_num": 266,
+          "as_color_cd": "GR",
+          "color_descr": "dark green",
+          "r_dec": 0.2863,
+          "g_dec": 0.2588,
+          "b_dec": 0.2392,
+          "color": "G",
+          "intensity": 4
+        },
+        {
+          "_row": 30,
+          "iscc_nbs_num": 113,
+          "as_color_cd": "GY",
+          "color_descr": "olive gray",
+          "r_dec": 0.302,
+          "g_dec": 0.2588,
+          "b_dec": 0.2039,
+          "color": "M",
+          "intensity": 4
+        },
+        {
+          "_row": 31,
+          "iscc_nbs_num": 61,
+          "as_color_cd": "HB",
+          "color_descr": "grayish brown",
+          "r_dec": 0.3529,
+          "g_dec": 0.2392,
+          "b_dec": 0.1882,
+          "color": "B",
+          "intensity": 4
+        },
+        {
+          "_row": 32,
+          "iscc_nbs_num": 59,
+          "as_color_cd": "KB",
+          "color_descr": "dark brown",
+          "r_dec": 0.2178,
+          "g_dec": 0.0902,
+          "b_dec": 0.0471,
+          "color": "B",
+          "intensity": 4
+        },
+        {
+          "_row": 33,
+          "iscc_nbs_num": 156,
+          "as_color_cd": "KG",
+          "color_descr": "dark greenish gray",
+          "r_dec": 0.2706,
+          "g_dec": 0.2628,
+          "b_dec": 0.2314,
+          "color": "M",
+          "intensity": 4
+        },
+        {
+          "_row": 34,
+          "iscc_nbs_num": 191,
+          "as_color_cd": "LA",
+          "color_descr": "bluish gray",
+          "r_dec": 0.4902,
+          "g_dec": 0.4549,
+          "b_dec": 0.4275,
+          "color": "M",
+          "intensity": 3
+        },
+        {
+          "_row": 35,
+          "iscc_nbs_num": 75,
+          "as_color_cd": "LB",
+          "color_descr": "deep yellowish brown",
+          "r_dec": 0.349,
+          "g_dec": 0.2,
+          "b_dec": 0.0824,
+          "color": "B",
+          "intensity": 3
+        },
+        {
+          "_row": 36,
+          "iscc_nbs_num": 187,
+          "as_color_cd": "LC",
+          "color_descr": "dark grayish blue",
+          "r_dec": 0.1726,
+          "g_dec": 0.2,
+          "b_dec": 0.2157,
+          "color": "H",
+          "intensity": 4
+        },
+        {
+          "_row": 37,
+          "iscc_nbs_num": 192,
+          "as_color_cd": "LD",
+          "color_descr": "dark bluish gray",
+          "r_dec": 0.2745,
+          "g_dec": 0.2706,
+          "b_dec": 0.2667,
+          "color": "M",
+          "intensity": 4
+        },
+        {
+          "_row": 38,
+          "iscc_nbs_num": 154,
+          "as_color_cd": "LG",
+          "color_descr": "light greenish gray",
+          "r_dec": 0.7294,
+          "g_dec": 0.6863,
+          "b_dec": 0.5882,
+          "color": "M",
+          "intensity": 2
+        },
+        {
+          "_row": 39,
+          "iscc_nbs_num": 267,
+          "as_color_cd": "LK",
+          "color_descr": "black",
+          "r_dec": 0.0745,
+          "g_dec": 0.0745,
+          "b_dec": 0.0745,
+          "color": "Z",
+          "intensity": 5
+        },
+        {
+          "_row": 40,
+          "iscc_nbs_num": 58,
+          "as_color_cd": "MB",
+          "color_descr": "moderate brown",
+          "r_dec": 0.4039,
+          "g_dec": 0.2235,
+          "b_dec": 0.1373,
+          "color": "B",
+          "intensity": 3
+        },
+        {
+          "_row": 41,
+          "iscc_nbs_num": 265,
+          "as_color_cd": "MG",
+          "color_descr": "medium gray",
+          "r_dec": 0.5059,
+          "g_dec": 0.4392,
+          "b_dec": 0.4,
+          "color": "M",
+          "intensity": 3
+        },
+        {
+          "_row": 42,
+          "iscc_nbs_num": 74,
+          "as_color_cd": "NB",
+          "color_descr": "strong yellowish brown",
+          "r_dec": 0.5843,
+          "g_dec": 0.3137,
+          "b_dec": 0.0471,
+          "color": "B",
+          "intensity": 3
+        },
+        {
+          "_row": 43,
+          "iscc_nbs_num": 179,
+          "as_color_cd": "PB",
+          "color_descr": "deep blue",
+          "r_dec": 0.0,
+          "g_dec": 0.1843,
+          "b_dec": 0.3333,
+          "color": "H",
+          "intensity": 3
+        },
+        {
+          "_row": 44,
+          "iscc_nbs_num": 149,
+          "as_color_cd": "PG",
+          "color_descr": "pale green",
+          "r_dec": 0.5529,
+          "g_dec": 0.5686,
+          "b_dec": 0.4784,
+          "color": "G",
+          "intensity": 2
+        },
+        {
+          "_row": 45,
+          "iscc_nbs_num": 0,
+          "as_color_cd": "PK",
+          "color_descr": "unknown Urton color",
+          "r_dec": 0.9333,
+          "g_dec": 0.5647,
+          "b_dec": 0.5255,
+          "color": "R",
+          "intensity": 2
+        },
+        {
+          "_row": 46,
+          "iscc_nbs_num": 41,
+          "as_color_cd": "PR",
+          "color_descr": "deep reddish brown",
+          "r_dec": 0.2863,
+          "g_dec": 0.0,
+          "b_dec": 0.0196,
+          "color": "B",
+          "intensity": 4
+        },
+        {
+          "_row": 47,
+          "iscc_nbs_num": 38,
+          "as_color_cd": "R",
+          "color_descr": "dark reddish orange",
+          "r_dec": 0.6078,
+          "g_dec": 0.1843,
+          "b_dec": 0.1216,
+          "color": "N",
+          "intensity": 4
+        },
+        {
+          "_row": 48,
+          "iscc_nbs_num": 39,
+          "as_color_cd": "R0",
+          "color_descr": "gray reddish orange",
+          "r_dec": 0.7216,
+          "g_dec": 0.3647,
+          "b_dec": 0.2627,
+          "color": "N",
+          "intensity": 3
+        },
+        {
+          "_row": 49,
+          "iscc_nbs_num": 43,
+          "as_color_cd": "RB",
+          "color_descr": "moderate reddish brown",
+          "r_dec": 0.4431,
+          "g_dec": 0.1843,
+          "b_dec": 0.149,
+          "color": "B",
+          "intensity": 3
+        },
+        {
+          "_row": 50,
+          "iscc_nbs_num": 46,
+          "as_color_cd": "RD",
+          "color_descr": "grayish reddish brown",
+          "r_dec": 0.3686,
+          "g_dec": 0.2196,
+          "b_dec": 0.1882,
+          "color": "B",
+          "intensity": 4
+        },
+        {
+          "_row": 51,
+          "iscc_nbs_num": 155,
+          "as_color_cd": "RG",
+          "color_descr": "greenish gray",
+          "r_dec": 0.4784,
+          "g_dec": 0.4628,
+          "b_dec": 0.4,
+          "color": "M",
+          "intensity": 3
+        },
+        {
+          "_row": 52,
+          "iscc_nbs_num": 42,
+          "as_color_cd": "RL",
+          "color_descr": "light reddish brown",
+          "r_dec": 0.6667,
+          "g_dec": 0.4,
+          "b_dec": 0.3177,
+          "color": "B",
+          "intensity": 2
+        },
+        {
+          "_row": 53,
+          "iscc_nbs_num": 15,
+          "as_color_cd": "RM",
+          "color_descr": "moderate red",
+          "r_dec": 0.6706,
+          "g_dec": 0.204,
+          "b_dec": 0.2275,
+          "color": "R",
+          "intensity": 3
+        },
+        {
+          "_row": 54,
+          "iscc_nbs_num": 54,
+          "as_color_cd": "SB",
+          "color_descr": "brownish orange",
+          "r_dec": 0.6941,
+          "g_dec": 0.3177,
+          "b_dec": 0.1412,
+          "color": "N",
+          "intensity": 3
+        },
+        {
+          "_row": 55,
+          "iscc_nbs_num": 12,
+          "as_color_cd": "SR",
+          "color_descr": "strong red",
+          "r_dec": 0.749,
+          "g_dec": 0.1334,
+          "b_dec": 0.2,
+          "color": "R",
+          "intensity": 3
+        },
+        {
+          "_row": 56,
+          "iscc_nbs_num": 84,
+          "as_color_cd": "SY",
+          "color_descr": "strong yellow",
+          "r_dec": 0.898,
+          "g_dec": 0.6196,
+          "b_dec": 0.1216,
+          "color": "Y",
+          "intensity": 3
+        },
+        {
+          "_row": 57,
+          "iscc_nbs_num": 165,
+          "as_color_cd": "TG",
+          "color_descr": "dark bluish green",
+          "r_dec": 0.0039,
+          "g_dec": 0.2275,
+          "b_dec": 0.2,
+          "color": "H",
+          "intensity": 4
+        },
+        {
+          "_row": 58,
+          "iscc_nbs_num": 175,
+          "as_color_cd": "VB",
+          "color_descr": "vivid dark greenish blue",
+          "r_dec": 0.0078,
+          "g_dec": 0.1255,
+          "b_dec": 0.1529,
+          "color": "H",
+          "intensity": 4
+        },
+        {
+          "_row": 59,
+          "iscc_nbs_num": 147,
+          "as_color_cd": "VG",
+          "color_descr": "vivid dark green",
+          "r_dec": 0.0863,
+          "g_dec": 0.1451,
+          "b_dec": 0.1098,
+          "color": "G",
+          "intensity": 4
+        },
+        {
+          "_row": 60,
+          "iscc_nbs_num": 14,
+          "as_color_cd": "VR",
+          "color_descr": "vivid deep red",
+          "r_dec": 0.3098,
+          "g_dec": 0.0,
+          "b_dec": 0.0784,
+          "color": "R",
+          "intensity": 4
+        },
+        {
+          "_row": 61,
+          "iscc_nbs_num": 0,
+          "as_color_cd": "W",
+          "color_descr": "white",
+          "r_dec": 0.9569,
+          "g_dec": 0.9569,
+          "b_dec": 0.9569,
+          "color": "A",
+          "intensity": 1
+        },
+        {
+          "_row": 62,
+          "iscc_nbs_num": 76,
+          "as_color_cd": "YB",
+          "color_descr": "light yellowish brown",
+          "r_dec": 0.7333,
+          "g_dec": 0.5451,
+          "b_dec": 0.3294,
+          "color": "B",
+          "intensity": 2
+        },
+        {
+          "_row": 63,
+          "iscc_nbs_num": 151,
+          "as_color_cd": "YG",
+          "color_descr": "dark grayish green",
+          "r_dec": 0.1922,
+          "g_dec": 0.2196,
+          "b_dec": 0.1882,
+          "color": "G",
+          "intensity": 4
+        },
+        {
+          "_row": 64,
+          "iscc_nbs_num": 89,
+          "as_color_cd": "YY",
+          "color_descr": "pale yellow",
+          "r_dec": 1.0,
+          "g_dec": 0.8588,
+          "b_dec": 0.5451,
+          "color": "Y",
+          "intensity": 2
+        }
+      ]
+    },
+    "ascher_cord_color": {
+      "rows": 56306,
+      "ddl": "CREATE TABLE \"ascher_cord_color\" (\n\"color_id\" INTEGER,\n  \"KHIPU_ID\" INTEGER,\n  \"CORD_ID\" INTEGER,\n  \"PCORD_FLAG\" INTEGER,\n  \"COLOR_CD_1\" TEXT,\n  \"OPERATOR_1\" TEXT,\n  \"COLOR_RANGE\" INTEGER,\n  \"PIGMENTATION_CD_1\" TEXT,\n  \"CREATED_BY\" TEXT,\n  \"CREATED_ON\" TEXT,\n  \"CHANGED_BY\" TEXT,\n  \"CHANGED_ON\" TEXT,\n  \"COLOR_CD_2\" TEXT,\n  \"OPERATOR_2\" TEXT,\n  \"COLOR_CD_3\" TEXT,\n  \"OPERATOR_3\" TEXT,\n  \"COLOR_CD_4\" TEXT,\n  \"OPERATOR_4\" TEXT,\n  \"COLOR_CD_5\" TEXT,\n  \"OPERATOR_5\" TEXT,\n  \"RANGE_BEG\" REAL,\n  \"RANGE_END\" REAL,\n  \"PIGMENTATION_CD_2\" TEXT,\n  \"PIGMENTATION_CD_3\" TEXT,\n  \"PIGMENTATION_CD_4\" TEXT,\n  \"PIGMENTATION_CD_5\" TEXT,\n  \"FULL_COLOR\" TEXT,\n  \"NOTES\" TEXT\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "color_id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 56296
+        },
+        {
+          "cid": 1,
+          "name": "KHIPU_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 603
+        },
+        {
+          "cid": 2,
+          "name": "CORD_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 53782
+        },
+        {
+          "cid": 3,
+          "name": "PCORD_FLAG",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 2
+        },
+        {
+          "cid": 4,
+          "name": "COLOR_CD_1",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 66
+        },
+        {
+          "cid": 5,
+          "name": "OPERATOR_1",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 7
+        },
+        {
+          "cid": 6,
+          "name": "COLOR_RANGE",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 5
+        },
+        {
+          "cid": 7,
+          "name": "PIGMENTATION_CD_1",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 9623,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 8,
+          "name": "CREATED_BY",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 11
+        },
+        {
+          "cid": 9,
+          "name": "CREATED_ON",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 207
+        },
+        {
+          "cid": 10,
+          "name": "CHANGED_BY",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 753,
+          "distinct_nonnull": 13
+        },
+        {
+          "cid": 11,
+          "name": "CHANGED_ON",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1882
+        },
+        {
+          "cid": 12,
+          "name": "COLOR_CD_2",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 63
+        },
+        {
+          "cid": 13,
+          "name": "OPERATOR_2",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 5
+        },
+        {
+          "cid": 14,
+          "name": "COLOR_CD_3",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 37
+        },
+        {
+          "cid": 15,
+          "name": "OPERATOR_3",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 4
+        },
+        {
+          "cid": 16,
+          "name": "COLOR_CD_4",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 12
+        },
+        {
+          "cid": 17,
+          "name": "OPERATOR_4",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 3
+        },
+        {
+          "cid": 18,
+          "name": "COLOR_CD_5",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 7
+        },
+        {
+          "cid": 19,
+          "name": "OPERATOR_5",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 9623,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 20,
+          "name": "RANGE_BEG",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 96
+        },
+        {
+          "cid": 21,
+          "name": "RANGE_END",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 321
+        },
+        {
+          "cid": 22,
+          "name": "PIGMENTATION_CD_2",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 9623,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 23,
+          "name": "PIGMENTATION_CD_3",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 9623,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 24,
+          "name": "PIGMENTATION_CD_4",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 9623,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 25,
+          "name": "PIGMENTATION_CD_5",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 9623,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 26,
+          "name": "FULL_COLOR",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1065
+        },
+        {
+          "cid": 27,
+          "name": "NOTES",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 55784,
+          "distinct_nonnull": 237
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {
+        "pcord_flag": [
+          {
+            "code": 0,
+            "n": 55745
+          },
+          {
+            "code": 1,
+            "n": 561
+          }
+        ],
+        "color_cd_1": [
+          {
+            "code": "",
+            "n": 132
+          },
+          {
+            "code": "0B",
+            "n": 69
+          },
+          {
+            "code": "0D",
+            "n": 137
+          },
+          {
+            "code": "0G",
+            "n": 136
+          },
+          {
+            "code": "0K",
+            "n": 25
+          },
+          {
+            "code": "0L",
+            "n": 25
+          },
+          {
+            "code": "0R",
+            "n": 9
+          },
+          {
+            "code": "0Y",
+            "n": 17
+          },
+          {
+            "code": "AB",
+            "n": 9815
+          },
+          {
+            "code": "B",
+            "n": 2671
+          },
+          {
+            "code": "BB",
+            "n": 449
+          },
+          {
+            "code": "BD",
+            "n": 112
+          },
+          {
+            "code": "BG",
+            "n": 656
+          },
+          {
+            "code": "BL",
+            "n": 203
+          },
+          {
+            "code": "BS",
+            "n": 337
+          },
+          {
+            "code": "BY",
+            "n": 256
+          },
+          {
+            "code": "CB",
+            "n": 474
+          },
+          {
+            "code": "D0",
+            "n": 18
+          },
+          {
+            "code": "DB",
+            "n": 144
+          },
+          {
+            "code": "DB ",
+            "n": 1194
+          },
+          {
+            "code": "DG",
+            "n": 30
+          },
+          {
+            "code": "EB",
+            "n": 46
+          },
+          {
+            "code": "FB",
+            "n": 249
+          },
+          {
+            "code": "FR",
+            "n": 68
+          },
+          {
+            "code": "G",
+            "n": 179
+          },
+          {
+            "code": "G0",
+            "n": 200
+          },
+          {
+            "code": "GA",
+            "n": 112
+          },
+          {
+            "code": "GB",
+            "n": 66
+          },
+          {
+            "code": "GG",
+            "n": 1477
+          },
+          {
+            "code": "GL",
+            "n": 137
+          },
+          {
+            "code": "GR",
+            "n": 16
+          },
+          {
+            "code": "GY",
+            "n": 84
+          },
+          {
+            "code": "HB",
+            "n": 975
+          },
+          {
+            "code": "KB",
+            "n": 3795
+          },
+          {
+            "code": "KG",
+            "n": 25
+          },
+          {
+            "code": "LA",
+            "n": 31
+          },
+          {
+            "code": "LB",
+            "n": 1503
+          },
+          {
+            "code": "LC",
+            "n": 222
+          },
+          {
+            "code": "LD",
+            "n": 36
+          },
+          {
+            "code": "LG",
+            "n": 284
+          },
+          {
+            "code": "LK",
+            "n": 616
+          },
+          {
+            "code": "MB",
+            "n": 8167
+          },
+          {
+            "code": "MG",
+            "n": 243
+          },
+          {
+            "code": "NB",
+            "n": 1105
+          },
+          {
+            "code": "PB",
+            "n": 82
+          },
+          {
+            "code": "PG",
+            "n": 32
+          },
+          {
+            "code": "PK",
+            "n": 48
+          },
+          {
+            "code": "PR",
+            "n": 195
+          },
+          {
+            "code": "R",
+            "n": 178
+          },
+          {
+            "code": "R0",
+            "n": 20
+          },
+          {
+            "code": "RB",
+            "n": 676
+          },
+          {
+            "code": "RD",
+            "n": 38
+          },
+          {
+            "code": "RG",
+            "n": 34
+          },
+          {
+            "code": "RL",
+            "n": 568
+          },
+          {
+            "code": "RM",
+            "n": 148
+          },
+          {
+            "code": "SB",
+            "n": 15
+          },
+          {
+            "code": "SR",
+            "n": 46
+          },
+          {
+            "code": "SY",
+            "n": 3
+          },
+          {
+            "code": "TG",
+            "n": 21
+          },
+          {
+            "code": "VB",
+            "n": 57
+          },
+          {
+            "code": "VG",
+            "n": 16
+          },
+          {
+            "code": "VR",
+            "n": 60
+          },
+          {
+            "code": "W",
+            "n": 15125
+          },
+          {
+            "code": "YB",
+            "n": 2087
+          },
+          {
+            "code": "YG",
+            "n": 299
+          },
+          {
+            "code": "YY",
+            "n": 13
+          }
+        ],
+        "operator_1": [
+          {
+            "code": "",
+            "n": 42370
+          },
+          {
+            "code": "%",
+            "n": 267
+          },
+          {
+            "code": "*",
+            "n": 423
+          },
+          {
+            "code": "**",
+            "n": 28
+          },
+          {
+            "code": "*_",
+            "n": 6
+          },
+          {
+            "code": "-",
+            "n": 2568
+          },
+          {
+            "code": ":",
+            "n": 10644
+          }
+        ],
+        "operator_2": [
+          {
+            "code": "",
+            "n": 55300
+          },
+          {
+            "code": "*",
+            "n": 222
+          },
+          {
+            "code": "**",
+            "n": 3
+          },
+          {
+            "code": "-",
+            "n": 230
+          },
+          {
+            "code": ":",
+            "n": 551
+          }
+        ],
+        "operator_3": [
+          {
+            "code": "",
+            "n": 56240
+          },
+          {
+            "code": "*",
+            "n": 7
+          },
+          {
+            "code": "-",
+            "n": 27
+          },
+          {
+            "code": ":",
+            "n": 32
+          }
+        ],
+        "operator_4": [
+          {
+            "code": "",
+            "n": 56297
+          },
+          {
+            "code": "-",
+            "n": 6
+          },
+          {
+            "code": ":",
+            "n": 3
+          }
+        ],
+        "operator_5": [
+          {
+            "code": null,
+            "n": 9623
+          },
+          {
+            "code": "",
+            "n": 46683
+          }
+        ]
+      }
+    },
+    "attachment_dc": {
+      "rows": 3,
+      "ddl": "CREATE TABLE `attachment_dc` (\n  `ATTACH_CD` varchar(2) DEFAULT NULL\n,  `ATTACH_DESCR` varchar(100) DEFAULT NULL\n,  `NOTES` varchar(1000) DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "ATTACH_CD",
+          "type": "varchar(2)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 3
+        },
+        {
+          "cid": 1,
+          "name": "ATTACH_DESCR",
+          "type": "varchar(100)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 3
+        },
+        {
+          "cid": 2,
+          "name": "NOTES",
+          "type": "varchar(1000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 2
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {},
+      "records": [
+        {
+          "_row": 1,
+          "attach_cd": "R",
+          "attach_descr": "recto",
+          "notes": ""
+        },
+        {
+          "_row": 2,
+          "attach_cd": "V",
+          "attach_descr": "verso",
+          "notes": ""
+        },
+        {
+          "_row": 3,
+          "attach_cd": "H",
+          "attach_descr": "overhand knot",
+          "notes": "overhand knot attachment; did't use o because of confusion with zero"
+        }
+      ]
+    },
+    "beginning_dc": {
+      "rows": 9,
+      "ddl": "CREATE TABLE `beginning_dc` (\n  `BEG_CD` varchar(3) DEFAULT NULL\n,  `BEGINNING_DESCR` varchar(120) DEFAULT NULL\n,  `NOTES` varchar(1000) DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "BEG_CD",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 9
+        },
+        {
+          "cid": 1,
+          "name": "BEGINNING_DESCR",
+          "type": "varchar(120)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 9
+        },
+        {
+          "cid": 2,
+          "name": "NOTES",
+          "type": "varchar(1000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 3
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {},
+      "records": [
+        {
+          "_row": 1,
+          "beg_cd": "B",
+          "beginning_descr": "broken",
+          "notes": ""
+        },
+        {
+          "_row": 2,
+          "beg_cd": "D",
+          "beginning_descr": "doubled",
+          "notes": ""
+        },
+        {
+          "_row": 3,
+          "beg_cd": "K",
+          "beginning_descr": "knotted",
+          "notes": ""
+        },
+        {
+          "_row": 4,
+          "beg_cd": "NB",
+          "beginning_descr": "needlework bundle",
+          "notes": ""
+        },
+        {
+          "_row": 5,
+          "beg_cd": "WB",
+          "beginning_descr": "wooden bar",
+          "notes": ""
+        },
+        {
+          "_row": 6,
+          "beg_cd": "X",
+          "beginning_descr": "affixed to other cord",
+          "notes": ""
+        },
+        {
+          "_row": 7,
+          "beg_cd": "T",
+          "beginning_descr": "twisted",
+          "notes": "ascher code $"
+        },
+        {
+          "_row": 8,
+          "beg_cd": "TL",
+          "beginning_descr": "tassel/borla",
+          "notes": ""
+        },
+        {
+          "_row": 9,
+          "beg_cd": "R",
+          "beginning_descr": "ravelled",
+          "notes": "plies are coming apart"
+        }
+      ]
+    },
+    "canutito": {
+      "rows": 493,
+      "ddl": "CREATE TABLE `canutito` (\n  `CORD_ID` integer DEFAULT NULL\n,  `CANUTITO_ID` integer DEFAULT NULL\n,  `START_POS` decimal(19,3) DEFAULT NULL\n,  `END_POS` decimal(19,3) DEFAULT NULL\n,  `NOTES` varchar(1000) DEFAULT NULL\n,  `CREATED_BY` varchar(80) DEFAULT NULL\n,  `CREATED_ON` timestamp NOT NULL DEFAULT current_timestamp \n,  `CHANGED_BY` varchar(80) DEFAULT NULL\n,  `CHANGED_ON` timestamp NOT NULL DEFAULT '0000-00-00 00:00:00'\n,  `CANUTITO_LENGTH` decimal(19,3) DEFAULT NULL\n,  `KHIPU_ID` integer DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "CORD_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 467
+        },
+        {
+          "cid": 1,
+          "name": "CANUTITO_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 493
+        },
+        {
+          "cid": 2,
+          "name": "START_POS",
+          "type": "decimal(19,3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 138
+        },
+        {
+          "cid": 3,
+          "name": "END_POS",
+          "type": "decimal(19,3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 150
+        },
+        {
+          "cid": 4,
+          "name": "NOTES",
+          "type": "varchar(1000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 5,
+          "name": "CREATED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 2
+        },
+        {
+          "cid": 6,
+          "name": "CREATED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "current_timestamp",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 479
+        },
+        {
+          "cid": 7,
+          "name": "CHANGED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 3
+        },
+        {
+          "cid": 8,
+          "name": "CHANGED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "'0000-00-00 00:00:00'",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 168
+        },
+        {
+          "cid": 9,
+          "name": "CANUTITO_LENGTH",
+          "type": "decimal(19,3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 24
+        },
+        {
+          "cid": 10,
+          "name": "KHIPU_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {}
+    },
+    "canuto": {
+      "rows": 236,
+      "ddl": "CREATE TABLE `canuto` (\n  `CANUTO_ID` integer DEFAULT NULL\n,  `KHIPU_ID` integer DEFAULT NULL\n,  `CTO_CLUSTER_ID` integer DEFAULT NULL\n,  `NUM_LOOPS` integer DEFAULT NULL\n,  `NUM_CORDS` integer DEFAULT NULL\n,  `ATTACH_POS` decimal(19,4) DEFAULT NULL\n,  `INVESTIGATOR_CTO_NUM` integer DEFAULT NULL\n,  `CANUTO_LENGTH` decimal(19,4) DEFAULT NULL\n,  `CTO_CLUSTER_ORDINAL` integer DEFAULT NULL\n,  `CREATED_BY` varchar(80) DEFAULT NULL\n,  `CREATED_ON` timestamp NOT NULL DEFAULT current_timestamp \n,  `CHANGED_BY` varchar(80) DEFAULT NULL\n,  `CHANGED_ON` timestamp NOT NULL DEFAULT '0000-00-00 00:00:00'\n,  `CTO_ORDINAL` integer DEFAULT NULL\n,  `CTO_LEVEL` integer DEFAULT NULL\n,  `PENDANT_FROM` integer DEFAULT NULL\n,  `CTO_BEG_CORD` integer DEFAULT NULL\n,  `CTO_END_CORD` integer DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "CANUTO_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 236
+        },
+        {
+          "cid": 1,
+          "name": "KHIPU_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 8
+        },
+        {
+          "cid": 2,
+          "name": "CTO_CLUSTER_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 44
+        },
+        {
+          "cid": 3,
+          "name": "NUM_LOOPS",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 4,
+          "name": "NUM_CORDS",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 6
+        },
+        {
+          "cid": 5,
+          "name": "ATTACH_POS",
+          "type": "decimal(19,4)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 6,
+          "name": "INVESTIGATOR_CTO_NUM",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 7,
+          "name": "CANUTO_LENGTH",
+          "type": "decimal(19,4)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 22
+        },
+        {
+          "cid": 8,
+          "name": "CTO_CLUSTER_ORDINAL",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 45
+        },
+        {
+          "cid": 9,
+          "name": "CREATED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 2
+        },
+        {
+          "cid": 10,
+          "name": "CREATED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "current_timestamp",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 8
+        },
+        {
+          "cid": 11,
+          "name": "CHANGED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 2
+        },
+        {
+          "cid": 12,
+          "name": "CHANGED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "'0000-00-00 00:00:00'",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 214
+        },
+        {
+          "cid": 13,
+          "name": "CTO_ORDINAL",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 45
+        },
+        {
+          "cid": 14,
+          "name": "CTO_LEVEL",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 15,
+          "name": "PENDANT_FROM",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 8
+        },
+        {
+          "cid": 16,
+          "name": "CTO_BEG_CORD",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 102
+        },
+        {
+          "cid": 17,
+          "name": "CTO_END_CORD",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 104
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {}
+    },
+    "canuto_cluster": {
+      "rows": 70,
+      "ddl": "CREATE TABLE `canuto_cluster` (\n  `KHIPU_ID` integer DEFAULT NULL\n,  `CORD_ID` integer DEFAULT NULL\n,  `CTO_CLUSTER_ID` integer DEFAULT NULL\n,  `ORDINAL` integer DEFAULT NULL\n,  `START_POSITION` decimal(19,4) DEFAULT NULL\n,  `END_POSITION` decimal(19,4) DEFAULT NULL\n,  `NUM_CANUTOS` integer DEFAULT NULL\n,  `CANUTO_LEVEL` integer DEFAULT NULL\n,  `SPACING` decimal(19,3) DEFAULT NULL\n,  `BEG_CANUTO` integer DEFAULT NULL\n,  `END_CANUTO` integer DEFAULT NULL\n,  `CREATED_BY` varchar(80) DEFAULT NULL\n,  `CREATED_ON` timestamp NOT NULL DEFAULT current_timestamp \n,  `CHANGED_BY` varchar(80) DEFAULT NULL\n,  `CHANGED_ON` timestamp NOT NULL DEFAULT '0000-00-00 00:00:00'\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "KHIPU_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 10
+        },
+        {
+          "cid": 1,
+          "name": "CORD_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 10
+        },
+        {
+          "cid": 2,
+          "name": "CTO_CLUSTER_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 70
+        },
+        {
+          "cid": 3,
+          "name": "ORDINAL",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 13
+        },
+        {
+          "cid": 4,
+          "name": "START_POSITION",
+          "type": "decimal(19,4)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 40
+        },
+        {
+          "cid": 5,
+          "name": "END_POSITION",
+          "type": "decimal(19,4)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 41
+        },
+        {
+          "cid": 6,
+          "name": "NUM_CANUTOS",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 12
+        },
+        {
+          "cid": 7,
+          "name": "CANUTO_LEVEL",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 8,
+          "name": "SPACING",
+          "type": "decimal(19,3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 14
+        },
+        {
+          "cid": 9,
+          "name": "BEG_CANUTO",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 31
+        },
+        {
+          "cid": 10,
+          "name": "END_CANUTO",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 34
+        },
+        {
+          "cid": 11,
+          "name": "CREATED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 2
+        },
+        {
+          "cid": 12,
+          "name": "CREATED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "current_timestamp",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 45
+        },
+        {
+          "cid": 13,
+          "name": "CHANGED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 2
+        },
+        {
+          "cid": 14,
+          "name": "CHANGED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "'0000-00-00 00:00:00'",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 69
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {}
+    },
+    "color_operator_dc": {
+      "rows": 6,
+      "ddl": "CREATE TABLE `color_operator_dc` (\n  `OPERATOR` varchar(3) DEFAULT NULL\n,  `OPERATOR_DESCR` varchar(120) DEFAULT NULL\n,  `NOTES` varchar(2000) DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "OPERATOR",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 6
+        },
+        {
+          "cid": 1,
+          "name": "OPERATOR_DESCR",
+          "type": "varchar(120)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 4
+        },
+        {
+          "cid": 2,
+          "name": "NOTES",
+          "type": "varchar(2000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 6
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {},
+      "records": [
+        {
+          "_row": 1,
+          "operator": "-",
+          "operator_descr": "barber pole",
+          "notes": "ascher code for two components of different colors twisted together"
+        },
+        {
+          "_row": 2,
+          "operator": ":",
+          "operator_descr": "mottled",
+          "notes": "components are spun from more than one color, resulting in an irregular mottled appearance"
+        },
+        {
+          "_row": 3,
+          "operator": "*",
+          "operator_descr": "special operator",
+          "notes": "see khipu databooks"
+        },
+        {
+          "_row": 4,
+          "operator": "**",
+          "operator_descr": "special operator",
+          "notes": "found on dahlsberg khipu"
+        },
+        {
+          "_row": 5,
+          "operator": "*_",
+          "operator_descr": "special operator",
+          "notes": "see databooks.  found on dahslberg khipu"
+        },
+        {
+          "_row": 6,
+          "operator": "%",
+          "operator_descr": "con elemento",
+          "notes": "used in Hugo Peyera's descriptions"
+        }
+      ]
+    },
+    "cord": {
+      "rows": 54403,
+      "ddl": "CREATE TABLE `cord` (\n  `KHIPU_ID` integer DEFAULT NULL\n,  `CORD_ID` integer NOT NULL DEFAULT '0'\n,  `TWIST_ANGLE` decimal(19,4) DEFAULT NULL\n,  `THICKNESS` decimal(19,4) DEFAULT NULL\n,  `FIBER` varchar(3) DEFAULT NULL\n,  `TERMINATION` varchar(3) DEFAULT NULL\n,  `PENDANT_FROM` integer DEFAULT NULL\n,  `ATTACHED_TO` integer DEFAULT NULL\n,  `ATTACHMENT_TYPE` varchar(3) DEFAULT NULL\n,  `CLUSTER_ID` integer DEFAULT NULL\n,  `CLUSTER_ORDINAL` integer DEFAULT NULL\n,  `CORD_ORDINAL` integer DEFAULT NULL\n,  `ATTACH_POS` decimal(19,3) DEFAULT NULL\n,  `CORD_LENGTH` decimal(19,3) DEFAULT NULL\n,  `CREATED_BY` varchar(80) DEFAULT NULL\n,  `CREATED_ON` timestamp NOT NULL DEFAULT current_timestamp \n,  `CHANGED_BY` varchar(80) DEFAULT NULL\n,  `CHANGED_ON` timestamp NOT NULL DEFAULT '0000-00-00 00:00:00'\n,  `CORD_LEVEL` integer DEFAULT NULL\n,  `CORD_NOTES` varchar(2000) DEFAULT NULL\n,  `TWIST` varchar(80) DEFAULT NULL\n,  `CORD_CLASSIFICATION` varchar(80) DEFAULT NULL\n,  `INVESTIGATOR_CORD_NUM` integer DEFAULT NULL\n,  `CANUTO_ORDINAL` integer DEFAULT NULL\n,  `CANUTO_ID` integer DEFAULT NULL\n,  PRIMARY KEY (`CORD_ID`)\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "KHIPU_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 612
+        },
+        {
+          "cid": 1,
+          "name": "CORD_ID",
+          "type": "INTEGER",
+          "notnull": 1,
+          "dflt_value": "'0'",
+          "pk": 1,
+          "nulls": 0,
+          "distinct_nonnull": 54403
+        },
+        {
+          "cid": 2,
+          "name": "TWIST_ANGLE",
+          "type": "decimal(19,4)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 9199,
+          "distinct_nonnull": 2
+        },
+        {
+          "cid": 3,
+          "name": "THICKNESS",
+          "type": "decimal(19,4)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 55
+        },
+        {
+          "cid": 4,
+          "name": "FIBER",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 6,
+          "distinct_nonnull": 8
+        },
+        {
+          "cid": 5,
+          "name": "TERMINATION",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 7,
+          "distinct_nonnull": 8
+        },
+        {
+          "cid": 6,
+          "name": "PENDANT_FROM",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 9605
+        },
+        {
+          "cid": 7,
+          "name": "ATTACHED_TO",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 9199,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 8,
+          "name": "ATTACHMENT_TYPE",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 959,
+          "distinct_nonnull": 4
+        },
+        {
+          "cid": 9,
+          "name": "CLUSTER_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 14843
+        },
+        {
+          "cid": 10,
+          "name": "CLUSTER_ORDINAL",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 161
+        },
+        {
+          "cid": 11,
+          "name": "CORD_ORDINAL",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1650
+        },
+        {
+          "cid": 12,
+          "name": "ATTACH_POS",
+          "type": "decimal(19,3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 126
+        },
+        {
+          "cid": 13,
+          "name": "CORD_LENGTH",
+          "type": "decimal(19,3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 263
+        },
+        {
+          "cid": 14,
+          "name": "CREATED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 12
+        },
+        {
+          "cid": 15,
+          "name": "CREATED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "current_timestamp",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 231
+        },
+        {
+          "cid": 16,
+          "name": "CHANGED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 143,
+          "distinct_nonnull": 13
+        },
+        {
+          "cid": 17,
+          "name": "CHANGED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "'0000-00-00 00:00:00'",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 32226
+        },
+        {
+          "cid": 18,
+          "name": "CORD_LEVEL",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 9
+        },
+        {
+          "cid": 19,
+          "name": "CORD_NOTES",
+          "type": "varchar(2000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 7369,
+          "distinct_nonnull": 1037
+        },
+        {
+          "cid": 20,
+          "name": "TWIST",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 66,
+          "distinct_nonnull": 4
+        },
+        {
+          "cid": 21,
+          "name": "CORD_CLASSIFICATION",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 1218,
+          "distinct_nonnull": 14
+        },
+        {
+          "cid": 22,
+          "name": "INVESTIGATOR_CORD_NUM",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 9267,
+          "distinct_nonnull": 1405
+        },
+        {
+          "cid": 23,
+          "name": "CANUTO_ORDINAL",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 9267,
+          "distinct_nonnull": 61
+        },
+        {
+          "cid": 24,
+          "name": "CANUTO_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 9267,
+          "distinct_nonnull": 236
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [
+        {
+          "seq": 0,
+          "name": "idx_cord_pendant_inx",
+          "unique": 0,
+          "origin": "c",
+          "partial": 0
+        },
+        {
+          "seq": 1,
+          "name": "idx_cord_khipu_inx",
+          "unique": 0,
+          "origin": "c",
+          "partial": 0
+        }
+      ],
+      "domains": {
+        "cord_level": [
+          {
+            "code": -3,
+            "n": 24
+          },
+          {
+            "code": -2,
+            "n": 54
+          },
+          {
+            "code": -1,
+            "n": 154
+          },
+          {
+            "code": 1,
+            "n": 38854
+          },
+          {
+            "code": 2,
+            "n": 13499
+          },
+          {
+            "code": 3,
+            "n": 1561
+          },
+          {
+            "code": 4,
+            "n": 232
+          },
+          {
+            "code": 5,
+            "n": 22
+          },
+          {
+            "code": 6,
+            "n": 3
+          }
+        ],
+        "cord_classification": [
+          {
+            "code": null,
+            "n": 1218
+          },
+          {
+            "code": "",
+            "n": 51947
+          },
+          {
+            "code": "A",
+            "n": 91
+          },
+          {
+            "code": "B",
+            "n": 70
+          },
+          {
+            "code": "C",
+            "n": 96
+          },
+          {
+            "code": "F",
+            "n": 15
+          },
+          {
+            "code": "K",
+            "n": 110
+          },
+          {
+            "code": "M",
+            "n": 502
+          },
+          {
+            "code": "PA",
+            "n": 33
+          },
+          {
+            "code": "S",
+            "n": 29
+          },
+          {
+            "code": "T",
+            "n": 249
+          },
+          {
+            "code": "TPA",
+            "n": 3
+          },
+          {
+            "code": "U",
+            "n": 8
+          },
+          {
+            "code": "X",
+            "n": 2
+          },
+          {
+            "code": "Z",
+            "n": 30
+          }
+        ],
+        "twist": [
+          {
+            "code": null,
+            "n": 66
+          },
+          {
+            "code": "",
+            "n": 1105
+          },
+          {
+            "code": "S",
+            "n": 41569
+          },
+          {
+            "code": "U",
+            "n": 8261
+          },
+          {
+            "code": "Z",
+            "n": 3402
+          }
+        ],
+        "attachment_type": [
+          {
+            "code": null,
+            "n": 959
+          },
+          {
+            "code": "",
+            "n": 1497
+          },
+          {
+            "code": "R",
+            "n": 14328
+          },
+          {
+            "code": "U",
+            "n": 23915
+          },
+          {
+            "code": "V",
+            "n": 13704
+          }
+        ],
+        "fiber": [
+          {
+            "code": null,
+            "n": 6
+          },
+          {
+            "code": "",
+            "n": 22995
+          },
+          {
+            "code": "AH",
+            "n": 45
+          },
+          {
+            "code": "CC",
+            "n": 106
+          },
+          {
+            "code": "CL",
+            "n": 1373
+          },
+          {
+            "code": "CN",
+            "n": 28895
+          },
+          {
+            "code": "H",
+            "n": 226
+          },
+          {
+            "code": "V",
+            "n": 91
+          },
+          {
+            "code": "W",
+            "n": 666
+          }
+        ],
+        "termination": [
+          {
+            "code": null,
+            "n": 7
+          },
+          {
+            "code": "",
+            "n": 1702
+          },
+          {
+            "code": "B",
+            "n": 9392
+          },
+          {
+            "code": "C",
+            "n": 7
+          },
+          {
+            "code": "D",
+            "n": 54
+          },
+          {
+            "code": "K",
+            "n": 37692
+          },
+          {
+            "code": "R",
+            "n": 2190
+          },
+          {
+            "code": "TT",
+            "n": 359
+          },
+          {
+            "code": "U",
+            "n": 3000
+          }
+        ]
+      }
+    },
+    "cord_classification_dc": {
+      "rows": 0,
+      "ddl": "CREATE TABLE `cord_classification_dc` (\n  `AS_DESCR` varchar(100) DEFAULT NULL\n,  `UR_DESCR` varchar(100) DEFAULT NULL\n,  `NOTES` varchar(1000) DEFAULT NULL\n,  `CLASSIFICATION_CD` varchar(3) DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "AS_DESCR",
+          "type": "varchar(100)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 0
+        },
+        {
+          "cid": 1,
+          "name": "UR_DESCR",
+          "type": "varchar(100)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 0
+        },
+        {
+          "cid": 2,
+          "name": "NOTES",
+          "type": "varchar(1000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 0
+        },
+        {
+          "cid": 3,
+          "name": "CLASSIFICATION_CD",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 0
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {},
+      "records": []
+    },
+    "cord_cluster": {
+      "rows": 14847,
+      "ddl": "CREATE TABLE `cord_cluster` (\n  `KHIPU_ID` integer DEFAULT NULL\n,  `CORD_ID` integer DEFAULT NULL\n,  `CLUSTER_ID` integer NOT NULL DEFAULT '0'\n,  `ORDINAL` integer DEFAULT NULL\n,  `START_POSITION` decimal(19,3) DEFAULT NULL\n,  `END_POSITION` decimal(19,3) DEFAULT NULL\n,  `NUM_CORDS` integer DEFAULT NULL\n,  `CLUSTER_LEVEL` integer DEFAULT NULL\n,  `SPACING` decimal(19,3) DEFAULT NULL\n,  `BEG_CORD` integer DEFAULT NULL\n,  `END_CORD` integer DEFAULT NULL\n,  `CREATED_BY` varchar(80) DEFAULT NULL\n,  `CREATED_ON` timestamp NOT NULL DEFAULT current_timestamp \n,  `CHANGED_BY` varchar(80) DEFAULT NULL\n,  `CHANGED_ON` timestamp NOT NULL DEFAULT '0000-00-00 00:00:00'\n,  `GROUPING_CLASS` varchar(20) DEFAULT NULL\n,  `BEG_INV_CORD` integer DEFAULT NULL\n,  `END_INV_CORD` integer DEFAULT NULL\n,  PRIMARY KEY (`CLUSTER_ID`)\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "KHIPU_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 604
+        },
+        {
+          "cid": 1,
+          "name": "CORD_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 7878
+        },
+        {
+          "cid": 2,
+          "name": "CLUSTER_ID",
+          "type": "INTEGER",
+          "notnull": 1,
+          "dflt_value": "'0'",
+          "pk": 1,
+          "nulls": 0,
+          "distinct_nonnull": 14847
+        },
+        {
+          "cid": 3,
+          "name": "ORDINAL",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 432
+        },
+        {
+          "cid": 4,
+          "name": "START_POSITION",
+          "type": "decimal(19,3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 657
+        },
+        {
+          "cid": 5,
+          "name": "END_POSITION",
+          "type": "decimal(19,3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 684
+        },
+        {
+          "cid": 6,
+          "name": "NUM_CORDS",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 61
+        },
+        {
+          "cid": 7,
+          "name": "CLUSTER_LEVEL",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 8
+        },
+        {
+          "cid": 8,
+          "name": "SPACING",
+          "type": "decimal(19,3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 210
+        },
+        {
+          "cid": 9,
+          "name": "BEG_CORD",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 766
+        },
+        {
+          "cid": 10,
+          "name": "END_CORD",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 769
+        },
+        {
+          "cid": 11,
+          "name": "CREATED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 11
+        },
+        {
+          "cid": 12,
+          "name": "CREATED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "current_timestamp",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 8581
+        },
+        {
+          "cid": 13,
+          "name": "CHANGED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 618,
+          "distinct_nonnull": 13
+        },
+        {
+          "cid": 14,
+          "name": "CHANGED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "'0000-00-00 00:00:00'",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 11362
+        },
+        {
+          "cid": 15,
+          "name": "GROUPING_CLASS",
+          "type": "varchar(20)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 114,
+          "distinct_nonnull": 11
+        },
+        {
+          "cid": 16,
+          "name": "BEG_INV_CORD",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 1265,
+          "distinct_nonnull": 567
+        },
+        {
+          "cid": 17,
+          "name": "END_INV_CORD",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 1265,
+          "distinct_nonnull": 577
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [
+        {
+          "seq": 0,
+          "name": "idx_cord_cluster_cord_inx",
+          "unique": 0,
+          "origin": "c",
+          "partial": 0
+        },
+        {
+          "seq": 1,
+          "name": "idx_cord_cluster_khipu_inx",
+          "unique": 0,
+          "origin": "c",
+          "partial": 0
+        }
+      ],
+      "domains": {
+        "grouping_class": [
+          {
+            "code": null,
+            "n": 114
+          },
+          {
+            "code": "",
+            "n": 13828
+          },
+          {
+            "code": "A",
+            "n": 11
+          },
+          {
+            "code": "B",
+            "n": 9
+          },
+          {
+            "code": "C",
+            "n": 10
+          },
+          {
+            "code": "F",
+            "n": 4
+          },
+          {
+            "code": "K",
+            "n": 122
+          },
+          {
+            "code": "M",
+            "n": 476
+          },
+          {
+            "code": "PA",
+            "n": 34
+          },
+          {
+            "code": "T",
+            "n": 234
+          },
+          {
+            "code": "TPA",
+            "n": 3
+          },
+          {
+            "code": "X",
+            "n": 2
+          }
+        ],
+        "cluster_level": [
+          {
+            "code": -3,
+            "n": 24
+          },
+          {
+            "code": -2,
+            "n": 17
+          },
+          {
+            "code": 1,
+            "n": 6733
+          },
+          {
+            "code": 2,
+            "n": 6919
+          },
+          {
+            "code": 3,
+            "n": 922
+          },
+          {
+            "code": 4,
+            "n": 193
+          },
+          {
+            "code": 5,
+            "n": 33
+          },
+          {
+            "code": 6,
+            "n": 6
+          }
+        ]
+      }
+    },
+    "fiber_dc": {
+      "rows": 11,
+      "ddl": "CREATE TABLE `fiber_dc` (\n  `FIBER_CD` varchar(3) DEFAULT NULL\n,  `FIBER_DESCR` varchar(100) DEFAULT NULL\n,  `NOTES` varchar(1000) DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "FIBER_CD",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 11
+        },
+        {
+          "cid": 1,
+          "name": "FIBER_DESCR",
+          "type": "varchar(100)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 11
+        },
+        {
+          "cid": 2,
+          "name": "NOTES",
+          "type": "varchar(1000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 5
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {},
+      "records": [
+        {
+          "_row": 1,
+          "fiber_cd": "A",
+          "fiber_descr": "alpaca",
+          "notes": ""
+        },
+        {
+          "_row": 2,
+          "fiber_cd": "L",
+          "fiber_descr": "llama",
+          "notes": ""
+        },
+        {
+          "_row": 3,
+          "fiber_cd": "CN",
+          "fiber_descr": "cotton",
+          "notes": ""
+        },
+        {
+          "_row": 4,
+          "fiber_cd": "W",
+          "fiber_descr": "wool",
+          "notes": "sheep's wool"
+        },
+        {
+          "_row": 5,
+          "fiber_cd": "V",
+          "fiber_descr": "vegetal",
+          "notes": "vegetal fiber, undetermined"
+        },
+        {
+          "_row": 6,
+          "fiber_cd": "CL",
+          "fiber_descr": "camelid: llama or alpaca",
+          "notes": ""
+        },
+        {
+          "_row": 7,
+          "fiber_cd": "CC",
+          "fiber_descr": "cotton & camelid",
+          "notes": ""
+        },
+        {
+          "_row": 8,
+          "fiber_cd": "CW",
+          "fiber_descr": "cotton & wool",
+          "notes": ""
+        },
+        {
+          "_row": 9,
+          "fiber_cd": "X",
+          "fiber_descr": "indeterminable",
+          "notes": "fiber classification cannot be determined"
+        },
+        {
+          "_row": 10,
+          "fiber_cd": "H",
+          "fiber_descr": "human hair",
+          "notes": ""
+        },
+        {
+          "_row": 11,
+          "fiber_cd": "AH",
+          "fiber_descr": "animal hair",
+          "notes": "as described by Aschers; don't know what kind of animal"
+        }
+      ]
+    },
+    "grouping_class_dc": {
+      "rows": 12,
+      "ddl": "CREATE TABLE `grouping_class_dc` (\n  `CLASS_CODE` varchar(20) DEFAULT NULL\n,  `CLASS_DESCRIPTION` varchar(200) DEFAULT NULL\n,  `NOTES` varchar(2000) DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "CLASS_CODE",
+          "type": "varchar(20)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 12
+        },
+        {
+          "cid": 1,
+          "name": "CLASS_DESCRIPTION",
+          "type": "varchar(200)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 7
+        },
+        {
+          "cid": 2,
+          "name": "NOTES",
+          "type": "varchar(2000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 8
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {},
+      "records": [
+        {
+          "_row": 1,
+          "class_code": "T",
+          "class_description": "top cords",
+          "notes": "strings which \"hang\" in the opposite direction from most pendant cords"
+        },
+        {
+          "_row": 2,
+          "class_code": "PA",
+          "class_description": "loop pendants",
+          "notes": "pendant strings tied to the primary cord at both ends"
+        },
+        {
+          "_row": 3,
+          "class_code": "M",
+          "class_description": "marker",
+          "notes": "tassels, miscellaneous strings and other things attached to a primary cord"
+        },
+        {
+          "_row": 4,
+          "class_code": "K",
+          "class_description": "knot",
+          "notes": "could be a marker knot, or a knot joining two khipu together"
+        },
+        {
+          "_row": 5,
+          "class_code": "TPA",
+          "class_description": "top loop pendant",
+          "notes": "a loop pendant which \"hangs\" in the opposite direction from the majority of other pendants"
+        },
+        {
+          "_row": 6,
+          "class_code": "X",
+          "class_description": "extension",
+          "notes": "an extension to the cord which is not a normal pendant but not a part of the main cord (eg, comes out of the terminal or beginning knot)"
+        },
+        {
+          "_row": 7,
+          "class_code": "A",
+          "class_description": "side",
+          "notes": "a side of a wooden bar"
+        },
+        {
+          "_row": 8,
+          "class_code": "B",
+          "class_description": "side",
+          "notes": "a side of a wooden bar"
+        },
+        {
+          "_row": 9,
+          "class_code": "C",
+          "class_description": "side",
+          "notes": "a side of a wooden bar"
+        },
+        {
+          "_row": 10,
+          "class_code": "D",
+          "class_description": "side",
+          "notes": " a side of a wooden bar"
+        },
+        {
+          "_row": 11,
+          "class_code": "E",
+          "class_description": "side",
+          "notes": "a side of a wooden bar"
+        },
+        {
+          "_row": 12,
+          "class_code": "F",
+          "class_description": "side",
+          "notes": "a side of a wooden bar"
+        }
+      ]
+    },
+    "khipu_main": {
+      "rows": 619,
+      "ddl": "CREATE TABLE \"khipu_main\" (\n\"KHIPU_ID\" INTEGER,\n  \"EARLIEST_AGE\" TEXT,\n  \"LATEST_AGE\" TEXT,\n  \"PROVENANCE\" TEXT,\n  \"DATE_DISCOVERED\" TEXT,\n  \"DISCOVERED_BY\" TEXT,\n  \"MUSEUM_DESCR\" TEXT,\n  \"MUSEUM_NAME\" TEXT,\n  \"NICKNAME\" TEXT,\n  \"MUSEUM_NUM\" TEXT,\n  \"CONDITIONOFKHIPU\" TEXT,\n  \"REGION\" TEXT,\n  \"INVESTIGATOR_NUM\" TEXT,\n  \"COMPLETE\" REAL,\n  \"CREATED_BY\" TEXT,\n  \"CREATED_ON\" TEXT,\n  \"CHANGED_BY\" TEXT,\n  \"CHANGED_ON\" TEXT,\n  \"DUPLICATE_FLAG\" REAL,\n  \"DUPLICATE_ID\" REAL,\n  \"ARCHIVE_NUM\" REAL,\n  \"orig_inv_num\" TEXT,\n  \"NOTES\" TEXT\n, OKR_NUM LONGTEXT)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "KHIPU_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 619
+        },
+        {
+          "cid": 1,
+          "name": "EARLIEST_AGE",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 97,
+          "distinct_nonnull": 2
+        },
+        {
+          "cid": 2,
+          "name": "LATEST_AGE",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 97,
+          "distinct_nonnull": 3
+        },
+        {
+          "cid": 3,
+          "name": "PROVENANCE",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 61
+        },
+        {
+          "cid": 4,
+          "name": "DATE_DISCOVERED",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 97,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 5,
+          "name": "DISCOVERED_BY",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 97,
+          "distinct_nonnull": 4
+        },
+        {
+          "cid": 6,
+          "name": "MUSEUM_DESCR",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 97,
+          "distinct_nonnull": 33
+        },
+        {
+          "cid": 7,
+          "name": "MUSEUM_NAME",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 73
+        },
+        {
+          "cid": 8,
+          "name": "NICKNAME",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 97,
+          "distinct_nonnull": 42
+        },
+        {
+          "cid": 9,
+          "name": "MUSEUM_NUM",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 536
+        },
+        {
+          "cid": 10,
+          "name": "CONDITIONOFKHIPU",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 97,
+          "distinct_nonnull": 3
+        },
+        {
+          "cid": 11,
+          "name": "REGION",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 97,
+          "distinct_nonnull": 12
+        },
+        {
+          "cid": 12,
+          "name": "INVESTIGATOR_NUM",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 619
+        },
+        {
+          "cid": 13,
+          "name": "COMPLETE",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 97,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 14,
+          "name": "CREATED_BY",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 11
+        },
+        {
+          "cid": 15,
+          "name": "CREATED_ON",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 523
+        },
+        {
+          "cid": 16,
+          "name": "CHANGED_BY",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 57,
+          "distinct_nonnull": 12
+        },
+        {
+          "cid": 17,
+          "name": "CHANGED_ON",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 423
+        },
+        {
+          "cid": 18,
+          "name": "DUPLICATE_FLAG",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 97,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 19,
+          "name": "DUPLICATE_ID",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 97,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 20,
+          "name": "ARCHIVE_NUM",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 97,
+          "distinct_nonnull": 7
+        },
+        {
+          "cid": 21,
+          "name": "orig_inv_num",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 617
+        },
+        {
+          "cid": 22,
+          "name": "NOTES",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 126,
+          "distinct_nonnull": 392
+        },
+        {
+          "cid": 23,
+          "name": "OKR_NUM",
+          "type": "LONGTEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 619
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {
+        "archive_num": [
+          {
+            "code": null,
+            "n": 97
+          },
+          {
+            "code": 0.0,
+            "n": 389
+          },
+          {
+            "code": 100.0,
+            "n": 21
+          },
+          {
+            "code": 200.0,
+            "n": 37
+          },
+          {
+            "code": 201.0,
+            "n": 15
+          },
+          {
+            "code": 202.0,
+            "n": 8
+          },
+          {
+            "code": 300.0,
+            "n": 30
+          },
+          {
+            "code": 301.0,
+            "n": 22
+          }
+        ],
+        "region": [
+          {
+            "code": null,
+            "n": 97
+          },
+          {
+            "code": "",
+            "n": 387
+          },
+          {
+            "code": " ",
+            "n": 1
+          },
+          {
+            "code": "\"Central Coast, Peru\"",
+            "n": 27
+          },
+          {
+            "code": "\"Inka, Late Horizon\"",
+            "n": 18
+          },
+          {
+            "code": "\"Inka, Playa Miller\"",
+            "n": 1
+          },
+          {
+            "code": "\"North-Central Coast, Peru\"",
+            "n": 2
+          },
+          {
+            "code": "\"South Coast, Peru\"",
+            "n": 19
+          },
+          {
+            "code": "Chachapoyas",
+            "n": 22
+          },
+          {
+            "code": "Nazca",
+            "n": 6
+          },
+          {
+            "code": "Puruchuco",
+            "n": 24
+          },
+          {
+            "code": "near Lima",
+            "n": 1
+          },
+          {
+            "code": "unknown",
+            "n": 14
+          }
+        ],
+        "provenance": [
+          {
+            "code": "",
+            "n": 172
+          },
+          {
+            "code": " ",
+            "n": 1
+          },
+          {
+            "code": "\"Chancay, Central Coast\"",
+            "n": 5
+          },
+          {
+            "code": "\"Cieneguilla, Valle de Lurin\"",
+            "n": 2
+          },
+          {
+            "code": "\"Hacienda Copara, Nazca\"",
+            "n": 1
+          },
+          {
+            "code": "\"Hda. Huando, Chancay\"",
+            "n": 1
+          },
+          {
+            "code": "\"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)\"",
+            "n": 3
+          },
+          {
+            "code": "\"Huando, Chancay, Peru (Gaffron Collection)\"",
+            "n": 1
+          },
+          {
+            "code": "\"Huaura Valley, near Lima, on Santa Rosalia Hacienda\"",
+            "n": 1
+          },
+          {
+            "code": "\"Ica Valley, near Callango\"",
+            "n": 2
+          },
+          {
+            "code": "\"La puntilla, between Paracas and Pisco\"",
+            "n": 1
+          },
+          {
+            "code": "\"Maranga, Huaca 1\"",
+            "n": 1
+          },
+          {
+            "code": "\"Peru, Fundort: Pachacmac\"",
+            "n": 1
+          },
+          {
+            "code": "\"Playa Miller #6, Arica, Chile\"",
+            "n": 5
+          },
+          {
+            "code": "\"Pueblo Libre, Lima, Peru\"",
+            "n": 3
+          },
+          {
+            "code": "\"Santa Clara, Nazca\"",
+            "n": 1
+          },
+          {
+            "code": "Aankoop",
+            "n": 1
+          },
+          {
+            "code": "Acari",
+            "n": 1
+          },
+          {
+            "code": "Armatambo, Huaca San Pedro",
+            "n": 11
+          },
+          {
+            "code": "Armatambo, Lima, Central Coast",
+            "n": 1
+          },
+          {
+            "code": "Atarco",
+            "n": 6
+          },
+          {
+            "code": "Between Ica and Pisco",
+            "n": 8
+          },
+          {
+            "code": "Cajamarquilla",
+            "n": 4
+          },
+          {
+            "code": "Chuquitanta",
+            "n": 4
+          },
+          {
+            "code": "Costa Central, Huacho",
+            "n": 1
+          },
+          {
+            "code": "Costa Sur",
+            "n": 2
+          },
+          {
+            "code": "Cuzco",
+            "n": 1
+          },
+          {
+            "code": "Donation from the collection Belli",
+            "n": 1
+          },
+          {
+            "code": "Hacienda Ullujalla y Callengo",
+            "n": 7
+          },
+          {
+            "code": "Huaca San Pedro, Armatambo",
+            "n": 2
+          },
+          {
+            "code": "Huacho",
+            "n": 6
+          },
+          {
+            "code": "Huaquerones",
+            "n": 19
+          },
+          {
+            "code": "Huari",
+            "n": 1
+          },
+          {
+            "code": "Ica",
+            "n": 49
+          },
+          {
+            "code": "Ica/Pisco",
+            "n": 3
+          },
+          {
+            "code": "Incahuasi",
+            "n": 52
+          },
+          {
+            "code": "La Molina",
+            "n": 1
+          },
+          {
+            "code": "Leymebamba",
+            "n": 22
+          },
+          {
+            "code": "Lima",
+            "n": 1
+          },
+          {
+            "code": "Lluta Valley",
+            "n": 4
+          },
+          {
+            "code": "Marquez",
+            "n": 6
+          },
+          {
+            "code": "Mollepampa",
+            "n": 1
+          },
+          {
+            "code": "Monte de Cacatilla, Valle de Nazca",
+            "n": 1
+          },
+          {
+            "code": "Nazca",
+            "n": 13
+          },
+          {
+            "code": "Ocucaje",
+            "n": 4
+          },
+          {
+            "code": "Pachacamac",
+            "n": 90
+          },
+          {
+            "code": "Paracas",
+            "n": 7
+          },
+          {
+            "code": "Peru",
+            "n": 5
+          },
+          {
+            "code": "Pisco",
+            "n": 3
+          },
+          {
+            "code": "Rancho San Juan, Ica Valley",
+            "n": 2
+          },
+          {
+            "code": "Región Sur, Quillagua, Valle de Loa",
+            "n": 1
+          },
+          {
+            "code": "Santa",
+            "n": 6
+          },
+          {
+            "code": "Tambo Colorado",
+            "n": 4
+          },
+          {
+            "code": "Ullujaya, Ocucaje, Ica",
+            "n": 2
+          },
+          {
+            "code": "Unknown",
+            "n": 2
+          },
+          {
+            "code": "Valle de Ica Hacienda Callango Ocucaje",
+            "n": 8
+          },
+          {
+            "code": "Valle de Pisco",
+            "n": 1
+          },
+          {
+            "code": "foothills of Cerro Solar",
+            "n": 1
+          },
+          {
+            "code": "near Lima",
+            "n": 6
+          },
+          {
+            "code": "probably Central Coast Late Period",
+            "n": 1
+          },
+          {
+            "code": "unknown",
+            "n": 46
+          }
+        ],
+        "earliest_age": [
+          {
+            "code": null,
+            "n": 97
+          },
+          {
+            "code": "0000-00-00",
+            "n": 502
+          },
+          {
+            "code": "1600-01-01",
+            "n": 20
+          }
+        ],
+        "latest_age": [
+          {
+            "code": null,
+            "n": 97
+          },
+          {
+            "code": "0000-00-00",
+            "n": 502
+          },
+          {
+            "code": "1600-01-01",
+            "n": 19
+          },
+          {
+            "code": "1630-01-01",
+            "n": 1
+          }
+        ],
+        "conditionofkhipu": [
+          {
+            "code": null,
+            "n": 97
+          },
+          {
+            "code": "",
+            "n": 510
+          },
+          {
+            "code": " ",
+            "n": 1
+          },
+          {
+            "code": "Fragmentary",
+            "n": 11
+          }
+        ]
+      }
+    },
+    "knot": {
+      "rows": 110677,
+      "ddl": "CREATE TABLE \"knot\" (\n\"CORD_ID\" INTEGER,\n  \"TYPE_CODE\" TEXT,\n  \"DIRECTION\" TEXT,\n  \"knot_value_type\" INTEGER,\n  \"CLUSTER_ID\" INTEGER,\n  \"KNOT_ID\" INTEGER,\n  \"KNOT_ORDINAL\" REAL,\n  \"CLUSTER_ORDINAL\" REAL,\n  \"CREATED_BY\" TEXT,\n  \"CREATED_ON\" TEXT,\n  \"CHANGED_BY\" TEXT,\n  \"CHANGED_ON\" TEXT,\n  \"NUM_TURNS\" REAL,\n  \"AXIS_ORIENTATION\" TEXT\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "CORD_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 37206
+        },
+        {
+          "cid": 1,
+          "name": "TYPE_CODE",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 10
+        },
+        {
+          "cid": 2,
+          "name": "DIRECTION",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 5
+        },
+        {
+          "cid": 3,
+          "name": "knot_value_type",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 39
+        },
+        {
+          "cid": 4,
+          "name": "CLUSTER_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 60168
+        },
+        {
+          "cid": 5,
+          "name": "KNOT_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 110677
+        },
+        {
+          "cid": 6,
+          "name": "KNOT_ORDINAL",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 25689,
+          "distinct_nonnull": 29
+        },
+        {
+          "cid": 7,
+          "name": "CLUSTER_ORDINAL",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 25689,
+          "distinct_nonnull": 22
+        },
+        {
+          "cid": 8,
+          "name": "CREATED_BY",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 11
+        },
+        {
+          "cid": 9,
+          "name": "CREATED_ON",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 242
+        },
+        {
+          "cid": 10,
+          "name": "CHANGED_BY",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 1759,
+          "distinct_nonnull": 13
+        },
+        {
+          "cid": 11,
+          "name": "CHANGED_ON",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 38336
+        },
+        {
+          "cid": 12,
+          "name": "NUM_TURNS",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 25689,
+          "distinct_nonnull": 19
+        },
+        {
+          "cid": 13,
+          "name": "AXIS_ORIENTATION",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 20065,
+          "distinct_nonnull": 4
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {
+        "type_code": [
+          {
+            "code": "",
+            "n": 152
+          },
+          {
+            "code": "''",
+            "n": 253
+          },
+          {
+            "code": "BL",
+            "n": 14
+          },
+          {
+            "code": "E",
+            "n": 8356
+          },
+          {
+            "code": "EE",
+            "n": 75
+          },
+          {
+            "code": "L",
+            "n": 26380
+          },
+          {
+            "code": "LL",
+            "n": 17
+          },
+          {
+            "code": "S",
+            "n": 75055
+          },
+          {
+            "code": "SP",
+            "n": 247
+          },
+          {
+            "code": "TF",
+            "n": 128
+          }
+        ],
+        "direction": [
+          {
+            "code": "",
+            "n": 34
+          },
+          {
+            "code": "S",
+            "n": 32082
+          },
+          {
+            "code": "U",
+            "n": 12531
+          },
+          {
+            "code": "Z",
+            "n": 66028
+          },
+          {
+            "code": "null",
+            "n": 2
+          }
+        ],
+        "knot_value_type": [
+          {
+            "code": 0,
+            "n": 212
+          },
+          {
+            "code": 1,
+            "n": 8582
+          },
+          {
+            "code": 2,
+            "n": 5886
+          },
+          {
+            "code": 3,
+            "n": 4173
+          },
+          {
+            "code": 4,
+            "n": 3972
+          },
+          {
+            "code": 5,
+            "n": 3726
+          },
+          {
+            "code": 6,
+            "n": 2938
+          },
+          {
+            "code": 7,
+            "n": 2369
+          },
+          {
+            "code": 8,
+            "n": 1861
+          },
+          {
+            "code": 9,
+            "n": 1294
+          },
+          {
+            "code": 10,
+            "n": 55724
+          },
+          {
+            "code": 11,
+            "n": 44
+          },
+          {
+            "code": 12,
+            "n": 19
+          },
+          {
+            "code": 13,
+            "n": 11
+          },
+          {
+            "code": 14,
+            "n": 2
+          },
+          {
+            "code": 15,
+            "n": 2
+          },
+          {
+            "code": 16,
+            "n": 1
+          },
+          {
+            "code": 20,
+            "n": 18
+          },
+          {
+            "code": 23,
+            "n": 1
+          },
+          {
+            "code": 30,
+            "n": 22
+          },
+          {
+            "code": 40,
+            "n": 15
+          },
+          {
+            "code": 44,
+            "n": 1
+          },
+          {
+            "code": 50,
+            "n": 12
+          },
+          {
+            "code": 60,
+            "n": 6
+          },
+          {
+            "code": 70,
+            "n": 4
+          },
+          {
+            "code": 80,
+            "n": 3
+          },
+          {
+            "code": 90,
+            "n": 1
+          },
+          {
+            "code": 100,
+            "n": 16379
+          },
+          {
+            "code": 200,
+            "n": 15
+          },
+          {
+            "code": 300,
+            "n": 11
+          },
+          {
+            "code": 400,
+            "n": 5
+          },
+          {
+            "code": 500,
+            "n": 4
+          },
+          {
+            "code": 600,
+            "n": 3
+          },
+          {
+            "code": 800,
+            "n": 1
+          },
+          {
+            "code": 1000,
+            "n": 3093
+          },
+          {
+            "code": 2500,
+            "n": 4
+          },
+          {
+            "code": 3000,
+            "n": 4
+          },
+          {
+            "code": 10000,
+            "n": 253
+          },
+          {
+            "code": 100000,
+            "n": 6
+          }
+        ],
+        "num_turns": [
+          {
+            "code": null,
+            "n": 25689
+          },
+          {
+            "code": 0.0,
+            "n": 63251
+          },
+          {
+            "code": 1.0,
+            "n": 8
+          },
+          {
+            "code": 2.0,
+            "n": 4727
+          },
+          {
+            "code": 3.0,
+            "n": 3395
+          },
+          {
+            "code": 4.0,
+            "n": 3363
+          },
+          {
+            "code": 5.0,
+            "n": 3139
+          },
+          {
+            "code": 6.0,
+            "n": 2474
+          },
+          {
+            "code": 7.0,
+            "n": 1953
+          },
+          {
+            "code": 8.0,
+            "n": 1491
+          },
+          {
+            "code": 9.0,
+            "n": 1032
+          },
+          {
+            "code": 10.0,
+            "n": 75
+          },
+          {
+            "code": 11.0,
+            "n": 43
+          },
+          {
+            "code": 12.0,
+            "n": 19
+          },
+          {
+            "code": 13.0,
+            "n": 11
+          },
+          {
+            "code": 14.0,
+            "n": 2
+          },
+          {
+            "code": 15.0,
+            "n": 2
+          },
+          {
+            "code": 16.0,
+            "n": 1
+          },
+          {
+            "code": 20.0,
+            "n": 1
+          },
+          {
+            "code": 23.0,
+            "n": 1
+          }
+        ],
+        "axis_orientation": [
+          {
+            "code": null,
+            "n": 20065
+          },
+          {
+            "code": "",
+            "n": 64559
+          },
+          {
+            "code": "AXD",
+            "n": 10521
+          },
+          {
+            "code": "AXU",
+            "n": 4145
+          },
+          {
+            "code": "U",
+            "n": 11387
+          }
+        ]
+      }
+    },
+    "knot_cluster": {
+      "rows": 60169,
+      "ddl": "CREATE TABLE `knot_cluster` (\n  `CORD_ID` integer DEFAULT NULL\n,  `CLUSTER_ID` integer NOT NULL DEFAULT '0'\n,  `START_POS` decimal(19,3) DEFAULT NULL\n,  `END_POS` decimal(19,3) DEFAULT NULL\n,  `TOTAL_VALUE` integer DEFAULT NULL\n,  `ORDINAL` integer DEFAULT NULL\n,  `NUM_KNOTS` integer DEFAULT NULL\n,  `NOTES` varchar(1000) DEFAULT NULL\n,  `CREATED_BY` varchar(80) DEFAULT NULL\n,  `CREATED_ON` timestamp NOT NULL DEFAULT current_timestamp \n,  `CHANGED_BY` varchar(80) DEFAULT NULL\n,  `CHANGED_ON` timestamp NOT NULL DEFAULT '0000-00-00 00:00:00'\n,  PRIMARY KEY (`CLUSTER_ID`)\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "CORD_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 37207
+        },
+        {
+          "cid": 1,
+          "name": "CLUSTER_ID",
+          "type": "INTEGER",
+          "notnull": 1,
+          "dflt_value": "'0'",
+          "pk": 1,
+          "nulls": 0,
+          "distinct_nonnull": 60169
+        },
+        {
+          "cid": 2,
+          "name": "START_POS",
+          "type": "decimal(19,3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 301
+        },
+        {
+          "cid": 3,
+          "name": "END_POS",
+          "type": "decimal(19,3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 12355,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 4,
+          "name": "TOTAL_VALUE",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 12355,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 5,
+          "name": "ORDINAL",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 7
+        },
+        {
+          "cid": 6,
+          "name": "NUM_KNOTS",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 15
+        },
+        {
+          "cid": 7,
+          "name": "NOTES",
+          "type": "varchar(1000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 12355,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 8,
+          "name": "CREATED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 11
+        },
+        {
+          "cid": 9,
+          "name": "CREATED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "current_timestamp",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 26642
+        },
+        {
+          "cid": 10,
+          "name": "CHANGED_BY",
+          "type": "varchar(80)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 856,
+          "distinct_nonnull": 13
+        },
+        {
+          "cid": 11,
+          "name": "CHANGED_ON",
+          "type": "timestamp",
+          "notnull": 1,
+          "dflt_value": "'0000-00-00 00:00:00'",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 32600
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [
+        {
+          "seq": 0,
+          "name": "idx_knot_cluster_cord_inx",
+          "unique": 0,
+          "origin": "c",
+          "partial": 0
+        }
+      ],
+      "domains": {
+        "total_value": [
+          {
+            "code": null,
+            "n": 12355
+          },
+          {
+            "code": 0,
+            "n": 47814
+          }
+        ]
+      }
+    },
+    "knot_type_dc": {
+      "rows": 8,
+      "ddl": "CREATE TABLE `knot_type_dc` (\n  `TYPE_CODE` varchar(3) DEFAULT NULL\n,  `TYPE_DESCR` varchar(100) DEFAULT NULL\n,  `NOTES` varchar(1000) DEFAULT NULL\n,  `CODE_ORDER` integer DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "TYPE_CODE",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 8
+        },
+        {
+          "cid": 1,
+          "name": "TYPE_DESCR",
+          "type": "varchar(100)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 8
+        },
+        {
+          "cid": 2,
+          "name": "NOTES",
+          "type": "varchar(1000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 5
+        },
+        {
+          "cid": 3,
+          "name": "CODE_ORDER",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 8
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {},
+      "records": [
+        {
+          "_row": 1,
+          "type_code": "L",
+          "type_descr": "long",
+          "notes": "",
+          "code_order": 1
+        },
+        {
+          "_row": 2,
+          "type_code": "E",
+          "type_descr": "figure eight",
+          "notes": "",
+          "code_order": 2
+        },
+        {
+          "_row": 3,
+          "type_code": "S",
+          "type_descr": "single",
+          "notes": "",
+          "code_order": 3
+        },
+        {
+          "_row": 4,
+          "type_code": "EE",
+          "type_descr": "double figure 8",
+          "notes": "",
+          "code_order": 4
+        },
+        {
+          "_row": 5,
+          "type_code": "LL",
+          "type_descr": "double long ",
+          "notes": "found in Dahlsberg khipu; appears something like a long knot with two axes.  Aschers give it a value of 3.",
+          "code_order": 5
+        },
+        {
+          "_row": 6,
+          "type_code": "BL",
+          "type_descr": "belted long knot",
+          "notes": "found on UR035; long knot with an extra wrap around the outside",
+          "code_order": 6
+        },
+        {
+          "_row": 7,
+          "type_code": "SP",
+          "type_descr": "Spiral Knot",
+          "notes": "Value like a long knot",
+          "code_order": 7
+        },
+        {
+          "_row": 8,
+          "type_code": "TF",
+          "type_descr": "turfted knot",
+          "notes": "value = 1",
+          "code_order": 8
+        }
+      ]
+    },
+    "pigmentation_dc": {
+      "rows": 1,
+      "ddl": "CREATE TABLE `pigmentation_dc` (\n  `PIGMENTATION_CODE` varchar(3) DEFAULT NULL\n,  `PIGMENTATION_DESCR` varchar(100) DEFAULT NULL\n,  `NOTES` varchar(1000) DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "PIGMENTATION_CODE",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 1,
+          "name": "PIGMENTATION_DESCR",
+          "type": "varchar(100)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        },
+        {
+          "cid": 2,
+          "name": "NOTES",
+          "type": "varchar(1000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {},
+      "records": [
+        {
+          "_row": 1,
+          "pigmentation_code": "X",
+          "pigmentation_descr": "indeterminable",
+          "notes": "pigmentation cannot be determined"
+        }
+      ]
+    },
+    "primary_cord": {
+      "rows": 633,
+      "ddl": "CREATE TABLE \"primary_cord\" (\n\"KHIPU_ID\" INTEGER,\n  \"PCORD_ID\" INTEGER,\n  \"STRUCTURE\" TEXT,\n  \"THICKNESS\" REAL,\n  \"ATTACHED_TO_ID\" REAL,\n  \"PCORD_LENGTH\" REAL,\n  \"FIBER\" TEXT,\n  \"TERMINATION\" TEXT,\n  \"BEGINNING\" TEXT,\n  \"CREATED_BY\" TEXT,\n  \"CREATED_DATE\" TEXT,\n  \"CHANGED_BY\" TEXT,\n  \"CHANGED_DATE\" TEXT,\n  \"TWIST\" TEXT,\n  \"NOTES\" TEXT,\n  \"plainnotes\" TEXT\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "KHIPU_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 619
+        },
+        {
+          "cid": 1,
+          "name": "PCORD_ID",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 619
+        },
+        {
+          "cid": 2,
+          "name": "STRUCTURE",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 1,
+          "distinct_nonnull": 4
+        },
+        {
+          "cid": 3,
+          "name": "THICKNESS",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 65
+        },
+        {
+          "cid": 4,
+          "name": "ATTACHED_TO_ID",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 590,
+          "distinct_nonnull": 22
+        },
+        {
+          "cid": 5,
+          "name": "PCORD_LENGTH",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 28,
+          "distinct_nonnull": 244
+        },
+        {
+          "cid": 6,
+          "name": "FIBER",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 29,
+          "distinct_nonnull": 7
+        },
+        {
+          "cid": 7,
+          "name": "TERMINATION",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 28,
+          "distinct_nonnull": 7
+        },
+        {
+          "cid": 8,
+          "name": "BEGINNING",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 28,
+          "distinct_nonnull": 10
+        },
+        {
+          "cid": 9,
+          "name": "CREATED_BY",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 45,
+          "distinct_nonnull": 11
+        },
+        {
+          "cid": 10,
+          "name": "CREATED_DATE",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 219
+        },
+        {
+          "cid": 11,
+          "name": "CHANGED_BY",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 85,
+          "distinct_nonnull": 13
+        },
+        {
+          "cid": 12,
+          "name": "CHANGED_DATE",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 295
+        },
+        {
+          "cid": 13,
+          "name": "TWIST",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 28,
+          "distinct_nonnull": 4
+        },
+        {
+          "cid": 14,
+          "name": "NOTES",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 97,
+          "distinct_nonnull": 177
+        },
+        {
+          "cid": 15,
+          "name": "plainnotes",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 142,
+          "distinct_nonnull": 128
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {
+        "twist": [
+          {
+            "code": null,
+            "n": 28
+          },
+          {
+            "code": "",
+            "n": 70
+          },
+          {
+            "code": "S",
+            "n": 366
+          },
+          {
+            "code": "U",
+            "n": 133
+          },
+          {
+            "code": "Z",
+            "n": 36
+          }
+        ],
+        "structure": [
+          {
+            "code": null,
+            "n": 1
+          },
+          {
+            "code": "",
+            "n": 290
+          },
+          {
+            "code": "B",
+            "n": 7
+          },
+          {
+            "code": "P",
+            "n": 332
+          },
+          {
+            "code": "W",
+            "n": 3
+          }
+        ],
+        "fiber": [
+          {
+            "code": null,
+            "n": 29
+          },
+          {
+            "code": "",
+            "n": 217
+          },
+          {
+            "code": "AH",
+            "n": 2
+          },
+          {
+            "code": "CC",
+            "n": 4
+          },
+          {
+            "code": "CL",
+            "n": 20
+          },
+          {
+            "code": "CN",
+            "n": 358
+          },
+          {
+            "code": "H",
+            "n": 1
+          },
+          {
+            "code": "W",
+            "n": 2
+          }
+        ],
+        "termination": [
+          {
+            "code": null,
+            "n": 28
+          },
+          {
+            "code": "",
+            "n": 46
+          },
+          {
+            "code": "B",
+            "n": 102
+          },
+          {
+            "code": "C",
+            "n": 3
+          },
+          {
+            "code": "D",
+            "n": 10
+          },
+          {
+            "code": "K",
+            "n": 378
+          },
+          {
+            "code": "R",
+            "n": 50
+          },
+          {
+            "code": "U",
+            "n": 16
+          }
+        ],
+        "beginning": [
+          {
+            "code": null,
+            "n": 28
+          },
+          {
+            "code": "",
+            "n": 43
+          },
+          {
+            "code": "B",
+            "n": 78
+          },
+          {
+            "code": "D",
+            "n": 78
+          },
+          {
+            "code": "K",
+            "n": 76
+          },
+          {
+            "code": "NB",
+            "n": 8
+          },
+          {
+            "code": "R",
+            "n": 9
+          },
+          {
+            "code": "T",
+            "n": 296
+          },
+          {
+            "code": "TL",
+            "n": 9
+          },
+          {
+            "code": "WB",
+            "n": 4
+          },
+          {
+            "code": "X",
+            "n": 4
+          }
+        ]
+      }
+    },
+    "regions_dc": {
+      "rows": 53,
+      "ddl": "CREATE TABLE `regions_dc` (\n  `provenance` varchar(45) NOT NULL\n,  `north_south` integer DEFAULT NULL\n,  `region` varchar(20) DEFAULT NULL\n,  PRIMARY KEY (`provenance`)\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "provenance",
+          "type": "varchar(45)",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 1,
+          "nulls": 0,
+          "distinct_nonnull": 53
+        },
+        {
+          "cid": 1,
+          "name": "north_south",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 48
+        },
+        {
+          "cid": 2,
+          "name": "region",
+          "type": "varchar(20)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 7
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [
+        {
+          "seq": 0,
+          "name": "sqlite_autoindex_regions_dc_1",
+          "unique": 1,
+          "origin": "pk",
+          "partial": 0
+        }
+      ],
+      "domains": {},
+      "records": [
+        {
+          "_row": 1,
+          "provenance": "\"Armatambo, Lima, Central Coast\"",
+          "north_south": 10,
+          "region": "Central"
+        },
+        {
+          "_row": 2,
+          "provenance": "\"Chancay, Central Coast\"",
+          "north_south": 8,
+          "region": "NorthCentral"
+        },
+        {
+          "_row": 3,
+          "provenance": "\"Cieneguilla, Valle de Lurin\"",
+          "north_south": 30,
+          "region": "SouthCentral"
+        },
+        {
+          "_row": 4,
+          "provenance": "\"Costa Central, Huacho\"",
+          "north_south": 4,
+          "region": "NorthCentral"
+        },
+        {
+          "_row": 5,
+          "provenance": "\"Hacienda Copara, Nazca\"",
+          "north_south": 38,
+          "region": "South"
+        },
+        {
+          "_row": 6,
+          "provenance": "\"Hda. Huando, Chancay\"",
+          "north_south": 6,
+          "region": "NorthCentral"
+        },
+        {
+          "_row": 7,
+          "provenance": "\"Huaca Perez, Lima (a.k.a Hda. Infantas and T",
+          "north_south": 12,
+          "region": "Central"
+        },
+        {
+          "_row": 8,
+          "provenance": "\"Huando, Chancay, Peru (Gaffron Collection)\"",
+          "north_south": 5,
+          "region": "NorthCentral"
+        },
+        {
+          "_row": 9,
+          "provenance": "\"Huaura Valley, near Lima, on Santa Rosalia H",
+          "north_south": 7,
+          "region": "NorthCentral"
+        },
+        {
+          "_row": 10,
+          "provenance": "\"Ica Valley, near Callango\"",
+          "north_south": 22,
+          "region": "SouthCentral"
+        },
+        {
+          "_row": 11,
+          "provenance": "\"La puntilla, between Paracas and Pisco\"",
+          "north_south": 24,
+          "region": "SouthCentral"
+        },
+        {
+          "_row": 12,
+          "provenance": "\"Maranga, Huaca 1\"",
+          "north_south": 17,
+          "region": "Central"
+        },
+        {
+          "_row": 13,
+          "provenance": "\"Peru, Fundort: Pachacmac\"",
+          "north_south": 100,
+          "region": "Unknown"
+        },
+        {
+          "_row": 14,
+          "provenance": "\"Playa Miller #6, Arica, Chile\"",
+          "north_south": 44,
+          "region": "South"
+        },
+        {
+          "_row": 15,
+          "provenance": "\"Pueblo Libre, Lima, Peru\"",
+          "north_south": 15,
+          "region": "Central"
+        },
+        {
+          "_row": 16,
+          "provenance": "\"Región Sur, Quillagua, Valle de Loa\"",
+          "north_south": 45,
+          "region": "South"
+        },
+        {
+          "_row": 17,
+          "provenance": "\"Santa Clara, Nazca\"",
+          "north_south": 33,
+          "region": "South"
+        },
+        {
+          "_row": 18,
+          "provenance": "\"Ullujaya, Ocucaje, Ica\"",
+          "north_south": 35,
+          "region": "South"
+        },
+        {
+          "_row": 19,
+          "provenance": "Aankoop",
+          "north_south": 100,
+          "region": "Unknown"
+        },
+        {
+          "_row": 20,
+          "provenance": "Acari",
+          "north_south": 41,
+          "region": "South"
+        },
+        {
+          "_row": 21,
+          "provenance": "Atarco",
+          "north_south": 39,
+          "region": "South"
+        },
+        {
+          "_row": 22,
+          "provenance": "Between Ica and Pisco",
+          "north_south": 20,
+          "region": "SouthCentral"
+        },
+        {
+          "_row": 23,
+          "provenance": "Cajamarquilla",
+          "north_south": 9,
+          "region": "Central"
+        },
+        {
+          "_row": 24,
+          "provenance": "Chuquitanta",
+          "north_south": 11,
+          "region": "Central"
+        },
+        {
+          "_row": 25,
+          "provenance": "Costa Sur",
+          "north_south": 27,
+          "region": "SouthCentral"
+        },
+        {
+          "_row": 26,
+          "provenance": "Cuzco",
+          "north_south": 42,
+          "region": "South"
+        },
+        {
+          "_row": 27,
+          "provenance": "Dontation from the collection Belli",
+          "north_south": 100,
+          "region": "Unknown"
+        },
+        {
+          "_row": 28,
+          "provenance": "foothills of Cerro Solar",
+          "north_south": 100,
+          "region": "Unknown"
+        },
+        {
+          "_row": 29,
+          "provenance": "Hacienda Ullujalla y Callengo",
+          "north_south": 28,
+          "region": "SouthCentral"
+        },
+        {
+          "_row": 30,
+          "provenance": "Huacho",
+          "north_south": 3,
+          "region": "North"
+        },
+        {
+          "_row": 31,
+          "provenance": "Huaquerones",
+          "north_south": 14,
+          "region": "Central"
+        },
+        {
+          "_row": 32,
+          "provenance": "Huari",
+          "north_south": 29,
+          "region": "SouthCentral"
+        },
+        {
+          "_row": 33,
+          "provenance": "Ica",
+          "north_south": 21,
+          "region": "SouthCentral"
+        },
+        {
+          "_row": 34,
+          "provenance": "Ica/Pisco",
+          "north_south": 23,
+          "region": "SouthCentral"
+        },
+        {
+          "_row": 35,
+          "provenance": "La Molina",
+          "north_south": 13,
+          "region": "Central"
+        },
+        {
+          "_row": 36,
+          "provenance": "Leymebamba",
+          "north_south": 1,
+          "region": "North"
+        },
+        {
+          "_row": 37,
+          "provenance": "Lima",
+          "north_south": 16,
+          "region": "Central"
+        },
+        {
+          "_row": 38,
+          "provenance": "Lluta Valley",
+          "north_south": 46,
+          "region": "South"
+        },
+        {
+          "_row": 39,
+          "provenance": "Marquez",
+          "north_south": 31,
+          "region": "SouthCentral"
+        },
+        {
+          "_row": 40,
+          "provenance": "Mollepampa",
+          "north_south": 43,
+          "region": "South"
+        },
+        {
+          "_row": 41,
+          "provenance": "Nazca",
+          "north_south": 40,
+          "region": "South"
+        },
+        {
+          "_row": 42,
+          "provenance": "near Lima",
+          "north_south": 18,
+          "region": "Central"
+        },
+        {
+          "_row": 43,
+          "provenance": "Ocucaje",
+          "north_south": 32,
+          "region": "South"
+        },
+        {
+          "_row": 44,
+          "provenance": "Pachacamac",
+          "north_south": 19,
+          "region": "SouthCentral"
+        },
+        {
+          "_row": 45,
+          "provenance": "Paracas",
+          "north_south": 25,
+          "region": "SouthCentral"
+        },
+        {
+          "_row": 46,
+          "provenance": "Peru",
+          "north_south": 100,
+          "region": "Unknown"
+        },
+        {
+          "_row": 47,
+          "provenance": "Pisco",
+          "north_south": 26,
+          "region": "SouthCentral"
+        },
+        {
+          "_row": 48,
+          "provenance": "probably Central Coast Late Period",
+          "north_south": 100,
+          "region": "Unknown"
+        },
+        {
+          "_row": 49,
+          "provenance": "Region",
+          "north_south": 0,
+          "region": "NSCategory"
+        },
+        {
+          "_row": 50,
+          "provenance": "Santa",
+          "north_south": 2,
+          "region": "North"
+        },
+        {
+          "_row": 51,
+          "provenance": "Tambo Colorado",
+          "north_south": 34,
+          "region": "South"
+        },
+        {
+          "_row": 52,
+          "provenance": "Valle de Ica Hacienda Callango Ocucaje",
+          "north_south": 36,
+          "region": "South"
+        },
+        {
+          "_row": 53,
+          "provenance": "Valle de Pisco",
+          "north_south": 37,
+          "region": "South"
+        }
+      ]
+    },
+    "sqlite_sequence": {
+      "rows": 0,
+      "ddl": "CREATE TABLE sqlite_sequence(name,seq)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "name",
+          "type": "",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 0
+        },
+        {
+          "cid": 1,
+          "name": "seq",
+          "type": "",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 0
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {},
+      "records": []
+    },
+    "structure_dc": {
+      "rows": 3,
+      "ddl": "CREATE TABLE `structure_dc` (\n  `STRUCT_CD` varchar(3) DEFAULT NULL\n,  `STRUCTURE_DESCR` varchar(120) DEFAULT NULL\n,  `NOTES` varchar(1000) DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "STRUCT_CD",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 3
+        },
+        {
+          "cid": 1,
+          "name": "STRUCTURE_DESCR",
+          "type": "varchar(120)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 3
+        },
+        {
+          "cid": 2,
+          "name": "NOTES",
+          "type": "varchar(1000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 1
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {},
+      "records": [
+        {
+          "_row": 1,
+          "struct_cd": "P",
+          "structure_descr": "plied cord",
+          "notes": ""
+        },
+        {
+          "_row": 2,
+          "struct_cd": "B",
+          "structure_descr": "braid",
+          "notes": ""
+        },
+        {
+          "_row": 3,
+          "struct_cd": "W",
+          "structure_descr": "wrapped",
+          "notes": ""
+        }
+      ]
+    },
+    "termination_dc": {
+      "rows": 7,
+      "ddl": "CREATE TABLE `termination_dc` (\n  `TERM_CD` varchar(3) DEFAULT NULL\n,  `TERMINATION_DESCR` varchar(120) DEFAULT NULL\n,  `NOTES` varchar(1000) DEFAULT NULL\n)",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "TERM_CD",
+          "type": "varchar(3)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 7
+        },
+        {
+          "cid": 1,
+          "name": "TERMINATION_DESCR",
+          "type": "varchar(120)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 7
+        },
+        {
+          "cid": 2,
+          "name": "NOTES",
+          "type": "varchar(1000)",
+          "notnull": 0,
+          "dflt_value": "NULL",
+          "pk": 0,
+          "nulls": 0,
+          "distinct_nonnull": 7
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [],
+      "domains": {},
+      "records": [
+        {
+          "_row": 1,
+          "term_cd": "B",
+          "termination_descr": "broken",
+          "notes": "cord has been broken"
+        },
+        {
+          "_row": 2,
+          "term_cd": "C",
+          "termination_descr": "cut",
+          "notes": "cord has been cut (sharper end than broken)"
+        },
+        {
+          "_row": 3,
+          "term_cd": "R",
+          "termination_descr": "ravelled",
+          "notes": "plies are coming apart"
+        },
+        {
+          "_row": 4,
+          "term_cd": "K",
+          "termination_descr": "knotted",
+          "notes": "cord ends with a knot near the bottom"
+        },
+        {
+          "_row": 5,
+          "term_cd": "D",
+          "termination_descr": "doubled",
+          "notes": "end of cord is doubled over"
+        },
+        {
+          "_row": 6,
+          "term_cd": "U",
+          "termination_descr": "unfinished",
+          "notes": "not knotted; not broken; not cut... just ends"
+        },
+        {
+          "_row": 7,
+          "term_cd": "TT",
+          "termination_descr": "canutito",
+          "notes": "end of cord is wrapped with colored thread"
+        }
+      ]
+    }
+  },
+  "indexes": [
+    {
+      "name": "idx_cord_cluster_cord_inx",
+      "sql": "CREATE INDEX \"idx_cord_cluster_cord_inx\" ON \"cord_cluster\" (`CORD_ID`)"
+    },
+    {
+      "name": "idx_cord_cluster_khipu_inx",
+      "sql": "CREATE INDEX \"idx_cord_cluster_khipu_inx\" ON \"cord_cluster\" (`KHIPU_ID`)"
+    },
+    {
+      "name": "idx_cord_khipu_inx",
+      "sql": "CREATE INDEX \"idx_cord_khipu_inx\" ON \"cord\" (`KHIPU_ID`)"
+    },
+    {
+      "name": "idx_cord_pendant_inx",
+      "sql": "CREATE INDEX \"idx_cord_pendant_inx\" ON \"cord\" (`PENDANT_FROM`)"
+    },
+    {
+      "name": "idx_knot_cluster_cord_inx",
+      "sql": "CREATE INDEX \"idx_knot_cluster_cord_inx\" ON \"knot_cluster\" (`CORD_ID`)"
+    },
+    {
+      "name": "sqlite_autoindex_ascher_color_dc_1",
+      "sql": null
+    },
+    {
+      "name": "sqlite_autoindex_regions_dc_1",
+      "sql": null
+    }
+  ],
+  "santa": [
+    {
+      "khipu_id": 1000273,
+      "okr_num": "KH0323",
+      "investigator_num": "UR087",
+      "museum_num": "6",
+      "provenance": "Santa"
+    },
+    {
+      "khipu_id": 1000270,
+      "okr_num": "KH0324",
+      "investigator_num": "UR088",
+      "museum_num": "1",
+      "provenance": "Santa"
+    },
+    {
+      "khipu_id": 1000275,
+      "okr_num": "KH0325",
+      "investigator_num": "UR089",
+      "museum_num": "5",
+      "provenance": "Santa"
+    },
+    {
+      "khipu_id": 1000274,
+      "okr_num": "KH0326",
+      "investigator_num": "UR090",
+      "museum_num": "3",
+      "provenance": "Santa"
+    },
+    {
+      "khipu_id": 1000271,
+      "okr_num": "KH0327",
+      "investigator_num": "UR091",
+      "museum_num": "2",
+      "provenance": "Santa"
+    },
+    {
+      "khipu_id": 1000272,
+      "okr_num": "KH0328",
+      "investigator_num": "UR092",
+      "museum_num": "4",
+      "provenance": "Santa"
+    }
+  ],
+  "logical_checks": {
+    "knot_without_cord": 526,
+    "knot_cluster_without_cord": 248,
+    "knot_without_cluster": 0,
+    "knot_count_discrepancy": 986,
+    "cord_missing_cluster_id": 1495,
+    "cord_cross_khipu_cluster": 2421,
+    "cord_cluster_wrong_parent_same_khipu": 88,
+    "detached_subsidiaries": 16,
+    "primary_parent_mismatch": 291,
+    "root_ordinal_ties": 8,
+    "empty_khipus": 7,
+    "repeated_primary_rows": 8,
+    "colors_without_either_parent": 412,
+    "primary_colors_with_flag_zero": 5,
+    "canutito_khipu_zero": 493,
+    "age_populated": 20,
+    "zero_coded_knots": 212,
+    "nonblank_main_notes": 420,
+    "nonblank_cord_notes": 1539
+  },
+  "color_profile": {
+    "absent_from_codebook": {
+      "DB": 145
+    },
+    "distinct_strings": 1065,
+    "blank_strings": 107,
+    "barber_pole": 2682,
+    "mottled": 10737
+  },
+  "cords_without_knot_or_color_data": {
+    "KH0146": 195,
+    "KH0593": 57,
+    "KH0594": 18,
+    "KH0595": 89,
+    "KH0596": 21,
+    "KH0597": 160,
+    "KH0598": 45,
+    "KH0599": 120
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "visita_id": "chinchaycocha_tasa_la_gasca_1549",
+  "title": "Tasa de Chinchaycocha / Paucartambo de 1549 (Licenciado Pedro de La Gasca; encomienda de Juan Tello de Sotomayor, cacique Lunato)",
+  "year": 1549,
+  "valley_cluster": "Chinchaycocha / Junín / Central Highlands",
+  "repartimiento": "Chinchaycocha / Valle de Paucartambo (encomienda de Juan Tello de Sotomayor)",
+  "source_url": "https://archive.org/details/rostworowski-m.-ensayos-de-historia-andina.-elites-etnias-recursos-ocr-1993",
+  "source_citation": "Rostworowski de Diez Canseco, María (1993 [1975]). 'La tasa de Chinchaycocha de 1549'. Ensayos de Historia Andina, IEP, pp. 349-361 (ff. 168r-170v).",
+  "granularity_type": "itemized_tribute_and_doctrina_quota",
+  "vectors": [
+    {
+      "label": "la_gasca_1549_chinchaycocha_annual_tribute_quotas",
+      "unit": "mixed_colonial_tribute_units",
+      "values": [
+        {
+          "name": "oro_plata_pesos",
+          "value": 700,
+          "notes": "VCC pesos (350 cada 6 meses, mitad oro y mitad plata)"
+        },
+        {
+          "name": "coca_cestos",
+          "value": 60,
+          "notes": "LX cestos de coca"
+        },
+        {
+          "name": "vestidos_lana_anual",
+          "value": 300,
+          "notes": "CCC bestidos (150 cada 6 meses, 1/3 cumbi)"
+        },
+        {
+          "name": "cojines_sin_lana",
+          "value": 3,
+          "notes": "tres cojines"
+        },
+        {
+          "name": "reposteros_o_alfombra",
+          "value": 2,
+          "notes": "1 alfombra o 2 reposteros"
+        },
+        {
+          "name": "lana_colchones_arrobas",
+          "value": 4,
+          "notes": "2 arrobas cada 6 meses = 4/año"
+        },
+        {
+          "name": "ovejas_anual",
+          "value": 200,
+          "notes": "200 ovejas (50 cada 3 meses; más 1 oveja y 2 corderos en 3 pascuas)"
+        },
+        {
+          "name": "aves_anual_regular",
+          "value": 360,
+          "notes": "30 aves cada mes = 360/año (20/mes primer año)"
+        },
+        {
+          "name": "huevos_dia_pescado",
+          "value": 20,
+          "notes": "20 huevos viernes y días de pescado"
+        },
+        {
+          "name": "maiz_fanegas",
+          "value": 100,
+          "notes": "C hanegas de maíz"
+        },
+        {
+          "name": "maca_cargas",
+          "value": 300,
+          "notes": "CCC cargas de maca (media hanega c/u)"
+        },
+        {
+          "name": "papas_cargas",
+          "value": 100,
+          "notes": "C cargas de papas"
+        },
+        {
+          "name": "alpargatas_cabuya_pares",
+          "value": 100,
+          "notes": "50 pares cada 6 meses = 100/año"
+        },
+        {
+          "name": "alpargatas_lana_pares",
+          "value": 30,
+          "notes": "15 pares cada 6 meses = 30/año"
+        },
+        {
+          "name": "ojotas_pares",
+          "value": 100,
+          "notes": "50 pares cada 6 meses = 100/año"
+        },
+        {
+          "name": "cinchas_cabuya",
+          "value": 50,
+          "notes": "25 cada 6 meses"
+        },
+        {
+          "name": "jaquimas_sueltas_cabuya",
+          "value": 50,
+          "notes": "25 cada 6 meses"
+        },
+        {
+          "name": "cabestros_cabuya",
+          "value": 50,
+          "notes": "25 cada 6 meses"
+        },
+        {
+          "name": "cordeles_cinchas",
+          "value": 50,
+          "notes": "25 cada 6 meses"
+        },
+        {
+          "name": "costales_cabuya",
+          "value": 20,
+          "notes": "10 cada 6 meses"
+        },
+        {
+          "name": "mantas_caballos_cabuya",
+          "value": 8,
+          "notes": "4 cada 6 meses"
+        },
+        {
+          "name": "sal_fanegas",
+          "value": 25,
+          "notes": "25 hanegas de sal (10 en casa encomendero)"
+        },
+        {
+          "name": "bateas_medianas",
+          "value": 60,
+          "notes": "30 cada 6 meses = 60/año"
+        },
+        {
+          "name": "bateas_grandes_lavar",
+          "value": 6,
+          "notes": "3 cada 6 meses = 6/año"
+        },
+        {
+          "name": "indios_mitimaes_huanuco",
+          "value": 30,
+          "notes": "30 casados mitimaes en Huánuco (12 servicio casa)"
+        },
+        {
+          "name": "indios_guarda_ganados_tierras",
+          "value": 6,
+          "notes": "6 indios en su tierra"
+        },
+        {
+          "name": "indios_guarda_ganados_huanuco",
+          "value": 4,
+          "notes": "4 indios en Huánuco"
+        }
+      ],
+      "stated_total": null
+    }
+  ],
+  "raw_notes": "Verified verbatim from Rostworowski (1993) pp. 358-361 (ff. 168r-170v). Original transcript prepared 23 Oct 1564 by scribe Francisco López from Pedro de Avendaño's tasa register."
+}

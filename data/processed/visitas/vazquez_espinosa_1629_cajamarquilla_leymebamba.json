@@ -1,0 +1,111 @@
+{
+  "visita_id": "ve_1629_cajamarquilla_leymebamba",
+  "title": "Corregimiento de Caxamarquilla del Collay (Leymebamba, Collay, Chilchos, Cajamarquilla, Buldibuyo — Vázquez de Espinosa §1848)",
+  "year": "c. 1591-1614 (compiled c. 1629)",
+  "region": "Northeast (Chachapoyas)",
+  "valley": "Chachapoyas / Leymebamba / Cajamarquilla",
+  "repartimiento": "Corregimiento de Caxamarquilla del Collay (Leymebamba, Collay, Chilchos, Cajamarquilla, Buldibuyo — Vázquez de Espinosa §1848)",
+  "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+  "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1848, PDF p.670)",
+  "units": [
+    {
+      "name": "Chilchos",
+      "category": "repartimiento",
+      "tributarios": 100,
+      "viejos": 58,
+      "muchachos": 86,
+      "mujeres": 113,
+      "total_pop": 357,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 299.0,
+        "tributo_con_costas_raw": "299",
+        "tributo_sin_costas_pesos": 71.2083,
+        "tributo_sin_costas_raw": "71-1-8"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Caxamarquilla",
+      "category": "repartimiento",
+      "tributarios": 306,
+      "viejos": 183,
+      "muchachos": 383,
+      "mujeres": 1160,
+      "total_pop": 2032,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1071.0,
+        "tributo_con_costas_raw": "1,071",
+        "tributo_sin_costas_pesos": 443.5,
+        "tributo_sin_costas_raw": "443-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Collay",
+      "category": "repartimiento",
+      "tributarios": 451,
+      "viejos": 117,
+      "muchachos": 373,
+      "mujeres": 977,
+      "total_pop": 1918,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1577.3438,
+        "tributo_con_costas_raw": "1,577-2-9",
+        "tributo_sin_costas_pesos": 829.375,
+        "tributo_sin_costas_raw": "829-3"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Buldibuchioprax (Buldibuyo)",
+      "category": "repartimiento",
+      "tributarios": 109,
+      "viejos": 59,
+      "muchachos": 129,
+      "mujeres": 246,
+      "total_pop": 543,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 394.4583,
+        "tributo_con_costas_raw": "394-3-8",
+        "tributo_sin_costas_pesos": 164.4375,
+        "tributo_sin_costas_raw": "164-3-6"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Leymebamba",
+      "category": "repartimiento",
+      "tributarios": 421,
+      "viejos": 119,
+      "muchachos": 368,
+      "mujeres": 695,
+      "total_pop": 1603,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1472.8854,
+        "tributo_con_costas_raw": "1,472-7-1",
+        "tributo_sin_costas_pesos": 513.0104,
+        "tributo_sin_costas_raw": "513-1"
+      },
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "repartimientos": 5,
+    "tributarios_row_sum": 1387,
+    "viejos_row_sum": 536,
+    "muchachos_row_sum": 1339,
+    "mujeres_row_sum": 3191,
+    "total_pop_complete_rows_sum": 6453,
+    "printed_totals": {
+      "tributarios": 1387,
+      "viejos": 536,
+      "muchachos": 1339,
+      "mujeres": 3191,
+      "total_pop": 6453,
+      "tributo_con_costas": "4,815 ps. 5 t. 2 gr.",
+      "tributo_sin_costas": "2,021 ps. 2 t. 2 gr."
+    },
+    "tribute_rate_note": "3 pesos 4 tomines ensayados per tributario + 1 tomín hospital (all 4 demographic totals match row sums exactly!)",
+    "verified_from": "vazquez_espinosa_1629.pdf p.670 (Smithsonian 1948 §1848)"
+  }
+}

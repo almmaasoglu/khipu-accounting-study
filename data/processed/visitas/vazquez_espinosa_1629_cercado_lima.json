@@ -1,0 +1,232 @@
+{
+  "visita_id": "ve_1629_cercado_lima",
+  "title": "Corregimiento del Cercado de Lima (Pachacamac, Puruchuco, Surco, Maranga, Chuquitanta — Vázquez de Espinosa §1832)",
+  "year": "c. 1591-1614 (compiled c. 1629)",
+  "region": "Central Coast",
+  "valley": "Lima / Rímac / Lurín / Pachacamac / Chillón",
+  "repartimiento": "Corregimiento del Cercado de Lima (Pachacamac, Puruchuco, Surco, Maranga, Chuquitanta — Vázquez de Espinosa §1832)",
+  "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+  "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1832, PDF p.664)",
+  "units": [
+    {
+      "name": "Surco",
+      "category": "repartimiento",
+      "tributarios": 192,
+      "viejos": 61,
+      "muchachos": 147,
+      "mujeres": 284,
+      "total_pop": 684,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 965.0,
+        "tributo_con_costas_raw": "965",
+        "tributo_sin_costas_pesos": 536.875,
+        "tributo_sin_costas_raw": "536-7t"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "La Madalena",
+      "category": "repartimiento",
+      "tributarios": 89,
+      "viejos": 26,
+      "muchachos": 50,
+      "mujeres": 156,
+      "total_pop": 321,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 444.9583,
+        "tributo_con_costas_raw": "444-7t-8",
+        "tributo_sin_costas_pesos": 151.7396,
+        "tributo_sin_costas_raw": "151-5t-11"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Guatcaymarca (Guatca y Maranga)",
+      "category": "repartimiento",
+      "tributarios": 60,
+      "viejos": 13,
+      "muchachos": 44,
+      "mujeres": 133,
+      "total_pop": 250,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 292.5,
+        "tributo_con_costas_raw": "292-4t",
+        "tributo_sin_costas_pesos": 136.2604,
+        "tributo_sin_costas_raw": "136-2t-1"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Manchay",
+      "category": "repartimiento",
+      "tributarios": 12,
+      "viejos": 10,
+      "muchachos": 6,
+      "mujeres": 29,
+      "total_pop": 57,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 60.0,
+        "tributo_con_costas_raw": "60",
+        "tributo_sin_costas_pesos": 53.5,
+        "tributo_sin_costas_raw": "53-4t"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Guanchoguaylas",
+      "category": "repartimiento",
+      "tributarios": 7,
+      "viejos": 0,
+      "muchachos": 3,
+      "mujeres": 12,
+      "total_pop": 22,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 35.0,
+        "tributo_con_costas_raw": "35"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Lati (Ate)",
+      "category": "repartimiento",
+      "tributarios": 31,
+      "viejos": 9,
+      "muchachos": 30,
+      "mujeres": 78,
+      "total_pop": 148,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 155.0,
+        "tributo_con_costas_raw": "155",
+        "tributo_sin_costas_pesos": 26.8958,
+        "tributo_sin_costas_raw": "26-7t-2"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Pocorucha (Puruchuco)",
+      "category": "repartimiento",
+      "tributarios": 6,
+      "viejos": 3,
+      "muchachos": 7,
+      "mujeres": 17,
+      "total_pop": 33,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 30.0,
+        "tributo_con_costas_raw": "30",
+        "tributo_sin_costas_pesos": 10.125,
+        "tributo_sin_costas_raw": "10-1"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Guancayo",
+      "category": "repartimiento",
+      "tributarios": 45,
+      "viejos": 6,
+      "muchachos": 37,
+      "mujeres": 62,
+      "total_pop": 150,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 247.5,
+        "tributo_con_costas_raw": "247-4t",
+        "tributo_sin_costas_pesos": 123.5,
+        "tributo_sin_costas_raw": "123-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chuquitanta",
+      "category": "repartimiento",
+      "tributarios": 20,
+      "viejos": 10,
+      "muchachos": 23,
+      "mujeres": 36,
+      "total_pop": 89,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 110.0,
+        "tributo_con_costas_raw": "110",
+        "tributo_sin_costas_pesos": 9.75,
+        "tributo_sin_costas_raw": "9-6"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Comascaruaillo (Comas y Carabayllo)",
+      "category": "repartimiento",
+      "tributarios": 20,
+      "viejos": 3,
+      "muchachos": 8,
+      "mujeres": 24,
+      "total_pop": 55,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 55.0,
+        "tributo_con_costas_raw": "55",
+        "tributo_sin_costas_pesos": 5.75,
+        "tributo_sin_costas_raw": "5-6"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Cacaguaci",
+      "category": "repartimiento",
+      "tributarios": 9,
+      "viejos": 5,
+      "muchachos": 4,
+      "mujeres": 17,
+      "total_pop": 35,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 40.0,
+        "tributo_con_costas_raw": "40",
+        "tributo_sin_costas_pesos": 24.0,
+        "tributo_sin_costas_raw": "24"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Pachacama (Pachacamac)",
+      "category": "repartimiento",
+      "tributarios": 70,
+      "viejos": 17,
+      "muchachos": 55,
+      "mujeres": 72,
+      "total_pop": 214,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 358.6562,
+        "tributo_con_costas_raw": "358-5-3",
+        "tributo_sin_costas_pesos": 126.4062,
+        "tributo_sin_costas_raw": "126-3-3"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Luringancho",
+      "category": "repartimiento",
+      "tributarios": 31,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": null,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "repartimientos": 13,
+    "tributarios_row_sum": 592,
+    "viejos_row_sum": 163,
+    "muchachos_row_sum": 414,
+    "mujeres_row_sum": 920,
+    "total_pop_complete_rows_sum": 2058,
+    "printed_totals": {
+      "tributarios": 482,
+      "viejos": 163,
+      "muchachos": 414,
+      "mujeres": 922,
+      "tributo_con_costas": "2,793 ps. 5 t. 7 gr. (prose: 2,793 ps. 3 t. 5 gr.)",
+      "tributo_sin_costas": "1,204 ps. 3 t. 5 gr.",
+      "note": "Printed tributarios total 482 vs row sum 592 (viejos/muchachos/mujeres printed totals match row sums exactly: 163/414/922)."
+    },
+    "tribute_rate_note": "5 pesos ensayados per tributario + 1 tomín for hospital",
+    "verified_from": "vazquez_espinosa_1629.pdf p.664 (Smithsonian 1948 §1832)"
+  }
+}

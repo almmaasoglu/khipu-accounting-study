@@ -1,0 +1,627 @@
+{
+  "visita_id": "toledo_1570_1572_encomiendas_and_acoypalpa",
+  "title": "Documentos del Virrey Toledo (1570-1572): Encomiendas y Situaciones de Renta + Pueblo Faltante de Acoypalpa (Visita Cuzco 1571)",
+  "year": "1570-1572",
+  "region": "Peru (Multi-Region)",
+  "valley": "Cuzco / Piura / Arequipa / Huamanga / Jauja / Lima / Chachapoyas / Charcas",
+  "repartimiento": "Encomiendas y Situaciones del Virrey Toledo (Feb 1570 - Feb 1572) & Condesuyo del Cuzco (Acoypalpa 1571)",
+  "source_file": "data/raw/visitas/toledo_encomiendas_situaciones/toledo_encomiendas_situaciones.pdf",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/6912",
+  "source_citation": "Romero, Carlos A. (ed.). 'Documentos del Virrey Toledo: Encomiendas y situaciones que su Excelencia ha hecho y proveído (1570-1572) / Visita General de los indios del Cuzco, año de 1571', Revista Histórica, pp. 314-332 (visually verified PDF pp. 2, 12, 15, 19).",
+  "verification_tier": "pdf_image_visually_verified",
+  "units": [
+    {
+      "name": "Pueblo Nuevo de Nuestra Señora de las Nieves de Acoypalpa (Visita General del Cuzco, Condesuyo, 1571 — omitido en toledo_1571_cuzco_condesuyo_visita.json)",
+      "category": "reduccion_pueblo",
+      "year": 1571,
+      "tributarios": 481,
+      "total_pop": null,
+      "tribute_items": {
+        "tasa_por_tributario_pesos": 4,
+        "pre_reduccion_pueblos_stated": 9,
+        "encomenderos_itemized_tributarios_sum": 301
+      },
+      "pdf_page": 19,
+      "source_page": "p. 332",
+      "reduccion_pueblos": [
+        "Araypalpa",
+        "Tahona",
+        "Cangalpata",
+        "Anquispai",
+        "Calcapatal",
+        "Churioca",
+        "Pachicoro",
+        "Sulcayenpi"
+      ],
+      "sub_units": [
+        {
+          "name": "Encomienda de Baca de Castro",
+          "category": "encomienda_split",
+          "tributarios": 182,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de Doña Paula de Sylba",
+          "category": "encomienda_split",
+          "tributarios": 95,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda de Don Tristán de Sylva",
+          "category": "encomienda_split",
+          "tributarios": 24,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Situaciones de Renta por Repartimiento (Toledo, 1570-1572 — Multi-Pensión Verificadas)",
+      "category": "encomienda_situaciones_summary",
+      "year": "1570-1572",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "olmos_sostovelico_piura_pensiones_pesos": 600,
+        "niriguala_catacaos_piura_pensiones_pesos": 1650,
+        "villilli_cuzco_pensiones_pesos": 1750,
+        "ubinas_magis_arequipa_pensiones_pesos": 1800,
+        "calva_loja_pensiones_pesos": 2800,
+        "guacarachuco_huanuco_pensiones_pesos": 700,
+        "xullaca_cuzco_pensiones_pesos": 750,
+        "quillacas_asanaques_laplata_pesos": 2800,
+        "atunxauxa_sobras_pesos": 400
+      },
+      "pdf_page": "1-18",
+      "source_page": "pp. 314-332",
+      "sub_units": [
+        {
+          "name": "Guanoquite (Cuzco) — Doña Leonor de Soto (13 Feb 1570)",
+          "category": "situacion_grant",
+          "region": "Cuzco",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 1,
+          "tribute_items": {
+            "fanegas_maiz": 150
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Villilli (Cuzco) — Diego de Tarazona (7 Abr 1570)",
+          "category": "situacion_grant",
+          "region": "Cuzco",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 1,
+          "tribute_items": {
+            "plata_pesos": 1000
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Olmos y Sostovelico (Piura) — Contreras de Vargas (7 Jun 1570)",
+          "category": "situacion_grant",
+          "region": "Piura",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 2,
+          "tribute_items": {
+            "plata_pesos": 300
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Aguas/Ziguas (Huánuco) — valoración dexación (17 Jul 1570)",
+          "category": "situacion_grant",
+          "region": "Huánuco",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 2,
+          "tribute_items": {
+            "plata_pesos": 550
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Licenciado Estrada / Regidor Lima — merced 3 años (16 Abr 1570)",
+          "category": "situacion_grant",
+          "region": "Lima / Cuzco (Villilli)",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 2,
+          "tribute_items": {
+            "plata_pesos": 750
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Chelaco y Chinchachara (Puerto Viejo) — Rodrigo de Villalobos (7 Jun 1570)",
+          "category": "situacion_grant",
+          "region": "Puerto Viejo",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 2,
+          "tribute_items": {
+            "plata_pesos": 300
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Niriguala y Catacaos (Piura) — Cap. Benito Sánchez de la Barreda (15 Jul 1570)",
+          "category": "situacion_grant",
+          "region": "Piura",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 3,
+          "tribute_items": {
+            "plata_pesos": 400
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Calva (Loja) — Pedro de Cianca (8 Oct 1570)",
+          "category": "situacion_grant",
+          "region": "Loja",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 3,
+          "tribute_items": {
+            "plata_pesos": 800
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Encomienda vaca de Antón Gómez Freite (Moyobamba) — Domingo Hernández (10 Oct 1570)",
+          "category": "situacion_grant",
+          "region": "Moyobamba / Chachapoyas",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 4,
+          "tribute_items": {
+            "plata_pesos": 350
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Olmos y Sontovelico (Piura) — Francisco de la Torre (10 Oct 1570)",
+          "category": "situacion_grant",
+          "region": "Piura",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 4,
+          "tribute_items": {
+            "plata_pesos": 300
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Niriguala y Catacaos (Piura) — Juan Pacheco (11 Oct 1570)",
+          "category": "situacion_grant",
+          "region": "Piura",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 5,
+          "tribute_items": {
+            "plata_pesos": 250
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Niriguala y Catacaos (Piura) — Francisco de Escalante (11 Oct 1570)",
+          "category": "situacion_grant",
+          "region": "Piura",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 5,
+          "tribute_items": {
+            "plata_pesos": 600
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Ubinas y Magis (Arequipa) — Francisco Hernández de los Palacios (11 Oct 1570)",
+          "category": "situacion_grant",
+          "region": "Arequipa",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 6,
+          "tribute_items": {
+            "plata_pesos": 600
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Calva (Loja) — Julián de la Riva (11 Oct 1570)",
+          "category": "situacion_grant",
+          "region": "Loja",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 7,
+          "tribute_items": {
+            "plata_pesos": 2000
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Niriguala y Catacaos (Piura) — Teresa Vallés (13 Oct 1570)",
+          "category": "situacion_grant",
+          "region": "Piura",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 8,
+          "tribute_items": {
+            "plata_pesos": 400
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Quillacas y Asanaques (La Plata) — Antonio de Uros Navarro (18 Oct 1570)",
+          "category": "situacion_grant",
+          "region": "La Plata / Charcas",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 8,
+          "tribute_items": {
+            "plata_pesos": 2800
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Ubinas y Magis (Arequipa) — García Ortiz de Espinosa (23 Oct 1570)",
+          "category": "situacion_grant",
+          "region": "Arequipa",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 8,
+          "tribute_items": {
+            "plata_pesos": 600
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Papres (Huamanga) — Juan Romo (10 Ene 1571)",
+          "category": "situacion_grant",
+          "region": "Huamanga",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 11,
+          "tribute_items": {
+            "plata_pesos": 250
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Papres (Huamanga) — Monasterio de Monjas & Hospital reserva base (17 Ene 1571)",
+          "category": "situacion_grant",
+          "region": "Huamanga",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 11,
+          "tribute_items": {
+            "plata_pesos": 1250
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Papres (Huamanga) — Cabildo/cárcel/puente 4,000 en 4 años (15 Ene 1571)",
+          "category": "situacion_grant",
+          "region": "Huamanga",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 11,
+          "tribute_items": {
+            "plata_pesos": 1000
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Ubinas y Magis (Arequipa) — Don Pedro González de Mendoza (15 Ene 1571)",
+          "category": "situacion_grant",
+          "region": "Arequipa",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 12,
+          "tribute_items": {
+            "plata_pesos": 600
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Guacarachuco (Huánuco) — Juan Verdugo (5 Mar 1571)",
+          "category": "situacion_grant",
+          "region": "Huánuco",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 12,
+          "tribute_items": {
+            "plata_pesos": 500
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Guacarachuco (Huánuco) — Viuda e hijos de Hernando Carrera (5 Mar 1571)",
+          "category": "situacion_grant",
+          "region": "Huánuco",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 12,
+          "tribute_items": {
+            "plata_pesos": 200
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Corona Real (Lima) — Monasterio de Monjas de Lima (Feb 1571)",
+          "category": "situacion_grant",
+          "region": "Lima",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 12,
+          "tribute_items": {
+            "fanegas_trigo": 300
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Calamarca (La Paz) — Juan Verdugo (15 Jun 1571)",
+          "category": "situacion_grant",
+          "region": "La Paz",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 13,
+          "tribute_items": {
+            "plata_pesos": 600
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Xullaca (Cuzco) — Monasterio de Monjas del Cuzco (31 Jul 1571)",
+          "category": "situacion_grant",
+          "region": "Cuzco",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 14,
+          "tribute_items": {
+            "plata_pesos": 250
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Daule (Guayaquil) — Miguel de Contreras (16 Ago 1571)",
+          "category": "situacion_grant",
+          "region": "Guayaquil",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 14,
+          "tribute_items": {
+            "plata_pesos": 130
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Trujillo (vaco de Alonso Lozano) — Nicolás Ponce (10 Ene 1572)",
+          "category": "situacion_grant",
+          "region": "Trujillo",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 17,
+          "tribute_items": {
+            "plata_pesos": 500
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Xullaca (Cuzco) — Hernán Bravo de Lagunas (30 Ene 1572)",
+          "category": "situacion_grant",
+          "region": "Cuzco",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 18,
+          "tribute_items": {
+            "plata_pesos": 500
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Atunxauxa (Jauja) — Licenciado Torres (31 Ene 1572)",
+          "category": "situacion_grant",
+          "region": "Jauja / Mantaro",
+          "tributarios": null,
+          "total_pop": null,
+          "pdf_page": 18,
+          "tribute_items": {
+            "plata_pesos": 400
+          },
+          "sub_units": []
+        }
+      ]
+    }
+  ],
+  "grand_totals": {
+    "acoypalpa_1571_stated_tributarios": 481,
+    "acoypalpa_1571_itemized_3_encomiendas": 301,
+    "olmos_piura_pensiones_checksum": 600,
+    "villilli_cuzco_pensiones_checksum": 1750,
+    "situaciones_grants_parsed": 30,
+    "chachapoyas_encomienda_noted": "Lonxia y Xamba (Chachapoyas) granted to Gonzalo de Bardales, 13 Jan 1571 (p. 325, no peso figure stated).",
+    "arith_verified": true
+  },
+  "vectors": [
+    {
+      "label": "Acoypalpa_1571_encomienda_tributarios_split",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Baca de Castro",
+          "value": 182
+        },
+        {
+          "name": "Doña Paula de Sylba",
+          "value": 95
+        },
+        {
+          "name": "Don Tristán de Sylva",
+          "value": 24
+        }
+      ],
+      "stated_total": 481,
+      "computed_sum": 301,
+      "checksum_exact": false,
+      "notes": "Visually verified PDF p. 19 (p. 332): stated total 481 tributarios; 3 named encomiendas sum to 301 (diff 180 unattributed in text)."
+    },
+    {
+      "label": "Toledo_1570_1572_Olmos_Piura_pensiones",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Contreras de Vargas (7 Jun 1570)",
+          "value": 300
+        },
+        {
+          "name": "Francisco de la Torre (10 Oct 1570)",
+          "value": 300
+        }
+      ],
+      "stated_total": 600,
+      "computed_sum": 600,
+      "checksum_exact": true,
+      "notes": "Cross-verified on PDF p. 15 (p. 328): 'con la pensión que en él estaba puesta de seiscientos pesos para Contreras de Vargas y Francisco de la Torre' — EXACT!"
+    },
+    {
+      "label": "Toledo_1570_1572_Villilli_Cuzco_pensiones",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Diego de Tarazona (7 Abr 1570)",
+          "value": 1000
+        },
+        {
+          "name": "Licenciado Estrada (16 Abr 1570)",
+          "value": 750
+        }
+      ],
+      "stated_total": 1750,
+      "computed_sum": 1750,
+      "checksum_exact": true,
+      "notes": "Cross-verified on PDF p. 15 (p. 328) when Villilli granted to Pedro de Orúe with both pensions."
+    },
+    {
+      "label": "Toledo_1570_1572_Niriguala_Catacaos_Piura_situaciones",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Cap. Benito Sánchez de la Barreda (15 Jul 1570)",
+          "value": 400
+        },
+        {
+          "name": "Juan Pacheco (11 Oct 1570)",
+          "value": 250
+        },
+        {
+          "name": "Francisco de Escalante (11 Oct 1570)",
+          "value": 600
+        },
+        {
+          "name": "Teresa Vallés (13 Oct 1570)",
+          "value": 400
+        }
+      ],
+      "stated_total": 1650,
+      "computed_sum": 1650,
+      "checksum_exact": true,
+      "notes": "Four separate pension grants on Niriguala y Catacaos (Piura), pp. 316-321."
+    },
+    {
+      "label": "Toledo_1570_1572_Ubinas_Magis_Arequipa_situaciones",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Francisco Hernández de los Palacios (11 Oct 1570)",
+          "value": 600
+        },
+        {
+          "name": "García Ortiz de Espinosa (23 Oct 1570)",
+          "value": 600
+        },
+        {
+          "name": "Don Pedro González de Mendoza (15 Ene 1571)",
+          "value": 600
+        }
+      ],
+      "stated_total": 1800,
+      "computed_sum": 1800,
+      "checksum_exact": true,
+      "notes": "Three equal 600-peso pensions on Ubinas y Magis (Arequipa), pp. 319, 321, 325."
+    },
+    {
+      "label": "Toledo_1570_1572_repartimientos_aggregated_pensiones",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Olmos y Sostovelico (Piura)",
+          "value": 600
+        },
+        {
+          "name": "Niriguala y Catacaos (Piura)",
+          "value": 1650
+        },
+        {
+          "name": "Villilli (Cuzco)",
+          "value": 1750
+        },
+        {
+          "name": "Ubinas y Magis (Arequipa)",
+          "value": 1800
+        },
+        {
+          "name": "Calva (Loja)",
+          "value": 2800
+        },
+        {
+          "name": "Guacarachuco (Huánuco)",
+          "value": 700
+        },
+        {
+          "name": "Xullaca (Cuzco)",
+          "value": 750
+        },
+        {
+          "name": "Quillacas y Asanaques (La Plata)",
+          "value": 2800
+        },
+        {
+          "name": "Calamarca (La Paz)",
+          "value": 600
+        },
+        {
+          "name": "Trujillo (Alonso Lozano)",
+          "value": 500
+        },
+        {
+          "name": "Atunxauxa (Jauja)",
+          "value": 400
+        },
+        {
+          "name": "Chelaco y Chinchachara (Puerto Viejo)",
+          "value": 300
+        },
+        {
+          "name": "Daule (Guayaquil)",
+          "value": 130
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 14780,
+      "checksum_exact": null,
+      "notes": "Multi-region summary vector of verified Toledo 1570-1572 repartimiento pension totals."
+    }
+  ],
+  "valley_cluster": "Cuzco / Piura / Arequipa / Huamanga / Jauja / Lima / Chachapoyas / Charcas (Peru (Multi-Region))",
+  "granularity_type": "encomienda_rent_situaciones_and_reduccion"
+}

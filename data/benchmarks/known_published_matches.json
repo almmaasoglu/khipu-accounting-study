@@ -1,0 +1,861 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "known_published_khipu_matches",
+  "generated_utc": "2026-12-15T23:01:26Z",
+  "generated_by": "neon-bench (task KHP-02)",
+  "purpose": "Authoritative registry of already-published khipu-to-document, khipu-to-board/ethnographic, khipu-to-khipu, and archaeological-commodity matches as of 2026. Used by KHP-05 as calibration/validation fixtures and by KHP-06/KHP-07 as an exclusion registry so the lab NEVER falsely claims to have 'rediscovered' an already-published match.",
+  "key_literature_conclusion": "As explicitly confirmed by Mackinley FitzPatrick (Jan 4, 2026, Open Khipu Research Lab / KFG Blog), the 1670 Santa Valley six-khipu bundle (KH0323-KH0328 / UR087-UR092) remains the ONLY published candidate direct match between extant Inka-style physical khipus and a specific Spanish colonial administrative document (revisita/padrón), alongside Gary Urton's (2001) provisional single-aggregate demographic hypothesis linking KH0242 (UR006, Laguna de los Cóndores) to the 1535/1572 Chachapoyas three-waranqa (3,000-tributary) account.",
+  "automated_exclusion_lists": {
+    "exclude_from_novel_khipu_document_discovery_okr_nums": [
+      "KH0323",
+      "KH0324",
+      "KH0325",
+      "KH0326",
+      "KH0327",
+      "KH0328",
+      "KH0242"
+    ],
+    "exclude_from_novel_khipu_document_discovery_pairs": [
+      {
+        "match_id": "MATCH-DOC-01",
+        "okr_nums": [
+          "KH0323",
+          "KH0324",
+          "KH0325",
+          "KH0326",
+          "KH0327",
+          "KH0328"
+        ],
+        "document": "1670 Revisita / Padrón de indios tributarios recuayes: Conchucos (San Pedro de Corongo)"
+      },
+      {
+        "match_id": "MATCH-DOC-02",
+        "okr_nums": [
+          "KH0242"
+        ],
+        "document": "1535/1572 Chachapoyas three-waranqa (3,000 tributaries) account of Francisco Pizarro Guaman (Leymebamba/Cochabamba)"
+      }
+    ],
+    "known_inter_khipu_published_groups_okr_nums": [
+      [
+        "KH0300",
+        "KH0301",
+        "KH0303",
+        "KH0304",
+        "KH0305",
+        "KH0310"
+      ],
+      [
+        "KH0491",
+        "KH0503"
+      ],
+      [
+        "KH0492",
+        "KH0504"
+      ],
+      [
+        "KH0500",
+        "KH0501"
+      ],
+      [
+        "KH0510",
+        "KH0511"
+      ],
+      [
+        "KH0512",
+        "KH0513"
+      ],
+      [
+        "KH0611",
+        "KH0612"
+      ],
+      [
+        "KH0082",
+        "KH0083"
+      ],
+      [
+        "KH0468"
+      ],
+      [
+        "KH0283",
+        "KH0284",
+        "KH0285",
+        "KH0286",
+        "KH0287"
+      ]
+    ],
+    "okr_data_quality_exclusions_contreras_2026": {
+      "okr_nums": [
+        "KH0593",
+        "KH0594",
+        "KH0595",
+        "KH0596",
+        "KH0597",
+        "KH0598",
+        "KH0599"
+      ],
+      "investigator_nums": [
+        "QU05",
+        "QU06",
+        "QU07",
+        "QU08",
+        "QU09",
+        "QU10",
+        "QU11"
+      ],
+      "reason": "Confirmed OKR data-entry defect: 18-160 cords recorded, 0 knots and 0 colors (Contreras 2026, arXiv:2607.00185v2; directly verified in local khipu.db)."
+    }
+  },
+  "entries": [
+    {
+      "match_id": "MATCH-DOC-01",
+      "category": "physical_inka_style_khipu_to_spanish_colonial_document",
+      "exclude_from_novel_discovery": true,
+      "usable_as_calibration_fixture": true,
+      "benchmark_file": "projects/inca-khipu/data/benchmarks/santa_valley_1670.json",
+      "title": "Santa Valley 6-Khipu Bundle <-> 1670 Revisita/Padrón of San Pedro de Corongo (Recuay / Conchucos)",
+      "in_okr": true,
+      "khipus_okr": [
+        {
+          "okr_num": "KH0323",
+          "investigator_num": "UR087",
+          "provenance_okr": "Santa",
+          "museum_name": "Museo Temple Radicati",
+          "museum_num": "6"
+        },
+        {
+          "okr_num": "KH0324",
+          "investigator_num": "UR088",
+          "provenance_okr": "Santa",
+          "museum_name": "Museo Temple Radicati",
+          "museum_num": "1"
+        },
+        {
+          "okr_num": "KH0325",
+          "investigator_num": "UR089",
+          "provenance_okr": "Santa",
+          "museum_name": "Museo Temple Radicati",
+          "museum_num": "5"
+        },
+        {
+          "okr_num": "KH0326",
+          "investigator_num": "UR090",
+          "provenance_okr": "Santa",
+          "museum_name": "Museo Temple Radicati",
+          "museum_num": "3"
+        },
+        {
+          "okr_num": "KH0327",
+          "investigator_num": "UR091",
+          "provenance_okr": "Santa",
+          "museum_name": "Museo Temple Radicati",
+          "museum_num": "2"
+        },
+        {
+          "okr_num": "KH0328",
+          "investigator_num": "UR092",
+          "provenance_okr": "Santa",
+          "museum_name": "Museo Temple Radicati",
+          "museum_num": "4"
+        }
+      ],
+      "document_info": {
+        "title": "Padrón de indios tributarios recuayes: Conchucos 1670",
+        "year": 1670,
+        "region": "Santa River Valley / Conchucos (San Pedro de Corongo), Ancash, Peru",
+        "edition": "Castañeda Murga & Zevallos Quiñones (1991), Etnohistoria del área Virú-Santa, pp. 61-65",
+        "explicit_khipu_reference": "lo ponga por quipo"
+      },
+      "verified_match_mechanics": {
+        "tributaries_stated_vs_named_vs_groups": {
+          "census_stated": 132,
+          "census_named_in_6_pachacas": 130,
+          "khipu_six_cord_groups": 133
+        },
+        "pachacas_ordered": [
+          {
+            "name": "Namus",
+            "count": 18
+          },
+          {
+            "name": "Corongo",
+            "count": 23
+          },
+          {
+            "name": "Cuyuchin",
+            "count": 9
+          },
+          {
+            "name": "Cusca",
+            "count": 7
+          },
+          {
+            "name": "Guauyan",
+            "count": 41
+          },
+          {
+            "name": "Ucore",
+            "count": 32
+          }
+        ],
+        "tribute_total_pesos_census": 367,
+        "khipu_first_cord_sum_okr_raw_unimputed": 358,
+        "moiety_attachment_split_khipu": {
+          "verso_groups": 70,
+          "recto_groups": 63
+        },
+        "moiety_split_medrano_urton_2018": {
+          "verso_71": [
+            "Corongo",
+            "Guauyan",
+            "Cusca"
+          ],
+          "recto_59": [
+            "Namus",
+            "Cuyuchin",
+            "Ucore"
+          ]
+        },
+        "moiety_split_fitzpatrick_2024": {
+          "verso_hanan_68": [
+            "Namus",
+            "Cuyuchin",
+            "Guauyan"
+          ],
+          "recto_hurin_62": [
+            "Corongo",
+            "Cusca",
+            "Ucore"
+          ]
+        },
+        "radiocarbon_caveat": "Radiocarbon dates pre-date 1670 (Cherkinsky & Urton 2014; Ghezzi et al. 2023), interpreted as multi-year khipu reuse or earlier tribute cycle (FitzPatrick 2024, 2026)."
+      },
+      "citations": [
+        "Urton, G. (2011). Journal of the Society of Archivists 32(1): 5-20. DOI: 10.1080/00379816.2011.563100",
+        "Urton, G. (2017). Inka History in Knots: Reading Khipus as Primary Sources. University of Texas Press.",
+        "Medrano, M., & Urton, G. (2018). Ethnohistory 65(1): 1-23. DOI: 10.1215/00141801-4260638",
+        "FitzPatrick, M. (2024). Ethnohistory 71(4): 443-469. DOI: 10.1215/00141801-11266328",
+        "FitzPatrick, M. (2026, Jan 4). 'Have We Found the \"Rosetta Khipus\"?' https://khipufieldguide.ghost.io/have-we-found-the-rosetta-khipus/",
+        "Contreras, M. (2026). arXiv:2607.00185v2"
+      ]
+    },
+    {
+      "match_id": "MATCH-DOC-02",
+      "category": "physical_inka_style_khipu_to_spanish_colonial_document",
+      "exclude_from_novel_discovery": true,
+      "usable_as_calibration_fixture": false,
+      "calibration_note": "Single rounded aggregate (~3,005 vs 3,000) without multi-row sub-unit table; does NOT by itself satisfy our lab's multi-level numerical gate, but is a published hypothesis and must be excluded from novel claims.",
+      "title": "Laguna de los Cóndores / Leymebamba Khipu KH0242 (UR006) <-> 1535/1572 Chachapoyas Three-Waranqa (3,000 Tributaries) Census Account",
+      "in_okr": true,
+      "khipus_okr": [
+        {
+          "okr_num": "KH0242",
+          "investigator_num": "UR006",
+          "provenance_okr": "Leymebamba",
+          "museum_name": "\"Centro Mallqui, Leymebamba, Amazonas\"",
+          "museum_num": "CMA.625/LC1-254"
+        }
+      ],
+      "document_info": {
+        "title": "1535 Alonso de Alvarado encomienda census (from khipus of cacique principal Francisco Pizarro Guaman) & 1572 Chachapoyas document (Cajamarquilla, Condormarca, Bambamarca / Cochabamba-Leymebamba)",
+        "year": "1535 / 1572",
+        "region": "Chachapoyas (Laguna de los Cóndores / Leymebamba / Cochabamba), Amazonas, Peru",
+        "secondary_edition_cited_by_urton": "Schjellerup, Inge (1997), Incas and Spaniards in the Conquest of the Chachapoyas, pp. 40, 318"
+      },
+      "verified_match_mechanics": {
+        "total_pendants_reported_by_urton_2001": 762,
+        "calendrical_pendants_24_paired_sets": 730,
+        "non_paired_excluded_pendants": 32,
+        "biennial_solar_interpretation": "730 = 2 x 365 days across 24 paired sets of [20,21,22] direct pendants + [8,9,10] loop pendants",
+        "knot_count_year1_total": 2059,
+        "knot_count_year1_calendrical": 2028,
+        "knot_count_year1_excluded_nonpaired": 31,
+        "knot_count_year2_total": 1000,
+        "knot_count_year2_calendrical": 977,
+        "knot_count_year2_excluded_nonpaired": 23,
+        "biennial_knot_sum_all": 3059,
+        "biennial_knot_sum_excluding_nonpaired_54": 3005,
+        "document_tributary_count": 3000,
+        "document_decimal_unit": "3 waranqas (3 x 1,000 mit'a tribute-payers)"
+      },
+      "citations": [
+        "Urton, G. (2001). 'A Calendrical and Demographic Tomb Text from Northern Peru.' Latin American Antiquity 12(2): 127-147. DOI: 10.2307/972052",
+        "Khipu Field Guide KH0242 excerpt: https://www.khipufieldguide.com/sketchbook/khipus/KH0242/html/KH0242_sketch.html"
+      ]
+    },
+    {
+      "match_id": "MATCH-DOC-03",
+      "category": "colonial_patrimonial_khipu_to_spanish_archival_trial_records",
+      "exclude_from_novel_discovery": true,
+      "usable_as_calibration_fixture": false,
+      "title": "San Juan de Collata Epistolary Khipus (2 patrimonial khipus) <-> 1783 Collata / Casta Rebellion Trial Documents (AGI Seville)",
+      "in_okr": false,
+      "khipus_okr": [],
+      "non_okr_artifacts": "Two 18th-century patrimonial epistolary khipus preserved by the community of San Juan de Collata, Huarochirí, Peru (not digitized in OKR khipu.db).",
+      "document_info": {
+        "title": "1783 Collata/Casta rebellion interrogation and trial records (over 1,000 manuscript pages; leader Juan José Yupanki)",
+        "year": 1783,
+        "archive": "Archivo General de Indias (AGI), Seville, Spain",
+        "region": "San Juan de Collata / San Pedro de Casta, Huarochirí, Lima, Peru"
+      },
+      "verified_match_mechanics": {
+        "distinct_cord_combinations": 95,
+        "proposed_encoding": "Logosyllabic/phonetic encoding via combinations of animal fiber, color, and ply direction; community oral history + 1783 trial records link cords to sender/recipient ayllu names (including Allauca).",
+        "exact_cord_tables_status": "not_in_okr_paywalled_journal"
+      },
+      "citations": [
+        "Hyland, S. (2017). 'Writing with Twisted Cords: The Inscriptive Capacity of Andean Khipus.' Current Anthropology 58(3): 412-419."
+      ]
+    },
+    {
+      "match_id": "MATCH-ETH-01",
+      "category": "hybrid_khipu_alphabetic_board",
+      "exclude_from_novel_discovery": true,
+      "usable_as_calibration_fixture": false,
+      "title": "San Francisco de Mangas 19th-Century Hybrid Khipu/Alphabetic Board",
+      "in_okr": false,
+      "khipus_okr": [],
+      "non_okr_artifacts": "19th-century wooden khipu board (padrón) preserved in San Francisco de Mangas, Cajatambo/Ancash, Peru.",
+      "verified_match_mechanics": {
+        "structure": "Written alphabetic name list mounted on wooden board with holes holding knotted cords; cords and alphabetic text work together rather than as independent duplicate biscripts.",
+        "decoded_binary_rule": "Statistically significant moiety encoding via knot direction: S-knots = Hanan (upper moiety), Z-knots = Urin (lower moiety).",
+        "exact_entry_count_status": "unverified_paywalled"
+      },
+      "citations": [
+        "Hyland, S., Ware, G. A., & Clark, M. (2014). 'Knot Direction in a Khipu/Alphabetic Text from the Central Andes.' Latin American Antiquity 25(2): 189-197.",
+        "Hyland, S., Bennison, S., & Hyland, W. P. (2021). 'Khipus, Khipu Boards, and Sacred Texts: Toward a Philology of Andean Knotted Cords.' Latin American Research Review 56(2): 400-416."
+      ]
+    },
+    {
+      "match_id": "MATCH-ETH-02",
+      "category": "hybrid_khipu_alphabetic_board",
+      "exclude_from_novel_discovery": true,
+      "usable_as_calibration_fixture": false,
+      "title": "San Pedro de Casta Khipu Board (1920s Julio C. Tello Documentation)",
+      "in_okr": false,
+      "khipus_okr": [],
+      "non_okr_artifacts": "Physical Casta khipu boards are missing; documented via 1920s drawings by Julio C. Tello.",
+      "verified_match_mechanics": {
+        "structure": "Hybrid wooden board pairing written names with attached cords tracking communal labor and fiesta obligations."
+      },
+      "citations": [
+        "Hyland, S., Bennison, S., & Hyland, W. P. (2021). Latin American Research Review 56(2): 400-416."
+      ]
+    },
+    {
+      "match_id": "MATCH-ETH-03",
+      "category": "ethnographic_community_khipu_and_account_books",
+      "exclude_from_novel_discovery": true,
+      "usable_as_calibration_fixture": false,
+      "title": "Santiago de Anchucaya Early 20th-Century Labor Accounting Khipus",
+      "in_okr": false,
+      "khipus_okr": [],
+      "non_okr_artifacts": "Early 20th-century (through 1930s-1940s) community accounting khipus from Santiago de Anchucaya, Huarochirí, Peru.",
+      "verified_match_mechanics": {
+        "decoded_structural_rules": [
+          "Color banding denotes individual labor/contribution accounts; seriation denotes aggregated category totals.",
+          "Annual untying of knots for khipu reuse (direct ethnographic parallel cited by FitzPatrick 2024, 2026 for Santa Valley unknotted cords).",
+          "Yellow-orange kayte (tassel) functions as subject/genre indicator (parallel to Santa Valley KH0323)."
+        ]
+      },
+      "citations": [
+        "Hyland, S. (2016). 'How Khipus Indicated Labour Contributions in an Andean Village: An Explanation of Colour Banding, Seriation and Ethnocategories.' Journal of Material Culture 21(4): 490-509.",
+        "Hyland, S. (2020). 'Subject Indicators and the Decipherment of Genre on Andean Khipus.' Anthropological Linguistics 62(2): 137-158. DOI: 10.1353/anl.2020.0004"
+      ]
+    },
+    {
+      "match_id": "MATCH-ETH-04",
+      "category": "ethnographic_hacienda_khipu_and_records",
+      "exclude_from_novel_discovery": true,
+      "usable_as_calibration_fixture": false,
+      "title": "Island of the Sun (Lake Titicaca, Bolivia) Modern Hacienda Accounting Khipus",
+      "in_okr": false,
+      "khipus_okr": [],
+      "non_okr_artifacts": "Modern hacienda accounting khipus incorporating dried potatoes and beans from the Island of the Sun, Bolivia.",
+      "verified_match_mechanics": {
+        "structure": "Modern agricultural/hacienda accounting khipus contextualized with Bolivian hacienda economic records."
+      },
+      "citations": [
+        "Hyland, S., & Lee, C. (2021). 'Indigenous Record Keeping and Hacienda Culture in the Andes: Modern Khipu Accounting on the Island of the Sun, Bolivia.' Hispanic American Historical Review 101(3): 409-432. DOI: 10.1215/00182168-9051807"
+      ]
+    },
+    {
+      "match_id": "MATCH-ETH-05",
+      "category": "ethnographic_patrimonial_khipus",
+      "exclude_from_novel_discovery": true,
+      "usable_as_calibration_fixture": false,
+      "title": "San Andrés de Tupicocha, San Cristóbal de Rapaz, and Santa Leonor de Jucul Patrimonial Khipus",
+      "in_okr": false,
+      "khipus_okr": [],
+      "non_okr_artifacts": "Living/patrimonial community khipus in Tupicocha (Huarochirí), Rapaz (Oyón, Kaha Wayi), and Santa Leonor de Jucul (97 khipus discovered in church attic in 2024, including >68 m longest known Andean khipu).",
+      "verified_match_mechanics": {
+        "structure": "Community civic/ayllu authority cords (Tupicocha), ritual storehouse/patrimonial khipu (Rapaz), and environmental/ritual mountain-offering archive (Jucul); none matched to a 16th-17th c. Spanish visita."
+      },
+      "citations": [
+        "Salomon, F. (2004). The Cord Keepers: Khipus and Cultural Life in a Peruvian Village. Duke University Press.",
+        "Salomon, F., & Peters, R. (2007). 'Governance and Conservation of the Rapaz Khipu Patrimony.' Archaeology International 10: 41-44.",
+        "Salomon, F., & Niño-Murcia, M. (2011). The Lettered Mountain. Duke University Press.",
+        "Hyland, S. et al. (2024). Santa Leonor de Jucul ancestral khipu documentation (University of St Andrews / EMKP)."
+      ]
+    },
+    {
+      "match_id": "MATCH-K2K-01",
+      "category": "physical_khipu_to_khipu_accounting_hierarchy",
+      "exclude_from_novel_discovery": true,
+      "usable_as_calibration_fixture": true,
+      "calibration_note": "Gold-standard internal hierarchical summation fixture in OKR for testing KHP-05 sum-tree and sequence matching.",
+      "title": "Puruchuco Archive 3-Tier Accounting Hierarchy & Proposed Place Toponym (Rímac Valley)",
+      "in_okr": true,
+      "khipus_okr_core_hierarchy_verified": [
+        {
+          "okr_num": "KH0300",
+          "investigator_num": "UR063",
+          "provenance_okr": "",
+          "museum_name": "Puruchuco Museum",
+          "museum_num": "s/n"
+        },
+        {
+          "okr_num": "KH0310",
+          "investigator_num": "UR073",
+          "provenance_okr": "",
+          "museum_name": "Puruchuco Museum",
+          "museum_num": "Tex 0637 Rt 0635/28"
+        },
+        {
+          "okr_num": "KH0301",
+          "investigator_num": "UR064",
+          "provenance_okr": "Huaquerones",
+          "museum_name": "Puruchuco Museum",
+          "museum_num": "#3 Tex 641 Rt 639"
+        },
+        {
+          "okr_num": "KH0305",
+          "investigator_num": "UR068",
+          "provenance_okr": "",
+          "museum_name": "Puruchuco Museum",
+          "museum_num": "2"
+        },
+        {
+          "okr_num": "KH0303",
+          "investigator_num": "UR066",
+          "provenance_okr": "Huaquerones",
+          "museum_name": "Puruchuco Museum",
+          "museum_num": "4a"
+        },
+        {
+          "okr_num": "KH0304",
+          "investigator_num": "UR067",
+          "provenance_okr": "Huaquerones",
+          "museum_name": "",
+          "museum_num": "s/n"
+        }
+      ],
+      "khipus_okr_full_archive_range": "KH0297-KH0319 (UR060-UR082; 22 records in OKR ARCHIVE_NUM=301 plus KH0304/UR067 with ARCHIVE_NUM=0 in khipu.db)",
+      "verified_match_mechanics": {
+        "total_archive_size_published": "21 khipus (23 objects including loose cords) excavated from ceramic jar (olla) at Puruchuco / Huaquerones",
+        "three_tier_hierarchy": {
+          "level_I_local": [
+            "KH0300 (UR063)",
+            "KH0310 (UR073)"
+          ],
+          "level_II_intermediate": [
+            "KH0301 (UR064 / Mackey #3)",
+            "KH0305 (UR068 / Mackey #2)",
+            "Puruchuco #9 (OKR mapping unverified_paywalled)"
+          ],
+          "level_III_summary_paired": [
+            "KH0303 (UR066)",
+            "KH0304 (UR067) — physically wrapped together with matching numeric sequences (verified in khipu.db notes)"
+          ]
+        },
+        "proposed_toponym": "Introductory sequence of three figure-eight knots (1E, 1E, 1E) proposed as place identifier ('Puruchuco') on higher-level summary accounts; also directly observed on KH0297 (UR060) in khipu.db.",
+        "spanish_document_matched": null
+      },
+      "citations": [
+        "Urton, G., & Brezine, C. J. (2005). 'Khipu Accounting in Ancient Peru.' Science 309(5737): 1065-1067.",
+        "Urton, G., & Brezine, C. J. (2007). 'Information Control in the Palace of Puruchuco: An Accounting Hierarchy in a Khipu Archive from Coastal Peru.' In Variations in the Expression of Inka Power, Dumbarton Oaks."
+      ]
+    },
+    {
+      "match_id": "MATCH-K2K-02",
+      "category": "physical_khipu_to_khipu_and_archaeological_commodities",
+      "exclude_from_novel_discovery": true,
+      "usable_as_calibration_fixture": true,
+      "title": "Inkawasi (Incahuasi) Qolqawasi Storehouse Archive: Duplicate Pairs & Agricultural Commodity Associations (Cañete Valley)",
+      "in_okr": true,
+      "khipus_okr_verified_pairs_and_commodity_khipus": [
+        {
+          "okr_num": "KH0491",
+          "investigator_num": "UR255",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Projecto Incahuasi",
+          "museum_num": "9228-13"
+        },
+        {
+          "okr_num": "KH0492",
+          "investigator_num": "UR256",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "9228-13"
+        },
+        {
+          "okr_num": "KH0500",
+          "investigator_num": "UR264",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "12703-2014"
+        },
+        {
+          "okr_num": "KH0501",
+          "investigator_num": "UR265",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "12703-2014"
+        },
+        {
+          "okr_num": "KH0502",
+          "investigator_num": "UR266",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "13829"
+        },
+        {
+          "okr_num": "KH0503",
+          "investigator_num": "UR267A",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "13092"
+        },
+        {
+          "okr_num": "KH0504",
+          "investigator_num": "UR267B",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "13092"
+        },
+        {
+          "okr_num": "KH0505",
+          "investigator_num": "UR268",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi ",
+          "museum_num": "13835"
+        },
+        {
+          "okr_num": "KH0506",
+          "investigator_num": "UR269",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "13828"
+        },
+        {
+          "okr_num": "KH0507",
+          "investigator_num": "UR270",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "13830"
+        },
+        {
+          "okr_num": "KH0508",
+          "investigator_num": "UR271",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "13842"
+        },
+        {
+          "okr_num": "KH0510",
+          "investigator_num": "UR273A",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "13831-2014"
+        },
+        {
+          "okr_num": "KH0511",
+          "investigator_num": "UR273B",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "13831-2014"
+        },
+        {
+          "okr_num": "KH0512",
+          "investigator_num": "UR274A",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Inahuasi",
+          "museum_num": "13832-2014"
+        },
+        {
+          "okr_num": "KH0513",
+          "investigator_num": "UR274B",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "13832-2014"
+        },
+        {
+          "okr_num": "KH0611",
+          "investigator_num": "JC004",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "PAI-005-2016"
+        },
+        {
+          "okr_num": "KH0612",
+          "investigator_num": "JC005",
+          "provenance_okr": "Incahuasi",
+          "museum_name": "Proyecto Incahuasi",
+          "museum_num": "PAI-005-2016"
+        }
+      ],
+      "khipus_okr_full_archive_ranges": [
+        "KH0491-KH0519 (UR255-UR280)",
+        "KH0608-KH0630 (JC001-JC023)"
+      ],
+      "verified_match_mechanics": {
+        "matched_accounting_pairs_in_okr_notes": [
+          {
+            "pair": [
+              "KH0491 (UR255)",
+              "KH0503 (UR267A)"
+            ],
+            "relation": "Numerical match ('UR267 A match'); KH0503 nicknamed 'Khipu del Aji' and tied to KH0504"
+          },
+          {
+            "pair": [
+              "KH0492 (UR256)",
+              "KH0504 (UR267B)"
+            ],
+            "relation": "Partial numerical match ('UR 267-B Match'); KH0504 nicknamed 'Khipu del Aji' and tied to KH0503"
+          },
+          {
+            "pair": [
+              "KH0500 (UR264)",
+              "KH0501 (UR265)"
+            ],
+            "relation": "Physically tied pair"
+          },
+          {
+            "pair": [
+              "KH0510 (UR273A)",
+              "KH0511 (UR273B)"
+            ],
+            "relation": "Physically tied pair"
+          },
+          {
+            "pair": [
+              "KH0512 (UR274A)",
+              "KH0513 (UR274B)"
+            ],
+            "relation": "Physically tied pair"
+          },
+          {
+            "pair": [
+              "KH0611 (JC004)",
+              "KH0612 (JC005)"
+            ],
+            "relation": "Physically attached pair"
+          }
+        ],
+        "archaeological_commodity_associations": {
+          "peanuts_mani": [
+            "KH0502 (UR266)",
+            "KH0505 (UR268)",
+            "KH0506 (UR269)",
+            "KH0507 (UR270)"
+          ],
+          "chili_peppers_aji": [
+            "KH0503 (UR267A)",
+            "KH0504 (UR267B)"
+          ],
+          "black_beans_frijoles": [
+            "KH0508 (UR271)"
+          ]
+        },
+        "spanish_document_matched": null
+      },
+      "citations": [
+        "Urton, G., & Chu, A. (2015). 'Accounting in the King's Storehouse: The Inkawasi Khipu Archive.' Latin American Antiquity 26(4): 512-529.",
+        "Urton, G., & Chu, A. (2019). 'The Invention of Taxation in the Inka Empire.' Latin American Antiquity 30(1): 1-16.",
+        "Clindaniel, J. (2019). Toward a Grammar of the Inka Khipu. PhD Dissertation, Harvard University."
+      ]
+    },
+    {
+      "match_id": "MATCH-K2K-03",
+      "category": "physical_khipu_to_khipu_indexed_sum_match",
+      "exclude_from_novel_discovery": true,
+      "usable_as_calibration_fixture": true,
+      "title": "Lluta Valley / Mollepampa Indexed Sum & Reallocation Pair (KH0082 <-> KH0083)",
+      "in_okr": true,
+      "khipus_okr": [
+        {
+          "okr_num": "KH0082",
+          "investigator_num": "AS069",
+          "provenance_okr": "Lluta Valley",
+          "museum_name": "\"owner Percy Dauelsberg, Arica, Chile\"",
+          "museum_num": "4"
+        },
+        {
+          "okr_num": "KH0083",
+          "investigator_num": "AS070/UR035",
+          "provenance_okr": "Mollepampa",
+          "museum_name": "Museo Chileno de Arte Precolombino",
+          "museum_num": "780"
+        }
+      ],
+      "verified_match_mechanics": {
+        "relation": "KH0083 (AS070/UR035; 7 clusters of 10 cords + 8th cluster; Museo Chileno de Arte Precolombino #780) is an indexed sum and reallocation of KH0082 (AS069; >1,800 cords, 10 parts of ~7-cord clusters separated by red/white markers; formerly Dauelsberg collection, now lost).",
+        "example_verified_sums": {
+          "cluster_pos_1_kh0082_vs_cluster_1_kh0083": [
+            303,
+            335
+          ],
+          "cluster_pos_4_kh0082_vs_cluster_4_kh0083": [
+            813,
+            823
+          ]
+        },
+        "spanish_document_matched": null
+      },
+      "citations": [
+        "Thompson, K. M. (2024). 'A Numerical Connection Between Two Khipus.' Ñawpa Pacha, pp. 1-22.",
+        "Thompson, K. M. (2025, Dec 14). 'A Numerical Connection Between Two Khipus: An Informal Description.' https://khipufieldguide.ghost.io/a-numerical-connection-between-two-khipus-an-informal-description/ (zoomable diagram DOI: 10.26188/26105248)"
+      ]
+    },
+    {
+      "match_id": "MATCH-K2K-04",
+      "category": "physical_khipu_fragment_mathematical_rejoining",
+      "exclude_from_novel_discovery": true,
+      "usable_as_calibration_fixture": true,
+      "title": "Berlin Ica/Pisco Broken Fragment Rejoining (KH0468 / UR231: VA16135a + VA16135b)",
+      "in_okr": true,
+      "khipus_okr": [
+        {
+          "okr_num": "KH0468",
+          "investigator_num": "UR231",
+          "provenance_okr": "Ica/Pisco",
+          "museum_name": "\"Ethnologisches Museum, Berlin, Germany\"",
+          "museum_num": "VA63038(A)"
+        }
+      ],
+      "verified_match_mechanics": {
+        "relation": "Two broken khipu fragments in the Ethnologisches Museum Berlin (VA16135a and VA16135b; unified in OKR as KH0468 / UR231, museum_num VA63038(A)) mathematically rejoined via 14-group structural continuity and internal Ascher summation relationships.",
+        "corpus_wide_ascher_sum_rate_medrano_khosla": "482/650 (~74%) of KFG khipus exhibit >=1 internal Ascher summation relationship.",
+        "spanish_document_matched": null
+      },
+      "citations": [
+        "Medrano, M., & Khosla, A. (2024 online / 2025 print). 'How Can Data Science Contribute to Understanding the Khipu Code?' Latin American Antiquity 36(2): 497-516. DOI: 10.1017/laq.2024.5"
+      ]
+    },
+    {
+      "match_id": "MATCH-K2K-05",
+      "category": "physical_khipu_set_structural_analogy",
+      "exclude_from_novel_discovery": false,
+      "usable_as_calibration_fixture": false,
+      "title": "The 'Waterfall' Khipu Set (KH0283-KH0287 / UR053A-UR053E, BCRP Lima)",
+      "in_okr": true,
+      "khipus_okr": [
+        {
+          "okr_num": "KH0283",
+          "investigator_num": "UR053A",
+          "provenance_okr": "",
+          "museum_name": "Banco Central de la Reserva",
+          "museum_num": "ATE 3517"
+        },
+        {
+          "okr_num": "KH0284",
+          "investigator_num": "UR053B",
+          "provenance_okr": "",
+          "museum_name": "Banco Central de la Reserva",
+          "museum_num": "ATE 3517"
+        },
+        {
+          "okr_num": "KH0285",
+          "investigator_num": "UR053C",
+          "provenance_okr": "",
+          "museum_name": "Banco Central de la Reserva",
+          "museum_num": "ATE 3517"
+        },
+        {
+          "okr_num": "KH0286",
+          "investigator_num": "UR053D",
+          "provenance_okr": "",
+          "museum_name": "Banco Central de la Reserva",
+          "museum_num": "ATE 3517"
+        },
+        {
+          "okr_num": "KH0287",
+          "investigator_num": "UR053E",
+          "provenance_okr": "",
+          "museum_name": "Banco Central de la Reserva",
+          "museum_num": "ATE 3517"
+        }
+      ],
+      "verified_match_mechanics": {
+        "relation": "Five-khipu set (BCRP ATE 3517; Urton A-E) analyzed by Andrés Chirinos (Feb 2026) as structurally analogous to nested 16th-century central Peruvian visita political hierarchies (pachaca/pisca-pachaca/guaranga), NOT matched numerically to a specific Spanish census document.",
+        "spanish_document_matched": null
+      },
+      "citations": [
+        "Chirinos, A. (2026, Feb 2). 'The \"Waterfall\" Khipu Set and Indigenous Political Organization in the 16th Century.' https://khipufieldguide.ghost.io/the-waterfall-khipu-set-and-indigenous-political-organization-in-the-16th-century/"
+      ]
+    },
+    {
+      "match_id": "MATCH-K2K-06",
+      "category": "physical_khipu_to_khipu_duplicate_accounts",
+      "exclude_from_novel_discovery": true,
+      "usable_as_calibration_fixture": false,
+      "title": "Regional Archive Duplicate Accounts (Urton 2005; Ascher & Ascher 1972-1997)",
+      "in_okr": true,
+      "khipus_okr": [],
+      "subentries_status": "paywalled_exact_pair_list_verify_from_urton_2005",
+      "verified_match_mechanics": {
+        "relation": "Urton (2005) documents pairs and trios of matching/near-duplicate numerical khipu accounts within museum/regional archives (Chachapoyas/Leymebamba, Puruchuco, Ica) reflecting Inka checks-and-balances auditing. Specific duplicate pair IDs outside Puruchuco (KH0303/KH0304) and Inkawasi (KH0491/KH0503, KH0492/KH0504) are not enumerated here to avoid unverified recall from paywalled tables.",
+        "spanish_document_matched": null
+      },
+      "citations": [
+        "Urton, G. (2005). 'Khipu Archives: Duplicate Accounts and Identity Labels in the Inka Knotted String Records.' Latin American Antiquity 16(2): 147-167.",
+        "Ascher, M., & Ascher, R. (1997 [1981]). Mathematics of the Incas: Code of the Quipu. Dover Publications."
+      ]
+    },
+    {
+      "match_id": "CORPUS-PAPER-01",
+      "category": "colonial_spanish_transcriptions_of_lost_khipus_no_physical_match_yet",
+      "exclude_from_novel_discovery": false,
+      "usable_as_calibration_fixture": false,
+      "title": "Textos Andinos / Colonial 'Paper Khipu' Corpus (1543-1670+)",
+      "in_okr": false,
+      "khipus_okr": [],
+      "verified_match_mechanics": {
+        "status": "NO surviving physical khipu in OKR has been matched to any Texto Andino transcription yet (FitzPatrick, Jan 2026).",
+        "key_examples": [
+          "1549 & 1562 Visitas of Huánuco / Chupaychu (Iñigo Ortiz de Zúñiga; Murra 1975; Chirinos 2026: 4 guarangas totaling 1,203 aucacamayos in 1549)",
+          "1561 Jauja/Xauxa Huanca khipu tribute declarations (Murra 1975; Pärssinen & Kiviharju 2004)",
+          "1567 Visita de la Provincia de Chucuito (Garci Diez de San Miguel)",
+          "Pärssinen & Kiviharju (2004, 2010) Textos Andinos Tomos I & II corpus (classified typologically by Medrano 2021)"
+        ],
+        "opportunity_for_khp03_khp06": "Primary unexploited target corpus for systematic computational khipu-vs-visita search."
+      },
+      "citations": [
+        "Murra, J. V. (1975). Formaciones económicas y políticas del mundo andino. Lima: IEP.",
+        "Pärssinen, M., & Kiviharju, J. (2004, 2010). Textos Andinos: Corpus de textos khipu incaicos y coloniales, Tomos I & II.",
+        "Medrano, M. (2021). 'Khipu Transcription Typologies: A Corpus-Based Study of the Textos Andinos.' Ethnohistory 68(2): 311-341.",
+        "Medrano, M. (2021). 'Testimony from Knotted Strings: An Archival Reconstruction of Early Colonial Andean Khipu Readings.' History and Anthropology 32(3): 289-311."
+      ]
+    },
+    {
+      "match_id": "BASELINE-COMP-01",
+      "category": "computational_and_structural_baselines",
+      "exclude_from_novel_discovery": false,
+      "usable_as_calibration_fixture": false,
+      "title": "Clindaniel (2019), Medrano & Khosla (2024/2025), and Contreras (2026) Computational Baselines & Controls",
+      "in_okr": true,
+      "khipus_okr": [],
+      "verified_findings_for_pipeline_design": [
+        "Clindaniel (2019): Solid light colors act as unmarked signs and mixed/light-dark combinations as marked signs; no new physical-khipu-to-Spanish-document match claimed.",
+        "Medrano & Khosla (2024/2025): 482/650 (~74%) KFG khipus have internal Ascher summation relationships; top cords register only a minority of sums and characterize low-level 'working' khipus; white cords often act as visual boundaries for sum clusters.",
+        "Contreras (2026, arXiv:2607.00185v2 & arXiv:2610.38580): Khipu size explains 42-70% of derived structural variance; cataloger prefixes (AS/UR/HP/QU/JC/MM/KH) introduce severe documentation/missingness confounds; exclude KH0593-KH0599 (QU05-QU11, 0 knots/0 colors); S/Z-knot spatial-block heuristic recovers 8/10 published calendar candidates."
+      ],
+      "citations": [
+        "Clindaniel, J. (2019). Toward a Grammar of the Inka Khipu: Investigating the Production of Non-numerical Signs. PhD Dissertation, Harvard University.",
+        "Medrano, M., & Khosla, A. (2024/2025). Latin American Antiquity 36(2): 497-516. DOI: 10.1017/laq.2024.5",
+        "Contreras, M. (2026). arXiv:2607.00185v2 & arXiv:2610.38580."
+      ]
+    }
+  ]
+}

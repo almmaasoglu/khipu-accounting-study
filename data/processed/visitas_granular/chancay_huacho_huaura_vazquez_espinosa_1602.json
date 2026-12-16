@@ -1,0 +1,388 @@
+{
+  "visita_id": "chancay_huacho_huaura_vazquez_espinosa_1602",
+  "title": "Corregimiento de la Villa de Arnedo / Chancay (incl. Huaura/Huacho, Végueta, Barranca, Chancay, Checras) — Vázquez de Espinosa §1834",
+  "year": 1602,
+  "valley_cluster": "Huacho / Huaura / Chancay / Végueta (North-Central Lima Coast)",
+  "repartimiento": "Corregimiento de la Villa de Arnedo o Chancay (8 repartimientos)",
+  "source_url": "https://archive.org/details/compendioydescri00vzb",
+  "source_citation": "Vázquez de Espinosa, Antonio (1948 [c. 1629]). Compendio y descripción de las Indias Occidentales, transcrito del manuscrito original por Charles Upson Clark. Smithsonian Miscellaneous Collections, Vol. 108. Washington: Smithsonian Institution. (Tables §§1832-1864 reflect official c. 1575-1610 Toledo/post-Toledo AGI census registers.) Section §1834, p. 645 (visually verified from Smithsonian 1948 printed scan, PDF p. 665).",
+  "granularity_type": "repartimiento_multi_category_census_and_tribute",
+  "vectors": [
+    {
+      "label": "tributarios_by_repartimiento",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Checras",
+          "value": 927,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Aucayama (Aucallama)",
+          "value": 123,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Varranca (Barranca)",
+          "value": 169,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Vegueta (Végueta)",
+          "value": 52,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Cupi",
+          "value": 79,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Chancay",
+          "value": 22,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Guaura (Huaura / Huacho)",
+          "value": 273,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Cupilin",
+          "value": 3,
+          "notes": "§1834 p.645"
+        }
+      ],
+      "stated_total": 1648
+    },
+    {
+      "label": "viejos_by_repartimiento",
+      "unit": "viejos",
+      "values": [
+        {
+          "name": "Checras",
+          "value": 376,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Aucayama (Aucallama)",
+          "value": 26,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Varranca (Barranca)",
+          "value": 47,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Vegueta (Végueta)",
+          "value": 9,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Cupi",
+          "value": 24,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Chancay",
+          "value": 10,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Guaura (Huaura / Huacho)",
+          "value": 33,
+          "notes": "§1834 p.645"
+        }
+      ],
+      "stated_total": 525
+    },
+    {
+      "label": "mozos_by_repartimiento",
+      "unit": "muchachos",
+      "values": [
+        {
+          "name": "Checras",
+          "value": 1107,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Aucayama (Aucallama)",
+          "value": 112,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Varranca (Barranca)",
+          "value": 118,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Vegueta (Végueta)",
+          "value": 77,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Cupi",
+          "value": 84,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Chancay",
+          "value": 18,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Guaura (Huaura / Huacho)",
+          "value": 140,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Cupilin",
+          "value": 5,
+          "notes": "§1834 p.645"
+        }
+      ],
+      "stated_total": 1761
+    },
+    {
+      "label": "mujeres_by_repartimiento",
+      "unit": "mujeres",
+      "values": [
+        {
+          "name": "Checras",
+          "value": 3327,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Aucayama (Aucallama)",
+          "value": 217,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Varranca (Barranca)",
+          "value": 348,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Vegueta (Végueta)",
+          "value": 118,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Cupi",
+          "value": 177,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Chancay",
+          "value": 31,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Guaura (Huaura / Huacho)",
+          "value": 526,
+          "notes": "§1834 p.645"
+        },
+        {
+          "name": "Cupilin",
+          "value": 7,
+          "notes": "§1834 p.645"
+        }
+      ],
+      "stated_total": 4751
+    },
+    {
+      "label": "tributo_con_costas_pesos_ensayados",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Checras",
+          "value": 3286,
+          "notes": "printed '3,286-3-2'"
+        },
+        {
+          "name": "Aucayama (Aucallama)",
+          "value": 604,
+          "notes": "printed '604-0-4'"
+        },
+        {
+          "name": "Varranca (Barranca)",
+          "value": 707,
+          "notes": "printed '707-6'"
+        },
+        {
+          "name": "Vegueta (Végueta)",
+          "value": 248,
+          "notes": "printed '248-3-8'"
+        },
+        {
+          "name": "Cupi",
+          "value": 375,
+          "notes": "printed '375-2'"
+        },
+        {
+          "name": "Chancay",
+          "value": 107,
+          "notes": "printed '107-4-8'"
+        },
+        {
+          "name": "Guaura (Huaura / Huacho)",
+          "value": 1322,
+          "notes": "printed '1,322-2-2'"
+        },
+        {
+          "name": "Cupilin",
+          "value": 14,
+          "notes": "printed '14-4'"
+        }
+      ],
+      "stated_total": 6666
+    },
+    {
+      "label": "tributo_sin_costas_pesos_ensayados",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Checras",
+          "value": 1841,
+          "notes": "printed '1,841-2t-2'"
+        },
+        {
+          "name": "Aucayama (Aucallama)",
+          "value": 37,
+          "notes": "printed '37-7-10'"
+        },
+        {
+          "name": "Varranca (Barranca)",
+          "value": 337,
+          "notes": "printed '337-7'"
+        },
+        {
+          "name": "Vegueta (Végueta)",
+          "value": 80,
+          "notes": "printed '80-4-7'"
+        },
+        {
+          "name": "Cupi",
+          "value": 220,
+          "notes": "printed '220-4'"
+        },
+        {
+          "name": "Guaura (Huaura / Huacho)",
+          "value": 841,
+          "notes": "printed '841p-1-8'"
+        }
+      ],
+      "stated_total": 3354
+    },
+    {
+      "label": "huaura_huacho_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 273,
+          "notes": "Guaura (Huacho/Huaura) row, §1834 p.645"
+        },
+        {
+          "name": "viejos",
+          "value": 33,
+          "notes": "Guaura (Huacho/Huaura) row, §1834 p.645"
+        },
+        {
+          "name": "muchachos",
+          "value": 140,
+          "notes": "Guaura (Huacho/Huaura) row, §1834 p.645"
+        },
+        {
+          "name": "mujeres",
+          "value": 526,
+          "notes": "Guaura (Huacho/Huaura) row, §1834 p.645"
+        }
+      ],
+      "stated_total": 972
+    },
+    {
+      "label": "vegueta_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 52,
+          "notes": "Vegueta row, §1834 p.645"
+        },
+        {
+          "name": "viejos",
+          "value": 9,
+          "notes": "Vegueta row, §1834 p.645"
+        },
+        {
+          "name": "muchachos",
+          "value": 77,
+          "notes": "Vegueta row, §1834 p.645"
+        },
+        {
+          "name": "mujeres",
+          "value": 118,
+          "notes": "Vegueta row, §1834 p.645"
+        }
+      ],
+      "stated_total": 256
+    },
+    {
+      "label": "barranca_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 169,
+          "notes": "Varranca row, §1834 p.645"
+        },
+        {
+          "name": "viejos",
+          "value": 47,
+          "notes": "Varranca row, §1834 p.645"
+        },
+        {
+          "name": "muchachos",
+          "value": 118,
+          "notes": "Varranca row, §1834 p.645"
+        },
+        {
+          "name": "mujeres",
+          "value": 348,
+          "notes": "Varranca row, §1834 p.645"
+        }
+      ],
+      "stated_total": 682
+    },
+    {
+      "label": "chancay_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 22,
+          "notes": "Chancay row, §1834 p.645"
+        },
+        {
+          "name": "viejos",
+          "value": 10,
+          "notes": "Chancay row, §1834 p.645"
+        },
+        {
+          "name": "muchachos",
+          "value": 18,
+          "notes": "Chancay row, §1834 p.645"
+        },
+        {
+          "name": "mujeres",
+          "value": 31,
+          "notes": "Chancay row, §1834 p.645"
+        }
+      ],
+      "stated_total": 81
+    }
+  ],
+  "raw_notes": "Visually verified directly from scanned Smithsonian 1948 p. 645. Arithmetic audit: Tributarios sum=1648 (EXACT), Viejos sum=525 (EXACT), Mujeres sum=4751 (EXACT); Mozos exact sum=1661 vs printed 1761 (+100 scribal slip in ms). Note Puente Brunke p. 435 explicitly identifies Guaura = Huacho (encomienda de Huacho/Huaura, reduced in San Bartolomé de Huacho)."
+}

@@ -1,0 +1,359 @@
+{
+  "visita_id": "angaraes_huamanga_1571_1572_khipus",
+  "title": "Encomienda de los Angaraes (Huamanga): Cuentas de Quipucamayos — Entrega Navidad 1571 & Tercera Parte por Quipos (Enero 1572)",
+  "year": "1571-1572",
+  "region": "Central Sierra",
+  "valley": "Angaraes / Huamanga / Huancavelica / Lircay",
+  "repartimiento": "Repartimiento de los Angaraes (pueblos de Llircay y Xulcamarca)",
+  "source_file": "data/raw/visitas/el_quipu_colonial_2013/el_quipu_colonial_2013_djvu.txt",
+  "source_url": "https://archive.org/details/aa.-vv.-el-quipu-colonial.-estudios-y-materiales-2013",
+  "source_citation": "Medelius, Mónica (2013). 'El descargo en las cuentas de quipucamayos en un pleito entre encomenderos (Huamanga, 1572)', in Curatola & de la Puente Luna (eds.), El quipu colonial (Lima: PUCP), Cuadros 2 & 3 (pp. 253, 257) cross-verified against verbatim Anexo primary folios ff. 194r-201r (pp. 276-282).",
+  "verification_tier": "verbatim_folio_checksum_verified",
+  "units": [
+    {
+      "name": "Entrega de Navidad 1571 a don Luis de Toledo (Don Joan Llantoy y Don Antonio Guachuyaure)",
+      "category": "transcribed_colonial_khipu",
+      "year": 1571,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "plata_corriente_pesos": 52.125,
+        "plata_ensaye_pesos": 13,
+        "coca_cestos": 8,
+        "coca_precio_por_cesto_pesos": 4,
+        "ovejas_tierra": 12.5,
+        "puercos": 3,
+        "puercos_precio_unidad_pesos": 3,
+        "cumbi_piezas": 2,
+        "cumbi_mantas_extra": 1,
+        "abasca_piezas": 9,
+        "abasca_mantas_extra": 2,
+        "lana_cumbi_piezas": 6,
+        "lana_cumbi_camisetas_extra": 1,
+        "lana_abasca_piezas": 5,
+        "aji_cestos": 1,
+        "sal_cargas": 2,
+        "aves": 16,
+        "maiz_fanegas": 16,
+        "papas_fanegas": 0.5,
+        "alpargatas_pares": 2,
+        "ojotas_pares": 4,
+        "perdices": 4
+      },
+      "folio": "f. 194r-194v",
+      "source_page": "pp. 253, 276-277",
+      "sub_units": []
+    },
+    {
+      "name": "Cuenta de la Tercera Parte por Quipos (28-30 Enero 1572 — Diego Yauriña Opa de Llircay y Andrés Chaguayguaman de Xulcamarca)",
+      "category": "transcribed_colonial_khipu",
+      "year": 1572,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "plata_ensayada_pesos": 53.333333,
+        "linpe_zurrones": 100,
+        "coca_cestos": 10,
+        "aji_cestos": 4,
+        "sal_cargas": 4,
+        "carneros_tierra": 12.5,
+        "corderos_pascuas": 1,
+        "cordero_resto_pesos": 0.5,
+        "sebo_resto_pesos": 1,
+        "puercos": 3,
+        "puercos_resto_pesos": 2,
+        "ropa_cumbi_piezas": 12,
+        "ropa_abasca_piezas": 12,
+        "ropa_cumbi_dando_lana_piezas": 7,
+        "ropa_abasca_dando_lana_piezas": 7,
+        "trigo_fanegas": 25,
+        "maiz_fanegas": 99.3333,
+        "papas_fanegas": 25,
+        "quinua_fanegas": 1.5,
+        "aves": 73,
+        "perdices": 25,
+        "vigas": 3,
+        "magueyes": 25,
+        "sillas": 1,
+        "bancos": 1,
+        "artesa_en_pesos": 2,
+        "bateas_chicas": 4,
+        "platos_madera": 4,
+        "escudillas_madera": 5,
+        "cucharillas_palo": 3,
+        "alpargatas_pares": 48,
+        "ojotas_pares": 50,
+        "costales_cabuya": 12,
+        "sobrecargas": 3,
+        "soguillas_petacas": 7,
+        "sueltas": 10,
+        "jaquimas": 10,
+        "cinchas": 10,
+        "cabestros": 10,
+        "mantas_caballo": 2,
+        "mandiles_caballo": 2,
+        "ollas": 5
+      },
+      "folio": "f. 200r-201r",
+      "source_page": "pp. 257, 279-281",
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "navidad_1571_items": 16,
+    "tercia_parte_1572_items": 38,
+    "tercia_parte_plata_exact_3x_check_pesos": 160,
+    "arith_verified": true,
+    "editorial_typos_corrected_from_verbatim_folio": [
+      "Plata: 53p 2t 8gr (Cuadro 3 printed '53 pesos y tres pesos y 2 tomines y 8 granos'; 53p 2t 8gr * 3 = 160p EXACT)",
+      "Ají: 4 cestos (Cuadro 3 misprinted 100; f.200r verbatim 'quatro çestos de axi')",
+      "Carneros: 12.5 (Cuadro 3 misprinted '12 y uno macho'; f.200r verbatim 'doze carneros de la tierra mas medio carnero')",
+      "Trigo: 25 fanegas (Cuadro 3 misprinted 5; f.200v verbatim 'veinte e cinco hanegas de trigo')",
+      "Escudillas: 5 (Cuadro 3 misprinted 4; f.200v verbatim 'cinco escudillas de madera')"
+    ]
+  },
+  "vectors": [
+    {
+      "label": "Angaraes_1572_tercia_parte_khipu_verbatim_quantities",
+      "unit": "annual_tribute_units",
+      "values": [
+        {
+          "name": "Plata ensayada (pesos)",
+          "value": 53.333333
+        },
+        {
+          "name": "Linpe (zurrones)",
+          "value": 100
+        },
+        {
+          "name": "Coca (cestos)",
+          "value": 10
+        },
+        {
+          "name": "Ají (cestos)",
+          "value": 4
+        },
+        {
+          "name": "Sal (cargas)",
+          "value": 4
+        },
+        {
+          "name": "Carneros de la tierra",
+          "value": 12.5
+        },
+        {
+          "name": "Cordero de pascuas",
+          "value": 1
+        },
+        {
+          "name": "Puercos",
+          "value": 3
+        },
+        {
+          "name": "Ropa cumbi (piezas)",
+          "value": 12
+        },
+        {
+          "name": "Ropa abasca (piezas)",
+          "value": 12
+        },
+        {
+          "name": "Ropa cumbi dando lana (piezas)",
+          "value": 7
+        },
+        {
+          "name": "Ropa abasca dando lana (piezas)",
+          "value": 7
+        },
+        {
+          "name": "Trigo (fanegas)",
+          "value": 25
+        },
+        {
+          "name": "Maíz (fanegas, 99f 4alm)",
+          "value": 99.3333
+        },
+        {
+          "name": "Papas (fanegas)",
+          "value": 25
+        },
+        {
+          "name": "Quinua (fanegas)",
+          "value": 1.5
+        },
+        {
+          "name": "Aves",
+          "value": 73
+        },
+        {
+          "name": "Perdices",
+          "value": 25
+        },
+        {
+          "name": "Vigas",
+          "value": 3
+        },
+        {
+          "name": "Magueyes",
+          "value": 25
+        },
+        {
+          "name": "Sillas",
+          "value": 1
+        },
+        {
+          "name": "Bancos",
+          "value": 1
+        },
+        {
+          "name": "Bateas chicas",
+          "value": 4
+        },
+        {
+          "name": "Platos de madera",
+          "value": 4
+        },
+        {
+          "name": "Escudillas de madera",
+          "value": 5
+        },
+        {
+          "name": "Cucharillas de palo",
+          "value": 3
+        },
+        {
+          "name": "Alpargatas (pares)",
+          "value": 48
+        },
+        {
+          "name": "Ojotas (pares)",
+          "value": 50
+        },
+        {
+          "name": "Costales de cabuya",
+          "value": 12
+        },
+        {
+          "name": "Sobrecargas",
+          "value": 3
+        },
+        {
+          "name": "Soguillas de petacas",
+          "value": 7
+        },
+        {
+          "name": "Sueltas",
+          "value": 10
+        },
+        {
+          "name": "Jáquimas",
+          "value": 10
+        },
+        {
+          "name": "Cinchas",
+          "value": 10
+        },
+        {
+          "name": "Cabestros",
+          "value": 10
+        },
+        {
+          "name": "Mantas de caballo",
+          "value": 2
+        },
+        {
+          "name": "Mandiles de caballo",
+          "value": 2
+        },
+        {
+          "name": "Ollas",
+          "value": 5
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 689.666633,
+      "checksum_exact": null,
+      "notes": "Exact verbatim readout from khipus in Huamanga plaza (f. 200r-200v, 28-30 Jan 1572); excludes parcialidad de los indios orejones."
+    },
+    {
+      "label": "Angaraes_1571_Navidad_delivery_quantities",
+      "unit": "tribute_units",
+      "values": [
+        {
+          "name": "Plata corriente (pesos)",
+          "value": 52.125
+        },
+        {
+          "name": "Plata para ensaye (pesos)",
+          "value": 13
+        },
+        {
+          "name": "Coca (cestos)",
+          "value": 8
+        },
+        {
+          "name": "Ovejas de la tierra",
+          "value": 12.5
+        },
+        {
+          "name": "Puercos",
+          "value": 3
+        },
+        {
+          "name": "Cumbi (piezas)",
+          "value": 2
+        },
+        {
+          "name": "Abasca (piezas)",
+          "value": 9
+        },
+        {
+          "name": "Lana cumbi (piezas)",
+          "value": 6
+        },
+        {
+          "name": "Lana abasca (piezas)",
+          "value": 5
+        },
+        {
+          "name": "Ají (cestos)",
+          "value": 1
+        },
+        {
+          "name": "Sal (cargas)",
+          "value": 2
+        },
+        {
+          "name": "Aves",
+          "value": 16
+        },
+        {
+          "name": "Maíz (fanegas)",
+          "value": 16
+        },
+        {
+          "name": "Papas (fanegas)",
+          "value": 0.5
+        },
+        {
+          "name": "Alpargatas (pares)",
+          "value": 2
+        },
+        {
+          "name": "Ojotas (pares)",
+          "value": 4
+        },
+        {
+          "name": "Perdices",
+          "value": 4
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 156.125,
+      "checksum_exact": null,
+      "notes": "Quarterly Navidad 1571 tribute delivery to don Luis de Toledo (f. 194r-194v)."
+    }
+  ],
+  "valley_cluster": "Angaraes / Huamanga / Huancavelica / Lircay (Central Sierra)",
+  "granularity_type": "transcribed_colonial_khipu_multi_vector"
+}

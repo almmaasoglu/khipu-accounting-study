@@ -1,0 +1,330 @@
+{
+  "visita_id": "khp04b_leymebamba_chachapoyas_schjellerup_2005_bnl_a585",
+  "title": "Leymebamba, Cochabamba, Chilchos & Chachapoyas: Multi-Epoch Demographics (1535-1793), Miranda 1583 Cajamarquilla Repartimientos, and BNL Ms. A585 (1572-1582) Ayllu/Pachaca/Khipu Structure",
+  "year": 1572,
+  "valley_cluster": "Leymebamba / Cochabamba / Chilcho / Chachapoyas",
+  "repartimiento": "Repartimiento de Leymebamba y Cochabamba (encomienda de Guevara) & Provincia de Chachapoyas / Corregimiento de Cajamarquilla",
+  "source_url": "https://archive.org/details/incas-y-espan-oles-en-conquista-de-chachapoya-schjellerup-2005",
+  "source_citation": "Schjellerup, Inge R. (2005). Incas y españoles en la conquista de los Chachapoya. Lima: Fondo Editorial PUCP / IFEA (incl. Apéndice 14, pp. 445-482: paleographic transcription of BNL Ms. A585, 1572-1582 Leymebamba y Cochabamba); cross-verified with Espinoza Soriano (1967, Revista Histórica XXX) and Miranda (1583, Levillier Vol. 9, pp. 214-215).",
+  "granularity_type": "multi_epoch_demographics_repartimientos_and_ayllu_decimal_structure",
+  "vectors": [
+    {
+      "label": "leymebamba_cochabamba_tributarios_1535_1793",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "1535_BNL_A585",
+          "value": 3000,
+          "notes": "Schjellerup p.52 (BNL A585; note KH0242 match excluded in KHP-02)"
+        },
+        {
+          "name": "1549_Loredo_1943",
+          "value": 1500,
+          "notes": "Schjellerup p.52"
+        },
+        {
+          "name": "1572_Diego_Alvarez_BNL_A585",
+          "value": 1000,
+          "notes": "Schjellerup p.52 (BNL A585; Guevara gold-mill memo also says 'mas de mil yndios tributarios', p.127)"
+        },
+        {
+          "name": "1583_Miranda_Maurtua",
+          "value": 912,
+          "notes": "Schjellerup p.52 & Levillier Vol.9 p.214 (5,203 total personas)"
+        },
+        {
+          "name": "1593_Mogrovejo",
+          "value": 403,
+          "notes": "Schjellerup p.52 (Mogrovejo 1921 [1593])"
+        },
+        {
+          "name": "1601_AGI_Lima_300",
+          "value": 413,
+          "notes": "Schjellerup p.52 (AGI Audiencia de Lima 300 — directly in KH0237/KH0240 1600-1630 window!)"
+        },
+        {
+          "name": "1615_Vazquez_de_Espinosa",
+          "value": 421,
+          "notes": "Schjellerup p.52 & Vázquez §1848 p.650 (421 trib, 119 viejos, 368 mozos, 695 mujeres)"
+        },
+        {
+          "name": "1686_BNL_B1554",
+          "value": 200,
+          "notes": "Schjellerup p.52 (Bustillos 1686)"
+        },
+        {
+          "name": "1793_BNL_C3670",
+          "value": 258,
+          "notes": "Schjellerup p.52"
+        }
+      ],
+      "stated_total": null
+    },
+    {
+      "label": "chachapoyas_province_tributarios_1549_1608",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "1549_Loredo",
+          "value": 17550,
+          "notes": "Schjellerup p.52 (note p.122 cites 16,750 / 28,900 ps)"
+        },
+        {
+          "name": "1561_Hampe",
+          "value": 16398,
+          "notes": "Schjellerup p.52 (Hampe 1979:81; p.122 cites 16,309 / 27,600 ps / 41 encomenderos)"
+        },
+        {
+          "name": "1583_Miranda_Levillier",
+          "value": 10699,
+          "notes": "Schjellerup p.52 (Levillier 1925:212-219; 53 repartimientos)"
+        },
+        {
+          "name": "1586_BNM_3178",
+          "value": 8062,
+          "notes": "Schjellerup p.52 (Wachtel 1977:291)"
+        },
+        {
+          "name": "1591_Torres_Saldamando",
+          "value": 7045,
+          "notes": "Schjellerup p.52 (Wachtel 1977:291)"
+        },
+        {
+          "name": "1601_AGI_Lima_300",
+          "value": 5626,
+          "notes": "Schjellerup p.52 (AGI Audiencia de Lima 300)"
+        },
+        {
+          "name": "1608_BNM_3178",
+          "value": 4000,
+          "notes": "Schjellerup p.52"
+        }
+      ],
+      "stated_total": null
+    },
+    {
+      "label": "chachapoyas_province_total_pop_1549_1876",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "1549_est_factor5",
+          "value": 87750,
+          "notes": "Schjellerup p.52 fn.50 (Lerche 1985, 17550*5)"
+        },
+        {
+          "name": "1561_Hampe",
+          "value": 58397,
+          "notes": "Schjellerup p.52"
+        },
+        {
+          "name": "1583_Miranda",
+          "value": 51144,
+          "notes": "Schjellerup p.52"
+        },
+        {
+          "name": "1586_BNM_3178",
+          "value": 40311,
+          "notes": "Schjellerup p.52"
+        },
+        {
+          "name": "1591_Torres_Saldamando",
+          "value": 35225,
+          "notes": "Schjellerup p.52"
+        },
+        {
+          "name": "1601_AGI_Lima_300",
+          "value": 28130,
+          "notes": "Schjellerup p.52"
+        },
+        {
+          "name": "1608_BNM_3178",
+          "value": 20000,
+          "notes": "Schjellerup p.52"
+        },
+        {
+          "name": "1754_BNM_3108",
+          "value": 9760,
+          "notes": "Schjellerup p.52"
+        },
+        {
+          "name": "1785_Martinez_Companon",
+          "value": 9633,
+          "notes": "Schjellerup p.52"
+        },
+        {
+          "name": "1793_BNL_C3670",
+          "value": 2200,
+          "notes": "Schjellerup p.52"
+        },
+        {
+          "name": "1795_Kubler",
+          "value": 25398,
+          "notes": "Schjellerup p.52 fn.51 (12,504 indios = 49.23%)"
+        },
+        {
+          "name": "1827_Lister_Maw",
+          "value": 10176,
+          "notes": "Schjellerup p.52"
+        },
+        {
+          "name": "1876_Censo_General",
+          "value": 16853,
+          "notes": "Schjellerup p.52"
+        }
+      ],
+      "stated_total": null
+    },
+    {
+      "label": "cajamarquilla_corregimiento_1583_tributarios_miranda",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Collay (Juan López Montenegro)",
+          "value": 584,
+          "notes": "3 pueblos: Challas, Canta, Mitibamba (Levillier Vol.9 p.214)"
+        },
+        {
+          "name": "Sucos y Pujinal / Buldibuyo-Pías (Honorato Esteban)",
+          "value": 247,
+          "notes": "2 pueblos: Uchupiax, Andaraca"
+        },
+        {
+          "name": "Caxamarquilla (Inés Nieta)",
+          "value": 561,
+          "notes": "4 pueblos: San Salvador de Caxamarquilla, Bambamarca, Ninachal, Talachavi"
+        },
+        {
+          "name": "Leymebamba y Cochabamba (Don Juan de Guevara)",
+          "value": 912,
+          "notes": "3 pueblos: Santo Tomás de Quillay, San Ildefonso, Cochabamba"
+        },
+        {
+          "name": "Chilchos y Laya (Corona Real)",
+          "value": 353,
+          "notes": "3 pueblos: Santa Mónica, San Guillermo, Tambo"
+        }
+      ],
+      "stated_total": 2657
+    },
+    {
+      "label": "cajamarquilla_corregimiento_1583_total_personas_miranda",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "Collay",
+          "value": 2885,
+          "notes": "Levillier Vol.9 p.214"
+        },
+        {
+          "name": "Sucos y Pujinal (Buldibuyo-Pías)",
+          "value": 1102,
+          "notes": "Levillier Vol.9 p.214"
+        },
+        {
+          "name": "Caxamarquilla",
+          "value": 2884,
+          "notes": "Levillier Vol.9 p.214"
+        },
+        {
+          "name": "Leymebamba y Cochabamba",
+          "value": 5203,
+          "notes": "Levillier Vol.9 p.214"
+        },
+        {
+          "name": "Chilchos y Laya",
+          "value": 1457,
+          "notes": "Levillier Vol.9 p.214"
+        }
+      ],
+      "stated_total": 13531
+    },
+    {
+      "label": "bnl_a585_1572_leymebamba_cochabamba_decimal_and_ayllu_structure",
+      "unit": "administrative_units_and_counts",
+      "values": [
+        {
+          "name": "ayllus_provincia_leymebamba",
+          "value": 6,
+          "notes": "BNL A585 f.121r: Tulipe, Mango, Cuélap, Pausamarca, Lucana, Hutac"
+        },
+        {
+          "name": "ayllus_provincia_cochabamba",
+          "value": 6,
+          "notes": "BNL A585 f.121r: Llama (Llamachibán), Chibul, Chuquibamba, Tinpui, Anpui, plus Tacac (12th, post-conquest)"
+        },
+        {
+          "name": "ayllus_prehispanic_original_total",
+          "value": 11,
+          "notes": "BNL A585 f.121r-121v ('once ayllos' before Tacac added -> 12 total)"
+        },
+        {
+          "name": "cochabamba_former_guarangas",
+          "value": 3,
+          "notes": "BNL A585 f.97v (Don Gómez Tomallaxa)"
+        },
+        {
+          "name": "cochabamba_pachacas_1572",
+          "value": 6,
+          "notes": "BNL A585 f.97v ('seis parcialidades de pachacas')"
+        },
+        {
+          "name": "chilchos_former_guarangas",
+          "value": 5,
+          "notes": "BNL A585 f.97v (Don Hernando Chilcho)"
+        },
+        {
+          "name": "chilchos_principales_1572",
+          "value": 9,
+          "notes": "BNL A585 f.97v ('seis prencipales e mas otros tres que son nuebe')"
+        },
+        {
+          "name": "piol_pachacas",
+          "value": 2,
+          "notes": "BNL A585 f.123r (Chuquimis prior domain: 'pueblo de Piol que tenia dos pachacas')"
+        },
+        {
+          "name": "llamachiban_ayllus_in_pachaca",
+          "value": 6,
+          "notes": "Espinoza 1967 p.238 (6 ayllus grouped into 1 pachaca under Tomallaxa)"
+        },
+        {
+          "name": "apo_chuillaxa_ayllus_in_pachaca",
+          "value": 3,
+          "notes": "Espinoza 1967 p.238"
+        },
+        {
+          "name": "caxamarquilla_condormarca_bambamarca_guarangas",
+          "value": 3,
+          "notes": "BNL A585 f.91v"
+        },
+        {
+          "name": "guevara_encomienda_value_1548_pesos",
+          "value": 4000,
+          "notes": "Schjellerup p.126 (Loredo 1943)"
+        },
+        {
+          "name": "guevara_encomienda_value_1571_pesos",
+          "value": 3600,
+          "notes": "Schjellerup p.126 (Hampe 1979:103)"
+        },
+        {
+          "name": "guevara_gold_mill_daily_indios_min",
+          "value": 60,
+          "notes": "Schjellerup p.127 (AGI Indiferente 1530: 'sesenta o setenta yndios para cada dia')"
+        },
+        {
+          "name": "guevara_gold_mill_daily_indios_max",
+          "value": 70,
+          "notes": "Schjellerup p.127 (AGI Indiferente 1530)"
+        },
+        {
+          "name": "quipucamayo_juan_xaulo_reign_years",
+          "value": 5,
+          "notes": "BNL A585 f.129r: Don Juan Xaulo, yanacona y quipucamayo de Don Alonso Quinyop, ruled Leymebamba-Cochabamba 5 years"
+        }
+      ],
+      "stated_total": null
+    }
+  ],
+  "raw_notes": "Direct archival foundation for the 18 eligible rich Leymebamba khipus (incl. explicitly colonial-dated KH0237 [1600-1630] and KH0240 [1600]). CRITICAL KHIPU CONTEXT FROM BNL Ms. A585 (Schjellerup Apéndice 14): (1) f.93r records that Alonso de Alvarado ordered Leymebamba-Cochabamba curaca Don Francisco Pizarro Guamán to maintain 'quentas quipos de todas las guarangas y quipos que avia en toda la provincia' and allocated the 1535 Chachapoyas encomiendas 'por la quenta y quipos y rrelacion que le dava el dicho Guaman'; (2) f.129r records that Don Juan Xaulo ('quipucamayo' of Don Alonso Quinyop) was appointed cacique principal of Leymebamba & Cochabamba by encomendero Juan Pérez de Guevara and governed for ~5 years. Note: the house-by-house Diego Álvarez 1572 census padron itself is lost except for an incomplete fragment in Archivo de la Notaría Trigoso, Chachapoyas (Espinoza 1967 p.329; Schjellerup p.117)."
+}

@@ -1,0 +1,192 @@
+{
+  "visita_id": "lima_1613_padron_origins",
+  "title": "Padrón de los Indios de Lima (1613, Miguel de Contreras — Regional Origins, Cook 2010 Cuadro 37)",
+  "year": 1613,
+  "region": "Central Coast",
+  "valley": "Lima / Rímac",
+  "repartimiento": "Ciudad de los Reyes (Lima) Indigenous Population",
+  "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+  "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620. Lima: Fondo Editorial PUCP (extracted directly from born-digital PDF tables). Cuadro 37, p. 211 (PDF p. 212).",
+  "units": [
+    {
+      "name": "Costa norte",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 80,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Costa central",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 268,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Costa sur",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 34,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Sierra norte",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 463,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Sierra central",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 262,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Sierra sur",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 103,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Charcas",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 22,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Tucumán",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 2,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Chile",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 81,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Quito",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 45,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Guayaquil",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 22,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Loja",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 19,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Puerto Viejo",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 12,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Bogotá",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 12,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cuenca",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 4,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Tunja",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 2,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Popayán",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 1,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Riobamba",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 1,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Zamora",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 1,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "México",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 1,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Extranjero de origen desconocido",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 42,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Nacidos probablemente en Lima",
+      "category": "origin_region",
+      "tributarios": null,
+      "total_pop": 453,
+      "tribute_items": {},
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "total_pop": 1930,
+    "arith_verified": true
+  }
+}

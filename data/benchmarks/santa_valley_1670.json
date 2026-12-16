@@ -1,0 +1,4338 @@
+{
+  "schema_version": "1.1.0",
+  "benchmark_id": "santa_valley_1670_corongo",
+  "generated_utc": "2026-12-15T23:00:24Z",
+  "generated_by": "neon-bench (task KHP-02)",
+  "anti_hallucination_policy": "Every number in this file is either directly verified from published scholarly sources (explicitly cited) or directly computed from local Open Khipu Repository SQLite database (khipu.db). Paywalled individual-level tables not directly readable from open sources are explicitly set to null with status='unverified_paywalled'.",
+  "match_overview": {
+    "title": "Santa Valley Six-Khipu Archive vs. 1670 Revisita / Padrón of San Pedro de Corongo (Recuay / Conchucos)",
+    "status": "only_published_inka_style_khipu_to_spanish_colonial_document_match_as_of_2026",
+    "scholarly_caveats": [
+      "Radiocarbon dates on the six Santa Valley khipus pre-date 1670 (Cherkinsky & Urton 2014; Ghezzi et al. 2023), which FitzPatrick (2024, 2026) interprets as plausible evidence of multi-year khipu reuse (supported by unknotted cords on KH0327/KH0323 and pre-made spare cords observed by Radicati) or recording of an earlier tribute cycle for San Pedro de Corongo.",
+      "Small discrepancies exist between census totals (132 stated / 130 named tributaries; 367 pesos) and khipu structure (133 full six-cord groups; published 70V/63R vs SQLite OKR 69V/64R due to KH0326 ord 91 CORD_ID=3021809; canonical OKR knot_value_type cord-1 sum 360 across 133 full groups [13 blanks] / 364 incl. KH0326 partial ord 63-66, vs NUM_TURNS-only 354/358 [14 blanks] due to KH0326 ord 73 CORD_ID=3021791).",
+      "Contreras (2026, arXiv:2607.00185v2) notes that recounting OKR fields reproduces the Medrano & Urton (2018) recto/verso pattern from the same transcriptions and therefore serves as pipeline replication/calibration rather than independent confirmation."
+    ]
+  },
+  "spanish_colonial_document": {
+    "document_title": "Padrón de indios tributarios recuayes: Conchucos 1670",
+    "document_type": "revisita_and_padron",
+    "year": 1670,
+    "ethnic_group": "Recuay",
+    "settlement": "San Pedro de Corongo",
+    "region": "Santa River Valley / Conchucos, Ancash, Peru",
+    "colonial_official": "Maestro de Campo Don Jacinto Romero de Camaño y Sotomayor",
+    "explicit_khipu_directive_quote": "lo ponga por quipo",
+    "published_edition": {
+      "volume": "Etnohistoria del área Virú-Santa: un avance documental (siglos XVI-XIX)",
+      "editor_intro": "Jorge Zevallos Quiñones",
+      "paleography_compilation": "Juan Castañeda Murga",
+      "year": 1991,
+      "pages": "61-65",
+      "publisher": "Instituto Departamental de Cultura - La Libertad / Proyecto Especial de Irrigación Chavimochic, Trujillo, Peru"
+    },
+    "verified_aggregate_totals": {
+      "stated_total_tributaries_in_revisita_text": 132,
+      "named_tributaries_sum_across_six_pachacas": 130,
+      "stated_vs_named_discrepancy": 2,
+      "total_assessed_tribute_pesos_integer": 367,
+      "total_assessed_tribute_fractional_subunits": null,
+      "fractional_subunits_status": "unverified_paywalled_primary_text",
+      "fractional_subunits_note": "Secondary summaries cite '367 pesos, 1 real, and 1 quartillo' or '367 pesos, 1 quarter real, and 1 quartillo'; exact fractional subunits must be verified directly against Zevallos Quiñones (1991: 61-65) or Medrano & Urton (2018) before using fractions in matching."
+    },
+    "pachacas": [
+      {
+        "padron_position": 1,
+        "name": "Namus",
+        "alternate_spelling": "Namús",
+        "named_tributaries": 18,
+        "medrano_urton_2018_moiety": "recto_group_59",
+        "fitzpatrick_2024_moiety": "verso",
+        "fitzpatrick_2024_andean_moiety": "Hanan",
+        "fitzpatrick_2024_markedness": "unmarked",
+        "fitzpatrick_2024_tripartite_rank": "Upper (Collana)",
+        "tribute_subtotal_pesos": null,
+        "individual_tributaries": null,
+        "subentries_status": "unverified_paywalled"
+      },
+      {
+        "padron_position": 2,
+        "name": "Corongo",
+        "alternate_spelling": null,
+        "named_tributaries": 23,
+        "medrano_urton_2018_moiety": "verso_group_71",
+        "fitzpatrick_2024_moiety": "recto",
+        "fitzpatrick_2024_andean_moiety": "Hurin",
+        "fitzpatrick_2024_markedness": "marked",
+        "fitzpatrick_2024_tripartite_rank": "Upper (Collana)",
+        "tribute_subtotal_pesos": null,
+        "individual_tributaries": null,
+        "subentries_status": "unverified_paywalled"
+      },
+      {
+        "padron_position": 3,
+        "name": "Cuyuchin",
+        "alternate_spelling": null,
+        "named_tributaries": 9,
+        "medrano_urton_2018_moiety": "recto_group_59",
+        "fitzpatrick_2024_moiety": "verso",
+        "fitzpatrick_2024_andean_moiety": "Hanan",
+        "fitzpatrick_2024_markedness": "unmarked",
+        "fitzpatrick_2024_tripartite_rank": "Middle (Payan)",
+        "tribute_subtotal_pesos": null,
+        "individual_tributaries": null,
+        "subentries_status": "unverified_paywalled"
+      },
+      {
+        "padron_position": 4,
+        "name": "Cusca",
+        "alternate_spelling": null,
+        "named_tributaries": 7,
+        "medrano_urton_2018_moiety": "verso_group_71",
+        "fitzpatrick_2024_moiety": "recto",
+        "fitzpatrick_2024_andean_moiety": "Hurin",
+        "fitzpatrick_2024_markedness": "marked",
+        "fitzpatrick_2024_tripartite_rank": "Middle (Payan)",
+        "tribute_subtotal_pesos": null,
+        "individual_tributaries": null,
+        "subentries_status": "unverified_paywalled"
+      },
+      {
+        "padron_position": 5,
+        "name": "Guauyan",
+        "alternate_spelling": null,
+        "named_tributaries": 41,
+        "medrano_urton_2018_moiety": "verso_group_71",
+        "fitzpatrick_2024_moiety": "verso",
+        "fitzpatrick_2024_andean_moiety": "Hanan",
+        "fitzpatrick_2024_markedness": "unmarked",
+        "fitzpatrick_2024_tripartite_rank": "Lower (Cayao)",
+        "tribute_subtotal_pesos": null,
+        "individual_tributaries": null,
+        "subentries_status": "unverified_paywalled"
+      },
+      {
+        "padron_position": 6,
+        "name": "Ucore",
+        "alternate_spelling": null,
+        "named_tributaries": 32,
+        "medrano_urton_2018_moiety": "recto_group_59",
+        "fitzpatrick_2024_moiety": "recto",
+        "fitzpatrick_2024_andean_moiety": "Hurin",
+        "fitzpatrick_2024_markedness": "marked",
+        "fitzpatrick_2024_tripartite_rank": "Lower (Cayao)",
+        "tribute_subtotal_pesos": null,
+        "individual_tributaries": null,
+        "subentries_status": "unverified_paywalled"
+      }
+    ],
+    "first_name_to_color_mapping_medrano_urton_2018": {
+      "status": "unverified_paywalled",
+      "verified_qualitative_finding": "Medrano & Urton (2018) proposed that color-banding combinations of the six-cord groups correspond to the Spanish given names (first names) of tributaries listed in the 1670 padrón.",
+      "exact_color_to_name_table": null,
+      "needed_source": "Medrano & Urton (2018), Ethnohistory 65(1): 1-23 (DOI: 10.1215/00141801-4260638) and Zevallos Quiñones (1991: 61-65)."
+    }
+  },
+  "moiety_alignments_compared": {
+    "khipu_bundle_published_six_cord_group_split": {
+      "total_six_cord_groups": 133,
+      "verso_groups": 70,
+      "recto_groups": 63,
+      "source": "Medrano & Urton (2018); FitzPatrick (2024, 2026)"
+    },
+    "medrano_urton_2018": {
+      "verso_pachacas": [
+        "Corongo",
+        "Guauyan",
+        "Cusca"
+      ],
+      "verso_tributary_sum": 71,
+      "verso_residual_vs_70": 1,
+      "recto_pachacas": [
+        "Namus",
+        "Cuyuchin",
+        "Ucore"
+      ],
+      "recto_tributary_sum": 59,
+      "recto_residual_vs_63": -4,
+      "total_l1_residual": 5
+    },
+    "fitzpatrick_2024_revised": {
+      "verso_pachacas": [
+        "Namus",
+        "Cuyuchin",
+        "Guauyan"
+      ],
+      "verso_andean_moiety": "Hanan (Upper / Unmarked)",
+      "verso_tributary_sum": 68,
+      "verso_residual_vs_70": -2,
+      "recto_pachacas": [
+        "Corongo",
+        "Cusca",
+        "Ucore"
+      ],
+      "recto_andean_moiety": "Hurin (Lower / Marked)",
+      "recto_tributary_sum": 62,
+      "recto_residual_vs_63": -1,
+      "total_l1_residual": 3,
+      "padron_alternation_pattern": "Alternating Verso(Hanan) / Recto(Hurin) pairs in exact padrón order (1-2 Collana, 3-4 Payan, 5-6 Cayao).",
+      "kayte_corroboration": "KH0327 (pure verso) has pale-yellow tassel (unmarked Hanan); KH0323 (pure recto) has pale-yellow + orange tassel (marked Hurin).",
+      "reported_asymmetrical_tribute_split": {
+        "verso_total_pesos_approx": 381,
+        "verso_avg_pesos_per_person_approx": 5.45,
+        "recto_total_pesos_approx": 86,
+        "recto_avg_pesos_per_person_approx": 1.4,
+        "source": "FitzPatrick (2024, Ethnohistory 71(4): 443-469; summarized Jan 4, 2026 on khipufieldguide.ghost.io)",
+        "discrepancy_note": "381 + 86 = 467 pesos exceeds the 1670 census total (367 pesos), the canonical OKR knot_value_type cord-1 sum (360 across 133 full groups / 364 including partial ord 63-66, with 13 blank/broken holes), and the NUM_TURNS-only sum (354/358, 14 blanks). Exact imputation or cord-summation rule used for 381/86 is inside paywalled FitzPatrick (2024) and marked unverified_paywalled."
+      }
+    },
+    "khipu_bundle_sqlite_okr_identifier_split": {
+      "total_full_six_cord_groups": 133,
+      "verso_groups": 69,
+      "recto_groups": 64,
+      "fallback_rule": "First-cord (identifier) ATTACHMENT_TYPE with within-row fallback for 'U' (resolves KH0328 ord 7 U->R); excludes partial 4-cord brown group at KH0326 ord 63-66.",
+      "discrepancy_vs_published_70V_63R": "KH0326 ord 91 (CORD_ID=3021809) is coded 'R' in khipu.db (entire 6-cord row is R) versus 'V' in published Medrano & Urton (2018) / FitzPatrick (2024). Keep SQLite (69V/64R) and published (70V/63R) readings strictly separate in calibration audits.",
+      "residuals_against_sqlite_69V_64R": {
+        "fitzpatrick_2024_68V_62R": {
+          "verso_residual": -1,
+          "recto_residual": -2,
+          "total_l1_residual": 3
+        },
+        "medrano_urton_2018_71V_59R": {
+          "verso_residual": 2,
+          "recto_residual": -5,
+          "total_l1_residual": 7
+        }
+      }
+    }
+  },
+  "khipu_bundle": {
+    "repository": "Biblioteca Museo Temple Radicati (Universidad Nacional Mayor de San Marcos), Lima, Peru",
+    "collector": "Carlos Radicati di Primeglio",
+    "okr_version": "Open Khipu Repository (local khipu.db, DOI 10.5281/zenodo.18025748)",
+    "bundle_summary": {
+      "num_khipus": 6,
+      "okr_nums": [
+        "KH0323",
+        "KH0324",
+        "KH0325",
+        "KH0326",
+        "KH0327",
+        "KH0328"
+      ],
+      "investigator_nums": [
+        "UR087",
+        "UR088",
+        "UR089",
+        "UR090",
+        "UR091",
+        "UR092"
+      ],
+      "published_total_six_cord_groups": 133,
+      "published_verso_groups": 70,
+      "published_recto_groups": 63,
+      "okr_total_cords_all_levels": 1078,
+      "okr_all_cords_recto": 406,
+      "okr_all_cords_verso": 423,
+      "okr_all_cords_unspecified": 249,
+      "okr_all_cords_recto_share_of_specified": 0.4897,
+      "okr_all_cords_verso_share_of_specified": 0.5103,
+      "okr_raw_first_cord_sum_unimputed": 364,
+      "okr_raw_first_cord_sum_excluding_kh0326_4cord_group": 360,
+      "okr_first_cord_zero_or_broken_count": 13,
+      "okr_raw_cord_position_sums_pos1_to_pos6": [
+        364,
+        1574,
+        534,
+        6271,
+        623,
+        610
+      ],
+      "okr_full_six_cord_groups": 133,
+      "okr_partial_groups_count": 1,
+      "okr_identifier_attachment_full_groups_verso": 69,
+      "okr_identifier_attachment_full_groups_recto": 64,
+      "okr_canonical_first_cord_sum_full_133_groups": 360,
+      "okr_canonical_first_cord_sum_incl_partial_134_groups": 364,
+      "okr_canonical_first_cord_zero_or_broken_count": 13,
+      "okr_num_turns_only_first_cord_sum_full_133_groups": 354,
+      "okr_num_turns_only_first_cord_sum_incl_partial_134_groups": 358,
+      "okr_num_turns_only_first_cord_zero_or_broken_count": 14,
+      "okr_canonical_column_sums_full_133_groups_from_khipus_canonical": [
+        360,
+        5377,
+        709,
+        10001,
+        1875,
+        2056
+      ],
+      "non_first_cord_l1_num_turns_zero_vs_knot_value_type_notes": [
+        {
+          "okr_num": "KH0323",
+          "cord_ordinal": 120,
+          "cord_id": 3021467,
+          "knot_id": 1040536,
+          "type_code": "L",
+          "num_turns": 0.0,
+          "knot_value_type": 2,
+          "changed_by": "gurton"
+        },
+        {
+          "okr_num": "KH0325",
+          "cord_ordinal": 143,
+          "cord_id": 3021992,
+          "knot_id": 1041315,
+          "type_code": "L",
+          "num_turns": 0.0,
+          "knot_value_type": 4,
+          "changed_by": "julia"
+        },
+        {
+          "okr_num": "KH0327",
+          "cord_ordinal": 30,
+          "cord_id": 3021191,
+          "knot_id": 1040257,
+          "type_code": "L",
+          "num_turns": 0.0,
+          "knot_value_type": 6,
+          "changed_by": "julia"
+        }
+      ]
+    },
+    "khipus": [
+      {
+        "okr_num": "KH0323",
+        "investigator_num": "UR087",
+        "khipu_id_okr_db": 1000273,
+        "museum_name": "Museo Temple Radicati",
+        "museum_num": "6",
+        "provenance_okr": "Santa",
+        "published_six_cord_groups": 48,
+        "attachment_regime": "pure_recto",
+        "kayte_tassel_published": "pale yellow and orange (marked / Hurin per FitzPatrick 2024, 2026)",
+        "okr_verified_counts": {
+          "total_cords_all_levels": 371,
+          "cords_by_level": {
+            "1": 306,
+            "2": 65
+          },
+          "regular_pendants_level1": 288,
+          "top_cords_level1": 13,
+          "top_cord_decoded_values": [
+            15,
+            21,
+            13,
+            20,
+            106,
+            22,
+            20,
+            20,
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          "marker_cords_level1": 5,
+          "all_cords_attachment_recto": 310,
+          "all_cords_attachment_verso": 0,
+          "all_cords_attachment_unspecified": 61,
+          "okr_color_aligned_groups": 48,
+          "okr_groups_majority_recto": 48,
+          "okr_groups_majority_verso": 0,
+          "unique_first_cord_ascher_colors": [
+            "AB",
+            "AB|YB",
+            "MB",
+            "RB",
+            "W",
+            "W|AB",
+            "YB",
+            "YB|AB"
+          ],
+          "raw_cord_position_sums_pos1_to_pos6": [
+            48,
+            120,
+            173,
+            1743,
+            63,
+            65
+          ],
+          "raw_first_cord_sum_unimputed": 48,
+          "first_cord_zero_or_broken_count": 0,
+          "anomalous_single_pendants": [],
+          "okr_full_six_cord_groups": 48,
+          "okr_identifier_attachment_full_groups_verso": 0,
+          "okr_identifier_attachment_full_groups_recto": 48,
+          "canonical_first_cord_sum_full_groups": 48,
+          "canonical_first_cord_sum_incl_partial": 48,
+          "canonical_first_cord_zero_or_broken_count": 0
+        },
+        "okr_groups_detail": [
+          {
+            "group_index": 1,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 1,
+            "end_cord_ordinal": 6,
+            "first_cord_color": "AB|YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              10,
+              1,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 2,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 8,
+            "end_cord_ordinal": 13,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              101,
+              1,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 3,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 15,
+            "end_cord_ordinal": 20,
+            "first_cord_color": "W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              10,
+              1,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 4,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 22,
+            "end_cord_ordinal": 27,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              11,
+              1,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 5,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 28,
+            "end_cord_ordinal": 33,
+            "first_cord_color": "AB|YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 6,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 34,
+            "end_cord_ordinal": 39,
+            "first_cord_color": "W|AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              1,
+              103,
+              2,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 7,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 41,
+            "end_cord_ordinal": 46,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              2,
+              101,
+              1,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 8,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 48,
+            "end_cord_ordinal": 53,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "U",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              1,
+              11,
+              2,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 9,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 55,
+            "end_cord_ordinal": 60,
+            "first_cord_color": "AB|YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              0,
+              1,
+              101,
+              1,
+              1
+            ],
+            "first_cord_termination": "B"
+          },
+          {
+            "group_index": 10,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 62,
+            "end_cord_ordinal": 67,
+            "first_cord_color": "YB|AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              1,
+              103,
+              1,
+              7
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 11,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 69,
+            "end_cord_ordinal": 74,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              3,
+              1,
+              101,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 12,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 76,
+            "end_cord_ordinal": 81,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              1,
+              101,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 13,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 82,
+            "end_cord_ordinal": 87,
+            "first_cord_color": "AB|YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              0,
+              0,
+              11,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 14,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 89,
+            "end_cord_ordinal": 94,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              0,
+              1,
+              103,
+              7,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 15,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 96,
+            "end_cord_ordinal": 101,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              2,
+              1,
+              102,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 16,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 103,
+            "end_cord_ordinal": 108,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              2,
+              1,
+              102,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 17,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 110,
+            "end_cord_ordinal": 115,
+            "first_cord_color": "AB|YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              0,
+              0,
+              5,
+              2,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 18,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 116,
+            "end_cord_ordinal": 121,
+            "first_cord_color": "YB|AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              0,
+              1,
+              20,
+              0,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 19,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 122,
+            "end_cord_ordinal": 127,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              1,
+              11,
+              1,
+              0
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 20,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 128,
+            "end_cord_ordinal": 133,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              3,
+              1,
+              11,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 21,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 134,
+            "end_cord_ordinal": 139,
+            "first_cord_color": "W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              0,
+              1,
+              6,
+              2,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 22,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 140,
+            "end_cord_ordinal": 145,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              0,
+              201,
+              1,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 23,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 146,
+            "end_cord_ordinal": 151,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              2,
+              101,
+              0,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 24,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 152,
+            "end_cord_ordinal": 157,
+            "first_cord_color": "MB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              3,
+              0,
+              101,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 25,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 158,
+            "end_cord_ordinal": 163,
+            "first_cord_color": "W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              0,
+              1,
+              8,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 26,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 164,
+            "end_cord_ordinal": 169,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              3,
+              2,
+              22,
+              2,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 27,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 170,
+            "end_cord_ordinal": 175,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              3,
+              1,
+              11,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 28,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 176,
+            "end_cord_ordinal": 181,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              3,
+              1,
+              11,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 29,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 183,
+            "end_cord_ordinal": 188,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              0,
+              9,
+              1,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 30,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 189,
+            "end_cord_ordinal": 194,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              5,
+              4,
+              22,
+              2,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 31,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 195,
+            "end_cord_ordinal": 200,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              3,
+              0,
+              12,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 32,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 201,
+            "end_cord_ordinal": 206,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              3,
+              1,
+              12,
+              1,
+              3
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 33,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 208,
+            "end_cord_ordinal": 213,
+            "first_cord_color": "W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              0,
+              10,
+              1,
+              0
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 34,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 214,
+            "end_cord_ordinal": 219,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              8,
+              2,
+              22,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 35,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 220,
+            "end_cord_ordinal": 225,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              3,
+              1,
+              12,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 36,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 226,
+            "end_cord_ordinal": 231,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              3,
+              1,
+              12,
+              3,
+              0
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 37,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 233,
+            "end_cord_ordinal": 238,
+            "first_cord_color": "W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              0,
+              10,
+              0,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 38,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 239,
+            "end_cord_ordinal": 244,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              10,
+              2,
+              23,
+              1,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 39,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 245,
+            "end_cord_ordinal": 250,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              3,
+              1,
+              12,
+              1,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 40,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 251,
+            "end_cord_ordinal": 256,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              3,
+              1,
+              14,
+              0,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 41,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 258,
+            "end_cord_ordinal": 263,
+            "first_cord_color": "W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              1,
+              10,
+              0,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 42,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 264,
+            "end_cord_ordinal": 269,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              12,
+              2,
+              25,
+              2,
+              2
+            ],
+            "first_cord_termination": "R"
+          },
+          {
+            "group_index": 43,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 270,
+            "end_cord_ordinal": 275,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              2,
+              2,
+              13,
+              0,
+              2
+            ],
+            "first_cord_termination": "R"
+          },
+          {
+            "group_index": 44,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 276,
+            "end_cord_ordinal": 281,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              4,
+              1,
+              12,
+              2,
+              3
+            ],
+            "first_cord_termination": "B"
+          },
+          {
+            "group_index": 45,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 283,
+            "end_cord_ordinal": 288,
+            "first_cord_color": "W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              1,
+              0,
+              9,
+              2,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 46,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 289,
+            "end_cord_ordinal": 294,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              13,
+              0,
+              26,
+              2,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 47,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 295,
+            "end_cord_ordinal": 300,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              4,
+              0,
+              11,
+              2,
+              0
+            ],
+            "first_cord_termination": "R"
+          },
+          {
+            "group_index": 48,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 301,
+            "end_cord_ordinal": 306,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              5,
+              0,
+              15,
+              3,
+              0
+            ],
+            "first_cord_termination": "K"
+          }
+        ]
+      },
+      {
+        "okr_num": "KH0324",
+        "investigator_num": "UR088",
+        "khipu_id_okr_db": 1000270,
+        "museum_name": "Museo Temple Radicati",
+        "museum_num": "1",
+        "provenance_okr": "Santa",
+        "published_six_cord_groups": 9,
+        "attachment_regime": "pure_verso",
+        "kayte_tassel_published": null,
+        "okr_verified_counts": {
+          "total_cords_all_levels": 102,
+          "cords_by_level": {
+            "1": 54,
+            "2": 48
+          },
+          "regular_pendants_level1": 54,
+          "top_cords_level1": 0,
+          "top_cord_decoded_values": [],
+          "marker_cords_level1": 0,
+          "all_cords_attachment_recto": 0,
+          "all_cords_attachment_verso": 54,
+          "all_cords_attachment_unspecified": 48,
+          "okr_color_aligned_groups": 9,
+          "okr_groups_majority_recto": 0,
+          "okr_groups_majority_verso": 9,
+          "unique_first_cord_ascher_colors": [
+            "AB",
+            "AB:GG",
+            "BG:MB",
+            "GG:AB",
+            "GG:W",
+            "LG:AB",
+            "W",
+            "YB"
+          ],
+          "raw_cord_position_sums_pos1_to_pos6": [
+            80,
+            318,
+            78,
+            1324,
+            105,
+            117
+          ],
+          "raw_first_cord_sum_unimputed": 80,
+          "first_cord_zero_or_broken_count": 1,
+          "anomalous_single_pendants": [],
+          "okr_full_six_cord_groups": 9,
+          "okr_identifier_attachment_full_groups_verso": 9,
+          "okr_identifier_attachment_full_groups_recto": 0,
+          "canonical_first_cord_sum_full_groups": 80,
+          "canonical_first_cord_sum_incl_partial": 80,
+          "canonical_first_cord_zero_or_broken_count": 1
+        },
+        "okr_groups_detail": [
+          {
+            "group_index": 1,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 1,
+            "end_cord_ordinal": 6,
+            "first_cord_color": "LG:AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              9,
+              47,
+              9,
+              157,
+              10,
+              19
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 2,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 7,
+            "end_cord_ordinal": 12,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "U",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              9,
+              0,
+              14,
+              160,
+              19,
+              18
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 3,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 13,
+            "end_cord_ordinal": 18,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              9,
+              57,
+              11,
+              176,
+              15,
+              17
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 4,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 19,
+            "end_cord_ordinal": 24,
+            "first_cord_color": "AB:GG",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              9,
+              40,
+              9,
+              160,
+              15,
+              10
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 5,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 25,
+            "end_cord_ordinal": 30,
+            "first_cord_color": "GG:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              9,
+              42,
+              10,
+              164,
+              10,
+              15
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 6,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 31,
+            "end_cord_ordinal": 36,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              9,
+              44,
+              9,
+              161,
+              14,
+              13
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 7,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 37,
+            "end_cord_ordinal": 42,
+            "first_cord_color": "GG:AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              13,
+              46,
+              8,
+              184,
+              13,
+              10
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 8,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 43,
+            "end_cord_ordinal": 48,
+            "first_cord_color": "W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              13,
+              42,
+              8,
+              162,
+              9,
+              15
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 9,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 49,
+            "end_cord_ordinal": 54,
+            "first_cord_color": "BG:MB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "first_cord_termination": "K"
+          }
+        ]
+      },
+      {
+        "okr_num": "KH0325",
+        "investigator_num": "UR089",
+        "khipu_id_okr_db": 1000275,
+        "museum_name": "Museo Temple Radicati",
+        "museum_num": "5",
+        "provenance_okr": "Santa",
+        "published_six_cord_groups": 34,
+        "attachment_regime": "pure_verso",
+        "kayte_tassel_published": null,
+        "okr_verified_counts": {
+          "total_cords_all_levels": 288,
+          "cords_by_level": {
+            "1": 206,
+            "2": 82
+          },
+          "regular_pendants_level1": 204,
+          "top_cords_level1": 0,
+          "top_cord_decoded_values": [],
+          "marker_cords_level1": 2,
+          "all_cords_attachment_recto": 0,
+          "all_cords_attachment_verso": 207,
+          "all_cords_attachment_unspecified": 81,
+          "okr_color_aligned_groups": 34,
+          "okr_groups_majority_recto": 0,
+          "okr_groups_majority_verso": 34,
+          "unique_first_cord_ascher_colors": [
+            "AB",
+            "AB:GG",
+            "AB:W",
+            "BG:AB",
+            "BG:KB",
+            "BL:RL",
+            "G0:AB",
+            "GA:W",
+            "GG:AB",
+            "GL:AB",
+            "KB:W",
+            "LG:AB",
+            "LG:W",
+            "MB",
+            "MB:W",
+            "MG:W",
+            "RB",
+            "RL",
+            "W",
+            "YB"
+          ],
+          "raw_cord_position_sums_pos1_to_pos6": [
+            101,
+            403,
+            85,
+            1513,
+            126,
+            132
+          ],
+          "raw_first_cord_sum_unimputed": 101,
+          "first_cord_zero_or_broken_count": 5,
+          "anomalous_single_pendants": [],
+          "okr_full_six_cord_groups": 34,
+          "okr_identifier_attachment_full_groups_verso": 34,
+          "okr_identifier_attachment_full_groups_recto": 0,
+          "canonical_first_cord_sum_full_groups": 101,
+          "canonical_first_cord_sum_incl_partial": 101,
+          "canonical_first_cord_zero_or_broken_count": 5
+        },
+        "okr_groups_detail": [
+          {
+            "group_index": 1,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 1,
+            "end_cord_ordinal": 6,
+            "first_cord_color": "G0:AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              22,
+              6,
+              60,
+              0,
+              4
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 2,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 7,
+            "end_cord_ordinal": 12,
+            "first_cord_color": "KB:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              3,
+              6,
+              58,
+              4,
+              6
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 3,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 13,
+            "end_cord_ordinal": 18,
+            "first_cord_color": "W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              25,
+              2,
+              58,
+              5,
+              5
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 4,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 19,
+            "end_cord_ordinal": 24,
+            "first_cord_color": "MB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              22,
+              3,
+              59,
+              5,
+              4
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 5,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 25,
+            "end_cord_ordinal": 30,
+            "first_cord_color": "MB:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              21,
+              4,
+              61,
+              4,
+              4
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 6,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 31,
+            "end_cord_ordinal": 36,
+            "first_cord_color": "BG:KB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              3,
+              18,
+              2,
+              64,
+              4,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 7,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 37,
+            "end_cord_ordinal": 42,
+            "first_cord_color": "GA:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              16,
+              2,
+              66,
+              2,
+              3
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 8,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 43,
+            "end_cord_ordinal": 48,
+            "first_cord_color": "AB:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              15,
+              3,
+              63,
+              3,
+              3
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 9,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 49,
+            "end_cord_ordinal": 54,
+            "first_cord_color": "MB:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              6,
+              0,
+              55,
+              3,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 10,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 55,
+            "end_cord_ordinal": 60,
+            "first_cord_color": "GG:AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              3,
+              6,
+              2,
+              16,
+              0,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 11,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 61,
+            "end_cord_ordinal": 66,
+            "first_cord_color": "BG:AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 12,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 67,
+            "end_cord_ordinal": 72,
+            "first_cord_color": "GL:AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "first_cord_termination": "B"
+          },
+          {
+            "group_index": 13,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 74,
+            "end_cord_ordinal": 79,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              1,
+              20,
+              0,
+              50,
+              5,
+              4
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 14,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 80,
+            "end_cord_ordinal": 85,
+            "first_cord_color": "RL",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              1,
+              24,
+              3,
+              50,
+              4,
+              4
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 15,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 86,
+            "end_cord_ordinal": 91,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              1,
+              27,
+              4,
+              54,
+              4,
+              4
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 16,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 92,
+            "end_cord_ordinal": 97,
+            "first_cord_color": "W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              1,
+              11,
+              1,
+              41,
+              4,
+              4
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 17,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 98,
+            "end_cord_ordinal": 103,
+            "first_cord_color": "LG:AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              1,
+              12,
+              2,
+              35,
+              4,
+              5
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 18,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 104,
+            "end_cord_ordinal": 109,
+            "first_cord_color": "AB:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              1,
+              14,
+              2,
+              37,
+              5,
+              6
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 19,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 110,
+            "end_cord_ordinal": 115,
+            "first_cord_color": "LG:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              16,
+              2,
+              41,
+              6,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 20,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 116,
+            "end_cord_ordinal": 121,
+            "first_cord_color": "BL:RL",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              11,
+              3,
+              45,
+              2,
+              5
+            ],
+            "first_cord_termination": "B"
+          },
+          {
+            "group_index": 21,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 122,
+            "end_cord_ordinal": 127,
+            "first_cord_color": "AB:GG",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              12,
+              3,
+              45,
+              5,
+              10
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 22,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 128,
+            "end_cord_ordinal": 133,
+            "first_cord_color": "AB:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              16,
+              0,
+              50,
+              10,
+              0
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 23,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 134,
+            "end_cord_ordinal": 139,
+            "first_cord_color": "LG:AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "first_cord_termination": "R"
+          },
+          {
+            "group_index": 24,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 141,
+            "end_cord_ordinal": 146,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              4,
+              0,
+              46,
+              6,
+              5
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 25,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 147,
+            "end_cord_ordinal": 152,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              4,
+              0,
+              46,
+              4,
+              10
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 26,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 153,
+            "end_cord_ordinal": 158,
+            "first_cord_color": "MB:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              4,
+              3,
+              45,
+              10,
+              5
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 27,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 159,
+            "end_cord_ordinal": 164,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              3,
+              1,
+              52,
+              5,
+              4
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 28,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 165,
+            "end_cord_ordinal": 170,
+            "first_cord_color": "MG:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              1,
+              5,
+              53,
+              3,
+              5
+            ],
+            "first_cord_termination": "B"
+          },
+          {
+            "group_index": 29,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 171,
+            "end_cord_ordinal": 176,
+            "first_cord_color": "W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              0,
+              5,
+              5,
+              54,
+              5,
+              5
+            ],
+            "first_cord_termination": "B"
+          },
+          {
+            "group_index": 30,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 177,
+            "end_cord_ordinal": 182,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              10,
+              5,
+              58,
+              5,
+              8
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 31,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 183,
+            "end_cord_ordinal": 188,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              15,
+              6,
+              10,
+              5,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 32,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 189,
+            "end_cord_ordinal": 194,
+            "first_cord_color": "AB:GG",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              20,
+              5,
+              71,
+              2,
+              4
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 33,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 195,
+            "end_cord_ordinal": 200,
+            "first_cord_color": "RL",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              20,
+              5,
+              70,
+              2,
+              6
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 34,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 201,
+            "end_cord_ordinal": 206,
+            "first_cord_color": "LG:AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "first_cord_termination": "K"
+          }
+        ]
+      },
+      {
+        "okr_num": "KH0326",
+        "investigator_num": "UR090",
+        "khipu_id_okr_db": 1000274,
+        "museum_name": "Museo Temple Radicati",
+        "museum_num": "3",
+        "provenance_okr": "Santa",
+        "published_six_cord_groups": 17,
+        "attachment_regime": "mixed_recto_and_verso",
+        "kayte_tassel_published": null,
+        "okr_verified_counts": {
+          "total_cords_all_levels": 131,
+          "cords_by_level": {
+            "1": 108,
+            "2": 23
+          },
+          "regular_pendants_level1": 108,
+          "top_cords_level1": 0,
+          "top_cord_decoded_values": [],
+          "marker_cords_level1": 0,
+          "all_cords_attachment_recto": 40,
+          "all_cords_attachment_verso": 69,
+          "all_cords_attachment_unspecified": 22,
+          "okr_color_aligned_groups": 18,
+          "okr_groups_majority_recto": 8,
+          "okr_groups_majority_verso": 10,
+          "unique_first_cord_ascher_colors": [
+            "AB:LG",
+            "AB:W",
+            "B",
+            "KB-W",
+            "KB:W|MG:W|KB:W|MG:W",
+            "LG:AB",
+            "MG:AB:W",
+            "RB",
+            "RL",
+            "RL-W",
+            "RL:W",
+            "W",
+            "YB"
+          ],
+          "raw_cord_position_sums_pos1_to_pos6": [
+            88,
+            585,
+            134,
+            1125,
+            196,
+            233
+          ],
+          "raw_first_cord_sum_unimputed": 88,
+          "first_cord_zero_or_broken_count": 1,
+          "anomalous_single_pendants": [
+            {
+              "cord_ordinal": 31,
+              "color": "RL",
+              "attachment": "V",
+              "decoded_value": 0,
+              "note": "Single unknotted spacer/outlier RL cord between groups 5 and 6"
+            },
+            {
+              "cord_ordinal": 38,
+              "color": "RB",
+              "attachment": "V",
+              "decoded_value": 172,
+              "note": "Single knotted outlier RB cord (1S@5.0, 7S@13.5, 2L@36.0 = 172) between groups 6 and 7"
+            }
+          ],
+          "okr_full_six_cord_groups": 17,
+          "okr_partial_groups": [
+            {
+              "start_cord_ordinal": 63,
+              "end_cord_ordinal": 66,
+              "num_cords": 4,
+              "first_cord_id": 3021781,
+              "first_cord_value": 4,
+              "attachment": "R",
+              "note": "Excluded from the 133 full six-cord groups by FitzPatrick (2024, Ethnohistory 71(4):443-469; excludes last four brown cords)."
+            }
+          ],
+          "okr_identifier_attachment_full_groups_verso": 11,
+          "okr_identifier_attachment_full_groups_recto": 6,
+          "published_attachment_full_groups_verso": 12,
+          "published_attachment_full_groups_recto": 5,
+          "canonical_first_cord_sum_full_groups": 84,
+          "canonical_first_cord_sum_incl_partial": 88,
+          "canonical_first_cord_zero_or_broken_count": 1,
+          "num_turns_only_first_cord_sum_full_groups": 78,
+          "num_turns_only_first_cord_sum_incl_partial": 82,
+          "num_turns_only_first_cord_zero_or_broken_count": 2,
+          "raw_first_cord_sum_unimputed_num_turns_only": 82,
+          "first_cord_zero_or_broken_count_num_turns_only": 2,
+          "sqlite_vs_published_discrepancy_cords": [
+            {
+              "cord_ordinal": 73,
+              "cord_id": 3021791,
+              "knot_id": 1040939,
+              "field": "knot_value",
+              "type_code": "L",
+              "num_turns_sqlite": 0.0,
+              "knot_value_type_sqlite": 6,
+              "changed_by": "gurton",
+              "changed_on": "2020-04-15 14:39:46",
+              "impact": "Reading knot_value_type=6 (canonical OKR) adds +6 to Cord-1 sum (KH0326 full=84, incl. partial=88; bundle full=360, incl. partial=364, 13 blank holes) vs reading NUM_TURNS=0.0 literally (KH0326 full=78, incl. partial=82; bundle full=354, incl. partial=358, 14 blank holes)."
+            },
+            {
+              "cord_ordinal": 91,
+              "cord_id": 3021809,
+              "field": "attachment_type",
+              "sqlite_attachment_type": "R",
+              "published_attachment_type": "V",
+              "row_attachments_sqlite": [
+                "R",
+                "R",
+                "R",
+                "R",
+                "R",
+                "R"
+              ],
+              "changed_by": "gurton",
+              "impact": "SQLite identifier-cord attachments across the 133 full groups yield 69V / 64R (KH0326: 11V / 6R) using within-row fallback for U on KH0328 ord 7, versus published 70V / 63R (KH0326: 12V / 5R) in Medrano & Urton (2018) and FitzPatrick (2024)."
+            }
+          ]
+        },
+        "okr_groups_detail": [
+          {
+            "group_index": 1,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 1,
+            "end_cord_ordinal": 6,
+            "first_cord_color": "B",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              15,
+              7,
+              12,
+              4,
+              16
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 2,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 7,
+            "end_cord_ordinal": 12,
+            "first_cord_color": "W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              22,
+              8,
+              16,
+              16,
+              9
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 3,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 13,
+            "end_cord_ordinal": 18,
+            "first_cord_color": "RL",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              28,
+              6,
+              32,
+              9,
+              10
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 4,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 19,
+            "end_cord_ordinal": 24,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              34,
+              5,
+              41,
+              10,
+              16
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 5,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 25,
+            "end_cord_ordinal": 30,
+            "first_cord_color": "RL-W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              38,
+              7,
+              41,
+              16,
+              11
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 6,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 32,
+            "end_cord_ordinal": 37,
+            "first_cord_color": "KB-W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              46,
+              5,
+              67,
+              11,
+              23
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 7,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 39,
+            "end_cord_ordinal": 44,
+            "first_cord_color": "W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              52,
+              7,
+              78,
+              13,
+              10
+            ],
+            "first_cord_termination": "R"
+          },
+          {
+            "group_index": 8,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 45,
+            "end_cord_ordinal": 50,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              0,
+              59,
+              4,
+              85,
+              10,
+              10
+            ],
+            "first_cord_termination": "B"
+          },
+          {
+            "group_index": 9,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 51,
+            "end_cord_ordinal": 56,
+            "first_cord_color": "AB:LG",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              28,
+              7,
+              109,
+              11,
+              14
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 10,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 57,
+            "end_cord_ordinal": 62,
+            "first_cord_color": "B",
+            "first_cord_attachment": "V",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              4,
+              63,
+              10,
+              9,
+              6,
+              5
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 11,
+            "num_cords_in_group": 4,
+            "start_cord_ordinal": 63,
+            "end_cord_ordinal": 66,
+            "first_cord_color": "B",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              4,
+              73,
+              9,
+              10
+            ],
+            "first_cord_termination": "K",
+            "is_partial_excluded_by_fitzpatrick_2024": true,
+            "note": "4-cord brown partial group (ord 63-66, CORD_ID=3021781..3021784); excluded from the 133 full 6-cord groups in FitzPatrick (2024)."
+          },
+          {
+            "group_index": 12,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 67,
+            "end_cord_ordinal": 72,
+            "first_cord_color": "KB:W|MG:W|KB:W|MG:W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "R",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              4,
+              4,
+              82,
+              10,
+              10
+            ],
+            "first_cord_termination": "B"
+          },
+          {
+            "group_index": 13,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 73,
+            "end_cord_ordinal": 78,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              6,
+              8,
+              6,
+              90,
+              10,
+              12
+            ],
+            "first_cord_termination": "K",
+            "first_cord_id": 3021791,
+            "first_cord_value_canonical_knot_value_type": 6,
+            "first_cord_value_num_turns_only": 0,
+            "discrepancy_note": "CORD_ID=3021791 (KNOT_ID=1040939): TYPE_CODE='L' has NUM_TURNS=0.0 (blank) but knot_value_type=6 (edited by gurton 2020-04-15). cord_values[0] stores canonical knot_value_type=6."
+          },
+          {
+            "group_index": 14,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 79,
+            "end_cord_ordinal": 84,
+            "first_cord_color": "RL:W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "V",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              6,
+              14,
+              8,
+              10,
+              12,
+              17
+            ],
+            "first_cord_termination": ""
+          },
+          {
+            "group_index": 15,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 85,
+            "end_cord_ordinal": 90,
+            "first_cord_color": "W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "V",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              6,
+              22,
+              12,
+              103,
+              12,
+              17
+            ],
+            "first_cord_termination": "R"
+          },
+          {
+            "group_index": 16,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 91,
+            "end_cord_ordinal": 96,
+            "first_cord_color": "AB:W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              6,
+              34,
+              15,
+              105,
+              14,
+              15
+            ],
+            "first_cord_termination": "K",
+            "first_cord_id": 3021809,
+            "published_attachment": "V",
+            "discrepancy_note": "CORD_ID=3021809: SQLite ATTACHMENT_TYPE='R' (entire 6-cord row is R), whereas published Medrano & Urton (2018) / FitzPatrick (2024) tally counts this group as V (yielding published 70V/63R vs SQLite 69V/64R)."
+          },
+          {
+            "group_index": 17,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 97,
+            "end_cord_ordinal": 102,
+            "first_cord_color": "MG:AB:W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              6,
+              13,
+              7,
+              116,
+              15,
+              19
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 18,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 103,
+            "end_cord_ordinal": 108,
+            "first_cord_color": "LG:AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "V",
+              "R",
+              "R",
+              "V"
+            ],
+            "cord_values": [
+              5,
+              32,
+              7,
+              119,
+              17,
+              19
+            ],
+            "first_cord_termination": "K"
+          }
+        ]
+      },
+      {
+        "okr_num": "KH0327",
+        "investigator_num": "UR091",
+        "khipu_id_okr_db": 1000271,
+        "museum_name": "Museo Temple Radicati",
+        "museum_num": "2",
+        "provenance_okr": "Santa",
+        "published_six_cord_groups": 15,
+        "attachment_regime": "pure_verso",
+        "kayte_tassel_published": "pale yellow only (unmarked / Hanan per FitzPatrick 2024, 2026)",
+        "okr_verified_counts": {
+          "total_cords_all_levels": 125,
+          "cords_by_level": {
+            "1": 90,
+            "2": 35
+          },
+          "regular_pendants_level1": 90,
+          "top_cords_level1": 0,
+          "top_cord_decoded_values": [],
+          "marker_cords_level1": 0,
+          "all_cords_attachment_recto": 0,
+          "all_cords_attachment_verso": 93,
+          "all_cords_attachment_unspecified": 32,
+          "okr_color_aligned_groups": 15,
+          "okr_groups_majority_recto": 0,
+          "okr_groups_majority_verso": 15,
+          "unique_first_cord_ascher_colors": [
+            "AB",
+            "LK:AB",
+            "MB:W",
+            "RB",
+            "RB:W",
+            "RL",
+            "W",
+            "YB"
+          ],
+          "raw_cord_position_sums_pos1_to_pos6": [
+            36,
+            89,
+            37,
+            514,
+            117,
+            53
+          ],
+          "raw_first_cord_sum_unimputed": 36,
+          "first_cord_zero_or_broken_count": 6,
+          "anomalous_single_pendants": [],
+          "okr_full_six_cord_groups": 15,
+          "okr_identifier_attachment_full_groups_verso": 15,
+          "okr_identifier_attachment_full_groups_recto": 0,
+          "canonical_first_cord_sum_full_groups": 36,
+          "canonical_first_cord_sum_incl_partial": 36,
+          "canonical_first_cord_zero_or_broken_count": 6
+        },
+        "okr_groups_detail": [
+          {
+            "group_index": 1,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 1,
+            "end_cord_ordinal": 6,
+            "first_cord_color": "W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              3,
+              2,
+              47,
+              5,
+              12
+            ],
+            "first_cord_termination": "R"
+          },
+          {
+            "group_index": 2,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 7,
+            "end_cord_ordinal": 12,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              2,
+              5,
+              52,
+              12,
+              8
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 3,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 13,
+            "end_cord_ordinal": 18,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              5,
+              5,
+              64,
+              6,
+              8
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 4,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 19,
+            "end_cord_ordinal": 24,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              7,
+              5,
+              70,
+              6,
+              2
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 5,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 25,
+            "end_cord_ordinal": 30,
+            "first_cord_color": "MB:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              9,
+              4,
+              68,
+              2,
+              0
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 6,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 31,
+            "end_cord_ordinal": 36,
+            "first_cord_color": "W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              13,
+              5,
+              70,
+              6,
+              5
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 7,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 37,
+            "end_cord_ordinal": 42,
+            "first_cord_color": "LK:AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              14,
+              4,
+              5,
+              65,
+              5
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 8,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 43,
+            "end_cord_ordinal": 48,
+            "first_cord_color": "RB:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              16,
+              2,
+              65,
+              14,
+              7
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 9,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 49,
+            "end_cord_ordinal": 54,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              4,
+              20,
+              5,
+              73,
+              1,
+              6
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 10,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 55,
+            "end_cord_ordinal": 60,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 11,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 61,
+            "end_cord_ordinal": 66,
+            "first_cord_color": "LK:AB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 12,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 67,
+            "end_cord_ordinal": 72,
+            "first_cord_color": "RB:W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 13,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 73,
+            "end_cord_ordinal": 78,
+            "first_cord_color": "RL",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 14,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 79,
+            "end_cord_ordinal": 84,
+            "first_cord_color": "W",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 15,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 85,
+            "end_cord_ordinal": 90,
+            "first_cord_color": "YB",
+            "first_cord_attachment": "V",
+            "majority_attachment": "V",
+            "cord_attachments": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "cord_values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "first_cord_termination": "K"
+          }
+        ]
+      },
+      {
+        "okr_num": "KH0328",
+        "investigator_num": "UR092",
+        "khipu_id_okr_db": 1000272,
+        "museum_name": "Museo Temple Radicati",
+        "museum_num": "4",
+        "provenance_okr": "Santa",
+        "published_six_cord_groups": 10,
+        "attachment_regime": "pure_recto",
+        "kayte_tassel_published": null,
+        "okr_verified_counts": {
+          "total_cords_all_levels": 61,
+          "cords_by_level": {
+            "1": 60,
+            "2": 1
+          },
+          "regular_pendants_level1": 60,
+          "top_cords_level1": 0,
+          "top_cord_decoded_values": [],
+          "marker_cords_level1": 0,
+          "all_cords_attachment_recto": 56,
+          "all_cords_attachment_verso": 0,
+          "all_cords_attachment_unspecified": 5,
+          "okr_color_aligned_groups": 10,
+          "okr_groups_majority_recto": 10,
+          "okr_groups_majority_verso": 0,
+          "unique_first_cord_ascher_colors": [
+            "AB",
+            "LG-W",
+            "RB",
+            "RL",
+            "W"
+          ],
+          "raw_cord_position_sums_pos1_to_pos6": [
+            11,
+            59,
+            27,
+            52,
+            16,
+            10
+          ],
+          "raw_first_cord_sum_unimputed": 11,
+          "first_cord_zero_or_broken_count": 0,
+          "anomalous_single_pendants": [],
+          "okr_full_six_cord_groups": 10,
+          "okr_identifier_attachment_full_groups_verso": 0,
+          "okr_identifier_attachment_full_groups_recto": 10,
+          "within_row_fallback_note": "Group 2 (ord 7, CORD_ID=3021293) has ATTACHMENT_TYPE='U' on cord 1 and 'R' on cords 2-6; within-row fallback resolves it to 'R'.",
+          "canonical_first_cord_sum_full_groups": 11,
+          "canonical_first_cord_sum_incl_partial": 11,
+          "canonical_first_cord_zero_or_broken_count": 0
+        },
+        "okr_groups_detail": [
+          {
+            "group_index": 1,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 1,
+            "end_cord_ordinal": 6,
+            "first_cord_color": "LG-W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              6,
+              0,
+              6,
+              3,
+              1
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 2,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 7,
+            "end_cord_ordinal": 12,
+            "first_cord_color": "RL",
+            "first_cord_attachment": "U",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "U",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              2,
+              1,
+              6,
+              1,
+              6,
+              0
+            ],
+            "first_cord_termination": "R"
+          },
+          {
+            "group_index": 3,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 13,
+            "end_cord_ordinal": 18,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              6,
+              5,
+              2,
+              1,
+              0
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 4,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 19,
+            "end_cord_ordinal": 24,
+            "first_cord_color": "W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              6,
+              1,
+              6,
+              3,
+              0
+            ],
+            "first_cord_termination": "R"
+          },
+          {
+            "group_index": 5,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 25,
+            "end_cord_ordinal": 30,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              6,
+              6,
+              2,
+              0,
+              0
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 6,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 31,
+            "end_cord_ordinal": 36,
+            "first_cord_color": "LG-W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              6,
+              2,
+              9,
+              1,
+              3
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 7,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 37,
+            "end_cord_ordinal": 42,
+            "first_cord_color": "RL",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              7,
+              1,
+              8,
+              0,
+              3
+            ],
+            "first_cord_termination": "K"
+          },
+          {
+            "group_index": 8,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 43,
+            "end_cord_ordinal": 48,
+            "first_cord_color": "AB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              6,
+              0,
+              7,
+              1,
+              1
+            ],
+            "first_cord_termination": "R"
+          },
+          {
+            "group_index": 9,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 49,
+            "end_cord_ordinal": 54,
+            "first_cord_color": "W",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "R",
+              "R",
+              "R",
+              "R"
+            ],
+            "cord_values": [
+              1,
+              7,
+              0,
+              9,
+              0,
+              2
+            ],
+            "first_cord_termination": "R"
+          },
+          {
+            "group_index": 10,
+            "num_cords_in_group": 6,
+            "start_cord_ordinal": 55,
+            "end_cord_ordinal": 60,
+            "first_cord_color": "RB",
+            "first_cord_attachment": "R",
+            "majority_attachment": "R",
+            "cord_attachments": [
+              "R",
+              "R",
+              "U",
+              "U",
+              "U",
+              "U"
+            ],
+            "cord_values": [
+              1,
+              8,
+              6,
+              2,
+              1,
+              0
+            ],
+            "first_cord_termination": "R"
+          }
+        ]
+      }
+    ]
+  },
+  "calibration_targets_for_khp05": {
+    "purpose": "Ground-truth positive control fixture for KHP-05 matching engine. A valid matching algorithm must recover this correspondence above shuffled/decoy censuses while controlling for khipu size and OKR cataloger artifacts.",
+    "expected_numeric_checks": {
+      "entity_count_khipu_groups": 133,
+      "entity_count_census_stated": 132,
+      "entity_count_census_named": 130,
+      "tribute_sum_khipu_okr_raw_unimputed": 364,
+      "tribute_sum_census_pesos": 367,
+      "moiety_vector_khipu_published": [
+        70,
+        63
+      ],
+      "moiety_vector_census_fitzpatrick_2024": [
+        68,
+        62
+      ],
+      "moiety_vector_census_medrano_urton_2018": [
+        71,
+        59
+      ],
+      "pachaca_vector_census_ordered": [
+        18,
+        23,
+        9,
+        7,
+        41,
+        32
+      ],
+      "tribute_sum_khipu_okr_canonical_full_133": 360,
+      "tribute_sum_khipu_okr_canonical_incl_partial_134": 364,
+      "tribute_sum_khipu_okr_canonical_blank_holes": 13,
+      "tribute_sum_khipu_okr_num_turns_only_full_133": 354,
+      "tribute_sum_khipu_okr_num_turns_only_incl_partial_134": 358,
+      "tribute_sum_khipu_okr_num_turns_only_blank_holes": 14,
+      "moiety_vector_khipu_published_VR": [
+        70,
+        63
+      ],
+      "moiety_vector_khipu_sqlite_okr_VR": [
+        69,
+        64
+      ]
+    },
+    "okr_data_quality_warnings": [
+      "KH0326 (UR090) cannot be blindly sliced every 6 pendants from ordinal 1..108: ordinal 31 is a single blank RL pendant, ordinal 38 is a single RB pendant with value 172, and ordinals 63-66 form a 4-cord brown partial group (excluded from the 133 full groups by FitzPatrick 2024); blind 6-cord slicing corrupts cord-1 sums.",
+      "KH0326 ord 73 (CORD_ID=3021791, KNOT_ID=1040939): TYPE_CODE='L' has NUM_TURNS=0.0 (blank) but knot_value_type=6 (edited by gurton 2020-04-15). Always read knot_value_type for canonical OKR decoding (gives 360 on 133 full groups / 364 incl. partial, 13 blanks; vs NUM_TURNS-only 354/358, 14 blanks). Three non-first-cord L1 long knots on KH0323/KH0325/KH0327 show the same NUM_TURNS=0 vs knot_value_type>0 schema quirk.",
+      "KH0326 ord 91 (CORD_ID=3021809): SQLite records ATTACHMENT_TYPE='R' across the row, yielding 69V/64R across the 133 full groups (with within-row fallback for U on KH0328 ord 7), whereas published Medrano & Urton (2018) and FitzPatrick (2024) record 70V/63R (treating ord 91 as V). Keep SQLite (69V/64R) and published (70V/63R) readings separate.",
+      "KH0323 (UR087) contains 13 top cords (CORD_CLASSIFICATION='T') and 5 marker cords ('M'); KH0325 (UR089) contains 2 marker cords ('M'). Regular pendants MUST be filtered before 6-cord grouping.",
+      "13 full groups across KH0324 (1), KH0325 (5), KH0326 (1), and KH0327 (6) have blank/broken/unknotted cord-1 values (=0/null in canonical OKR), accounting for the canonical unimputed sum (360 full / 364 incl. partial) sitting slightly below 367 pesos.",
+      "Per Contreras (2026, arXiv:2607.00185v2 & arXiv:2610.38580), exclude OKR data-entry-incomplete records KH0593-KH0599 (QU05-QU11: cords present, 0 knots, 0 colors) and control for khipu size and cataloger prefix."
+    ]
+  },
+  "sources": [
+    {
+      "id": "ZevallosQuinones1991",
+      "citation": "Zevallos Quiñones, Jorge (ed.) & Juan Castañeda Murga (paleography/comp.) (1991). 'Padrón de indios tributarios recuayes: Conchucos 1670.' In Etnohistoria del área Virú-Santa: un avance documental (siglos XVI-XIX), pp. 61-65. Trujillo: Instituto Departamental de Cultura - La Libertad / Proyecto Especial de Irrigación Chavimochic.",
+      "access": "print_not_freely_digitized_in_full"
+    },
+    {
+      "id": "Urton2011",
+      "citation": "Urton, Gary (2011). 'Tying the Archive in Knots, or: Dying to Get into the Archive in Ancient Peru.' Journal of the Society of Archivists 32(1): 5-20.",
+      "doi": "10.1080/00379816.2011.563100"
+    },
+    {
+      "id": "CherkinskyUrton2014",
+      "citation": "Cherkinsky, Alexander, & Gary Urton (2014). 'Radiocarbon Chronology of Andean Khipus.' Open Journal of Archaeometry 2(1): 32-36."
+    },
+    {
+      "id": "Urton2017",
+      "citation": "Urton, Gary (2017). Inka History in Knots: Reading Khipus as Primary Sources. Austin: University of Texas Press."
+    },
+    {
+      "id": "MedranoUrton2018",
+      "citation": "Medrano, Manuel, & Gary Urton (2018). 'Toward the Decipherment of a Set of Mid-Colonial Khipus from the Santa Valley, Coastal Peru.' Ethnohistory 65(1): 1-23.",
+      "doi": "10.1215/00141801-4260638",
+      "access": "paywalled_abstract_and_secondary_verified"
+    },
+    {
+      "id": "GhezziEtAl2023",
+      "citation": "Ghezzi, Ivan, Manuel Medrano, Alcides Alvarez, et al. (2023). 'Refining Khipu Absolute Chronology via Bayesian Modeling: New Evidence from the Santa Valley.' Symmetry, Repetition, and Pattern Recognition in Andean Khipus, Boundary End Archaeology Research Center, August 10, 2023."
+    },
+    {
+      "id": "FitzPatrick2024",
+      "citation": "FitzPatrick, Mackinley (2024). 'New Insights on Cord Attachment and Social Hierarchy in Six Khipus from the Santa Valley, Peru.' Ethnohistory 71(4): 443-469.",
+      "doi": "10.1215/00141801-11266328",
+      "access": "paywalled_table1_and_summary_verified_via_author_blog_2026"
+    },
+    {
+      "id": "FitzPatrick2026Blog",
+      "citation": "FitzPatrick, Mackinley (2026, Jan 4). 'Have We Found the \"Rosetta Khipus\"?' The Khipu Field Guide Blog.",
+      "url": "https://khipufieldguide.ghost.io/have-we-found-the-rosetta-khipus/",
+      "access": "open_access_directly_verified"
+    },
+    {
+      "id": "Contreras2026",
+      "citation": "Contreras, Maria (2026, Nov 24). 'Structural Pattern Mining in Inka Khipus: An Audit of Clustering and Provenance Classification in the Open Khipu Repository.' arXiv:2607.00185v2 (plus KFG re-analysis arXiv:2610.38580).",
+      "url": "https://arxiv.org/abs/2607.00185",
+      "access": "open_access_directly_verified"
+    },
+    {
+      "id": "OKR2025",
+      "citation": "Open Khipu Research Laboratory (2025). The Open Khipu Repository (khipu.db).",
+      "doi": "10.5281/zenodo.18025748",
+      "access": "local_sqlite_directly_verified"
+    }
+  ],
+  "updated_utc": "2026-12-15T23:14:13Z",
+  "revision_notes": [
+    "v1.1.0: Reconciled with KHP-05 (astra-matcher) src/matcher/audit.py against khipu.db. Added explicit dual readings: (1) canonical OKR knot_value_type reading (360 on 133 full groups, 13 blanks; 364 including KH0326 4-cord partial group ord 63-66) vs literal NUM_TURNS-only reading (354 full / 358 incl. partial, 14 blanks) due to KH0326 ord 73 (CORD_ID=3021791, KNOT_ID=1040939: TYPE_CODE='L', NUM_TURNS=0.0, knot_value_type=6, edited by gurton 2020-04-15); (2) SQLite identifier-cord attachment split 69V/64R (with within-row fallback for KH0328 ord 7 U->R) vs published 70V/63R (KH0326 ord 91, CORD_ID=3021809: SQLite='R' vs published='V'); (3) documented FitzPatrick (2024) exclusion of the 4-cord brown partial group at KH0326 ord 63-66."
+  ]
+}

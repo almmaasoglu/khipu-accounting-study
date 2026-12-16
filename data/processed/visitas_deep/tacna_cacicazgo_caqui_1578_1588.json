@@ -1,0 +1,148 @@
+{
+  "visita_id": "tacna_cacicazgo_caqui_1578_1588",
+  "title": "El Cacicazgo de Tacna (Arica): Visita de Alonso García Ramón (1578) & Testamento de Don Diego Caqui (18 Abril 1588)",
+  "year": "1535-1588",
+  "region": "Far South Coast",
+  "valley": "Tacna / Arica / Lluta / Pachía",
+  "repartimiento": "Cacicazgo Grande del Valle de Tacna (Hanansaya y Urinsaya)",
+  "source_file": "data/raw/visitas/cacicazgo_de_tacna_ayllus_rh/cacicazgo_de_tacna_ayllus_rh.pdf",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/4146",
+  "source_citation": "Cúneo-Vidal, Rómulo. 'El cacicazgo de Tacna: Sus indios, sus ayllos, sus caciques', Revista Histórica, pp. 309-324 (visually verified PDF pp. 8-9 = printed pp. 316-317).",
+  "verification_tier": "pdf_image_visually_verified",
+  "units": [
+    {
+      "name": "Valle de Tacna — Demografía (1535-1540 vs Visita García Ramón 1578)",
+      "category": "valley_demography",
+      "year": 1578,
+      "tributarios": null,
+      "total_pop": 6000,
+      "tribute_items": {
+        "indios_1535_1540": 10000,
+        "indios_1578_garcia_ramon": 6000,
+        "disminucion_indios": 4000,
+        "composicion_tierras_1578_pesos": 300,
+        "familias_clasicas_arica": 40
+      },
+      "pdf_page": 8,
+      "source_page": "pp. 309, 316-317",
+      "sub_units": []
+    },
+    {
+      "name": "Testamento de Don Diego Caqui, Cacique Grande de Tacna (18 de abril de 1588)",
+      "category": "cacique_estate_inventory",
+      "year": 1588,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "cepas_vina_total": 116000,
+        "vino_produccion_anual_botijas": 2000,
+        "recua_llamas": 100,
+        "fragatas": 2,
+        "balandros": 1
+      },
+      "pdf_page": 9,
+      "source_page": "pp. 317-318",
+      "sub_units": [
+        {
+          "name": "Viña de Tocuco",
+          "category": "vina",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "cepas_vina": 36000
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Viña de Tierra Blanca",
+          "category": "vina",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "cepas_vina": 30000
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Viña de Amopaya",
+          "category": "vina",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "cepas_vina": 10000
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Viña de Pachía",
+          "category": "vina",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "cepas_vina": 40000
+          },
+          "sub_units": []
+        }
+      ]
+    }
+  ],
+  "grand_totals": {
+    "tacna_1535_indios": 10000,
+    "tacna_1578_indios": 6000,
+    "tacna_drop_indios": 4000,
+    "diego_caqui_1588_cepas_sum": 116000,
+    "arith_verified": true
+  },
+  "vectors": [
+    {
+      "label": "Tacna_1588_Diego_Caqui_vineyards_cepas",
+      "unit": "cepas_de_vina",
+      "values": [
+        {
+          "name": "Tocuco",
+          "value": 36000
+        },
+        {
+          "name": "Tierra Blanca",
+          "value": 30000
+        },
+        {
+          "name": "Amopaya",
+          "value": 10000
+        },
+        {
+          "name": "Pachía",
+          "value": 40000
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 116000,
+      "checksum_exact": null,
+      "notes": "Visually verified from PDF p. 9 (printed p. 317). Sum = 116,000 cepas."
+    },
+    {
+      "label": "Tacna_valley_demography_1535_1578",
+      "unit": "indios",
+      "values": [
+        {
+          "name": "Población inicial 1535-1540 (1 huno)",
+          "value": 10000
+        },
+        {
+          "name": "Visita Alonso García Ramón 1578",
+          "value": 6000
+        },
+        {
+          "name": "Disminución declarada",
+          "value": 4000
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 20000,
+      "checksum_exact": null,
+      "notes": "Visually verified from PDF p. 8 (printed p. 316): 10,000 - 6,000 = 4,000 exact."
+    }
+  ],
+  "valley_cluster": "Tacna / Arica / Lluta / Pachía (Far South Coast)",
+  "granularity_type": "regional_cacicazgo_and_ayllu_structure"
+}

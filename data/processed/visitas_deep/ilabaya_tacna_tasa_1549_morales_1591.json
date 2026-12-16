@@ -1,0 +1,298 @@
+{
+  "visita_id": "ilabaya_tacna_tasa_1549_morales_1591",
+  "title": "Encomienda de Ilabaya (Arica/Tacna): Complete 19-Item La Gasca Tasa (24 Sept 1549) & Morales Figueroa Census/Tribute (1591)",
+  "year": "1549-1591",
+  "region": "Far South Coast",
+  "valley": "Ilabaya / Locumba / Tacna / Arica / Lluta",
+  "repartimiento": "Repartimiento de Ilabaya (parcialidades: Cinto, Margarata, Curibaya, Candarave; encomendero Hernán Rodríguez de San Juan)",
+  "source_file": "data/raw/visitas/ilabaya_tacna_encomenderos_indios_rh/ilabaya_tacna_encomenderos_indios_rh.pdf",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/6883",
+  "source_citation": "Cúneo-Vidal, Rómulo (1911). 'Noticia histórica del pueblo de Ilabaya en el departamento de Tacna (Sus encomenderos, su doctrina, sus indios, sus caciques, 1540 a 1826)', Revista Histórica, pp. 147-161 (visually verified PDF pp. 3-8 = printed pp. 149-154; original 24 Sept 1549 cédula in Archivo de Arica).",
+  "verification_tier": "pdf_image_visually_verified",
+  "units": [
+    {
+      "name": "Tasa de La Gasca de Ilabaya — Tributos Anuales al Encomendero (24 de septiembre de 1549)",
+      "category": "tasa_encomendero",
+      "year": 1549,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "coca_costales": 20,
+        "vestidos_algodon": 300,
+        "vestidos_lana": 50,
+        "vestidos_total": 350,
+        "cama_algodon": 1,
+        "panos_pintados_cama": 5,
+        "colchones": 2,
+        "ojonas": 6,
+        "toldos_medianos": 2,
+        "maiz_fanegas_tasa": 300,
+        "trigo_fanegas_tasa": 500,
+        "ovejas": 50,
+        "corderos": 50,
+        "ovinos_total": 100,
+        "puercos": 15,
+        "carneros_con_costales": 50,
+        "aves": 150,
+        "huevos_dias_pescado_diarios": 15,
+        "pescado_seco_arrobas": 50,
+        "sebo_arrobas": 2,
+        "sal_fanegas": 6,
+        "cueros_lobo_marino": 10,
+        "sillas_espaldas": 6,
+        "bateas_medianas": 6,
+        "platos_palo": 10,
+        "escudillas": 10,
+        "aji_cestos": 100,
+        "cabuyas_con_latigos": 50,
+        "alpargatas_pares": 50,
+        "jaquimas_con_cabestros": 10,
+        "bastas_algodon_caballos": 200,
+        "indios_servicio_casa_arequipa": 15,
+        "indios_carpinteros_incluidos": 2,
+        "indios_ganados_huertas": 5,
+        "chacra_encomendero_maiz_semilla_fanegas": 4,
+        "chacra_encomendero_trigo_semilla_fanegas": 6
+      },
+      "pdf_page": "3-7",
+      "source_page": "pp. 149-153",
+      "sub_units": [
+        {
+          "name": "Sustento Anual al Clérigo Doctrinero (24 Sept 1549)",
+          "category": "tasa_doctrinero",
+          "year": 1549,
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "maiz_fanegas": 25,
+            "trigo_fanegas": 12,
+            "ovejas_anual": 12,
+            "aves_semanales": 5,
+            "puercos_anual": 4,
+            "huevos_diarios": 6,
+            "pescado_libras_dia_pescado": 6,
+            "pescados_cuaresma": 100
+          },
+          "pdf_page": 5,
+          "source_page": "p. 151",
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "San Pedro de Ilabaya — Relación de Luis de Morales Figueroa (1591)",
+      "category": "repartimiento_census",
+      "year": 1591,
+      "tributarios": 299,
+      "total_pop": 467,
+      "tribute_items": {
+        "exentos_mujeres_ancianos_ninos": 168,
+        "tributo_total_pesos": 2260.5,
+        "quinto_sm_pesos": 452
+      },
+      "pdf_page": "7-8",
+      "source_page": "pp. 153-154",
+      "sub_units": []
+    },
+    {
+      "name": "Pueblo de Quiaca (boca del río Ilabaya — Cédula Pizarro a Lucas Martínez Vegaso, 23 Ene 1540)",
+      "category": "pueblo",
+      "year": 1540,
+      "tributarios": 30,
+      "total_pop": null,
+      "tribute_items": {},
+      "pdf_page": 2,
+      "source_page": "p. 148",
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "tasa_1549_numbered_items": 19,
+    "tasa_1549_vestidos_sum": 350,
+    "tasa_1549_ovinos_sum": 100,
+    "morales_1591_tributarios": 299,
+    "morales_1591_exentos": 168,
+    "morales_1591_total_sum": 467,
+    "morales_1591_tributo_pesos": 2260.5,
+    "arith_verified": true,
+    "notes": "PDF visual verification caught date = 24 Sept 1549 (OCR read 21) and confirmed printed text literally says '150 aves... las 60 cada cuatro meses' (1911 Revista Histórica quirk)."
+  },
+  "vectors": [
+    {
+      "label": "Ilabaya_1549_La_Gasca_tasa_annual_quantities",
+      "unit": "annual_tribute_units",
+      "values": [
+        {
+          "name": "Coca (costales)",
+          "value": 20
+        },
+        {
+          "name": "Vestidos algodón",
+          "value": 300
+        },
+        {
+          "name": "Vestidos lana",
+          "value": 50
+        },
+        {
+          "name": "Maíz (fanegas)",
+          "value": 300
+        },
+        {
+          "name": "Trigo (fanegas)",
+          "value": 500
+        },
+        {
+          "name": "Ovejas",
+          "value": 50
+        },
+        {
+          "name": "Corderos",
+          "value": 50
+        },
+        {
+          "name": "Puercos",
+          "value": 15
+        },
+        {
+          "name": "Carneros con costales",
+          "value": 50
+        },
+        {
+          "name": "Aves",
+          "value": 150
+        },
+        {
+          "name": "Pescado seco (arrobas)",
+          "value": 50
+        },
+        {
+          "name": "Sebo (arrobas)",
+          "value": 2
+        },
+        {
+          "name": "Sal (fanegas)",
+          "value": 6
+        },
+        {
+          "name": "Cueros de lobo marino",
+          "value": 10
+        },
+        {
+          "name": "Sillas de espaldas",
+          "value": 6
+        },
+        {
+          "name": "Bateas medianas",
+          "value": 6
+        },
+        {
+          "name": "Platos de palo",
+          "value": 10
+        },
+        {
+          "name": "Escudillas",
+          "value": 10
+        },
+        {
+          "name": "Ají (cestos)",
+          "value": 100
+        },
+        {
+          "name": "Cabuyas con látigos",
+          "value": 50
+        },
+        {
+          "name": "Alpargatas (pares)",
+          "value": 50
+        },
+        {
+          "name": "Jáquimas con cabestros",
+          "value": 10
+        },
+        {
+          "name": "Bastas de algodón para caballos",
+          "value": 200
+        },
+        {
+          "name": "Indios servicio Arequipa",
+          "value": 15
+        },
+        {
+          "name": "Indios ganados y huertas",
+          "value": 5
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 2015,
+      "checksum_exact": null,
+      "notes": "All 19 numbered items visually verified from PDF pp. 3-5 (pp. 149-151). Semestral/quarterly exact checks: 150*2=300 vestidos algodón, 25*2=50 lana, 25*4=100 ovinos, 25*2=50 carneros, 1*2=2 sebo, 3*2=6 sal."
+    },
+    {
+      "label": "Ilabaya_1549_tasa_semestral_installments",
+      "unit": "semestral_units",
+      "values": [
+        {
+          "name": "Vestidos algodón (cada 6 meses)",
+          "value": 150
+        },
+        {
+          "name": "Vestidos lana (cada 6 meses)",
+          "value": 25
+        },
+        {
+          "name": "Colchones (cada 6 meses)",
+          "value": 1
+        },
+        {
+          "name": "Toldos medianos (cada 6 meses)",
+          "value": 1
+        },
+        {
+          "name": "Carneros (cada 6 meses)",
+          "value": 25
+        },
+        {
+          "name": "Sebo arrobas (cada 6 meses)",
+          "value": 1
+        },
+        {
+          "name": "Sal fanegas (cada 6 meses)",
+          "value": 3
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 206,
+      "checksum_exact": null,
+      "notes": "Every semestral installment equals exactly half of its annual quota."
+    },
+    {
+      "label": "Ilabaya_1591_Morales_Figueroa_demography_and_tribute",
+      "unit": "mixed_pop_pesos",
+      "values": [
+        {
+          "name": "Tributarios",
+          "value": 299
+        },
+        {
+          "name": "Exentos (mujeres, ancianos y niños)",
+          "value": 168
+        },
+        {
+          "name": "Tributo anual (2,260 pesos 4 reales)",
+          "value": 2260.5
+        },
+        {
+          "name": "Quinto a S.M. (pesos)",
+          "value": 452
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 3179.5,
+      "checksum_exact": null,
+      "notes": "Visually verified from PDF pp. 7-8 (pp. 153-154). Note 2260.5 / 5 = 452.1 pesos."
+    }
+  ],
+  "valley_cluster": "Ilabaya / Locumba / Tacna / Arica / Lluta (Far South Coast)",
+  "granularity_type": "itemized_tasa_and_demography"
+}

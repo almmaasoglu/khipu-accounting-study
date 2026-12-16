@@ -1,0 +1,105 @@
+{
+  "visita_id": "ve_1629_canete_chincha",
+  "title": "Corregimiento de la Villa de Cañete (Lunahuaná/Incahuasi, Chincha, Chilca y Mala, Coayllo y Calango, Guarco — Vázquez de Espinosa §1836)",
+  "year": "c. 1591-1614 (compiled c. 1629)",
+  "region": "South-Central Coast",
+  "valley": "Cañete / Lunahuaná / Chincha / Mala",
+  "repartimiento": "Corregimiento de la Villa de Cañete (Lunahuaná/Incahuasi, Chincha, Chilca y Mala, Coayllo y Calango, Guarco — Vázquez de Espinosa §1836)",
+  "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+  "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1836, PDF p.665)",
+  "units": [
+    {
+      "name": "Lunaguaná (Lunahuaná)",
+      "category": "repartimiento",
+      "tributarios": 320,
+      "viejos": 62,
+      "muchachos": 169,
+      "mujeres": 498,
+      "total_pop": 1049,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1590.25,
+        "tributo_con_costas_raw": "1,590-2",
+        "tributo_sin_costas_pesos": 584.5,
+        "tributo_sin_costas_raw": "584-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chincha",
+      "category": "repartimiento",
+      "tributarios": 316,
+      "viejos": 72,
+      "muchachos": 251,
+      "mujeres": 571,
+      "total_pop": 1210,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1382.5,
+        "tributo_con_costas_raw": "1,382-4",
+        "tributo_sin_costas_pesos": 596.2188,
+        "tributo_sin_costas_raw": "596-1t-9"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chilcaymara (Chilca y Mala)",
+      "category": "repartimiento",
+      "tributarios": 142,
+      "viejos": 32,
+      "muchachos": 123,
+      "mujeres": 232,
+      "total_pop": 529,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 686.4375,
+        "tributo_con_costas_raw": "686-3-6",
+        "tributo_sin_costas_pesos": 360.7917,
+        "tributo_sin_costas_raw": "360-6-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Coayllocalango (Coayllo y Calango)",
+      "category": "repartimiento",
+      "tributarios": 250,
+      "viejos": 91,
+      "muchachos": 267,
+      "mujeres": 583,
+      "total_pop": 1191,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1156.125,
+        "tributo_con_costas_raw": "1,156-1",
+        "tributo_sin_costas_pesos": 595.25,
+        "tributo_sin_costas_raw": "595-2"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Guarco",
+      "category": "repartimiento",
+      "tributarios": 5,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": null,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "repartimientos": 5,
+    "tributarios_row_sum": 1033,
+    "viejos_row_sum": 257,
+    "muchachos_row_sum": 810,
+    "mujeres_row_sum": 1884,
+    "total_pop_complete_rows_sum": 3979,
+    "printed_totals": {
+      "tributarios": 1033,
+      "viejos": 257,
+      "muchachos": 810,
+      "mujeres": 1884,
+      "tributo_con_costas": "4,815 ps. 8 gr.",
+      "tributo_sin_costas": "2,136 ps. 5 t. 1 gr."
+    },
+    "tribute_rate_note": "6 doctrineros (3 clérigos, 3 Dominicos)",
+    "verified_from": "vazquez_espinosa_1629.pdf p.665 (Smithsonian 1948 §1836)"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "visita_id": "huamantanga_canta_khipu_1592_agi_justicia_481",
+  "title": "Averiguación de las cuentas de los quipucamayos de Huamantanga (Canta, 11 May 1592) — Juicio de Residencia del Conde del Villar",
+  "year": 1592,
+  "valley_cluster": "Lima / Canta / Huarochirí (Central Coast Hinterland)",
+  "repartimiento": "Huamantanga (Nuestra Señora de las Mercedes, Corregimiento de Canta)",
+  "source_url": "https://rio.upo.es/bitstreams/14f75d5e-8ab3-47e0-9def-5ea0a485c392/download",
+  "source_citation": "AGI, Justicia 481, ff. 2071v-2072v (transcribed in Dando cuentas: los quipucamayos en las comunidades indígenas y ante la administración colonial, UPO Sevilla, 2021, Cuadro N° 36, pp. 249-250).",
+  "granularity_type": "colonial_khipu_account_transcription",
+  "vectors": [
+    {
+      "label": "gallinas_delivered_by_corregidor_khipu_1592",
+      "unit": "gallinas",
+      "values": [
+        {
+          "name": "Don Martín Guzmán",
+          "value": 120,
+          "notes": "40 en primera entrega; 3-4 reales"
+        },
+        {
+          "name": "Licenciado Francisco Pérez",
+          "value": 40,
+          "notes": "al mismo precio"
+        },
+        {
+          "name": "Cristóbal Mexía de la Cerda",
+          "value": 190,
+          "notes": "190 gallinas hembras"
+        },
+        {
+          "name": "Baltasar de la Cruz",
+          "value": 50,
+          "notes": "4 reales"
+        }
+      ],
+      "stated_total": 400
+    },
+    {
+      "label": "pollos_delivered_by_corregidor_khipu_1592",
+      "unit": "pollos",
+      "values": [
+        {
+          "name": "Don Martín Guzmán",
+          "value": 120,
+          "notes": "40 en primera entrega; 1 real"
+        },
+        {
+          "name": "Licenciado Francisco Pérez",
+          "value": 40,
+          "notes": "f. 2071v-2072v"
+        },
+        {
+          "name": "Baltasar de la Cruz",
+          "value": 50,
+          "notes": "2 reales"
+        }
+      ],
+      "stated_total": 210
+    },
+    {
+      "label": "huevos_delivered_by_corregidor_khipu_1592",
+      "unit": "huevos",
+      "values": [
+        {
+          "name": "Don Martín Guzmán",
+          "value": 900,
+          "notes": "100 huevos x 8 reales"
+        },
+        {
+          "name": "Licenciado Francisco Pérez",
+          "value": 1000,
+          "notes": "f. 2071v-2072v"
+        },
+        {
+          "name": "Cristóbal Mexía de la Cerda",
+          "value": 600,
+          "notes": "f. 2071v-2072v"
+        },
+        {
+          "name": "Baltasar de la Cruz",
+          "value": 1100,
+          "notes": "10 huevos por real"
+        }
+      ],
+      "stated_total": 3600
+    }
+  ],
+  "raw_notes": "Part of the 1588-1592 Conde del Villar residencia (AGI, Justicia 481, ff. 2055r-2096r), which also summoned khipucamayos from Huarochirí (incl. Sisicaya, San Mateo de Guanchor, Matucana, San Jerónimo de Surco, Chorrillo, Quinte, Chaclla), Cercado de Lima (Lati, Surco, Carabayllo, Lurigancho, Magdalena, Pocorucha), and Cañete (Coayllo, Chilca, Mala, San Salvador de Pachacamac — khipucamayo Alonso Cayre)."
+}

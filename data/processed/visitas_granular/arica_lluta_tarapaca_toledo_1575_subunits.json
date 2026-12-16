@@ -1,0 +1,535 @@
+{
+  "visita_id": "arica_lluta_tarapaca_toledo_1575_subunits",
+  "title": "Tasa de la Visita General de Toledo (1575): Sub-repartimientos de Tarapacá, Pica y Loa, Lluta y Arica, Carumas, Ilo e Ite, Guaypaz y Yuminas, Tacna, Cuquivaya, y Hilavaya",
+  "year": 1575,
+  "valley_cluster": "Lluta / Arica / Tacna / Azapa / Tarapacá / Ilabaya / Ilo",
+  "repartimiento": "Encomienda de Doña María Dávalos (ex-Lucas Martínez Vegazo, 6 sub-repartimientos) + Tacna + Cuquivaya + Hilavaya + Carumas de Hernán Bueno",
+  "source_url": "https://archive.org/details/cook-noble-david-ed.-tasa-de-la-visita-general-de-francisco-de-toledo-1975_202011",
+  "source_citation": "Cook, Noble David (ed.) (1975). Tasa de la Visita General de Francisco de Toledo (1570-1575). Lima: Universidad Nacional Mayor de San Marcos (paleographic edition of AGI, Contaduría 1786). Provincia de Arequipa, ff. 33c-38a, pp. 236-240 (AGI, Contaduría 1786).",
+  "granularity_type": "sub_repartimiento_demographics_and_itemized_tribute",
+  "vectors": [
+    {
+      "label": "vegazo_davalos_6_subrepartimientos_tributarios",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Tarapacá",
+          "value": 761,
+          "notes": "f. 33c (6 caciques exempt)"
+        },
+        {
+          "name": "Pica y Loa",
+          "value": 160,
+          "notes": "f. 33c (2 caciques exempt)"
+        },
+        {
+          "name": "Lluta y Arica",
+          "value": 186,
+          "notes": "f. 33d (2 caciques exempt)"
+        },
+        {
+          "name": "Carumas (Dávalos)",
+          "value": 199,
+          "notes": "f. 33d (2 caciques exempt)"
+        },
+        {
+          "name": "Ilo e Ite",
+          "value": 50,
+          "notes": "f. 33d-34 (1 cacique exempt)"
+        },
+        {
+          "name": "Guaypaz y Yuminas",
+          "value": 12,
+          "notes": "f. 34"
+        }
+      ],
+      "stated_total": 1368
+    },
+    {
+      "label": "arica_corridor_all_10_repartimientos_tributarios",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Tarapacá",
+          "value": 761,
+          "notes": "f. 33c"
+        },
+        {
+          "name": "Pica y Loa",
+          "value": 160,
+          "notes": "f. 33c"
+        },
+        {
+          "name": "Lluta y Arica",
+          "value": 186,
+          "notes": "f. 33d"
+        },
+        {
+          "name": "Carumas (Dávalos)",
+          "value": 199,
+          "notes": "f. 33d"
+        },
+        {
+          "name": "Ilo e Ite",
+          "value": 50,
+          "notes": "f. 33d"
+        },
+        {
+          "name": "Guaypaz y Yuminas",
+          "value": 12,
+          "notes": "f. 34"
+        },
+        {
+          "name": "Carumas de Hernán Bueno",
+          "value": 216,
+          "notes": "f. 36"
+        },
+        {
+          "name": "Tacna (Pedro Pizarro)",
+          "value": 660,
+          "notes": "f. 36c"
+        },
+        {
+          "name": "Cuquivaya y Culani (Pedro Pizarro)",
+          "value": 90,
+          "notes": "f. 37"
+        },
+        {
+          "name": "Hilavaya (Ilabaya, García de Castro)",
+          "value": 299,
+          "notes": "f. 37c"
+        }
+      ],
+      "stated_total": 2633
+    },
+    {
+      "label": "lluta_y_arica_1575_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 186,
+          "notes": "f. 33d; printed total 785 vs exact sum 795 (+10)"
+        },
+        {
+          "name": "viejos",
+          "value": 54,
+          "notes": "f. 33d; printed total 785 vs exact sum 795 (+10)"
+        },
+        {
+          "name": "muchachos",
+          "value": 176,
+          "notes": "f. 33d; printed total 785 vs exact sum 795 (+10)"
+        },
+        {
+          "name": "mujeres",
+          "value": 379,
+          "notes": "f. 33d; printed total 785 vs exact sum 795 (+10)"
+        }
+      ],
+      "stated_total": 785
+    },
+    {
+      "label": "tarapaca_1575_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 761,
+          "notes": "f. 33c; EXACT sum 3933"
+        },
+        {
+          "name": "viejos",
+          "value": 195,
+          "notes": "f. 33c; EXACT sum 3933"
+        },
+        {
+          "name": "muchachos",
+          "value": 1004,
+          "notes": "f. 33c; EXACT sum 3933"
+        },
+        {
+          "name": "mujeres",
+          "value": 1973,
+          "notes": "f. 33c; EXACT sum 3933"
+        }
+      ],
+      "stated_total": 3933
+    },
+    {
+      "label": "pica_y_loa_1575_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 160,
+          "notes": "f. 33c; EXACT sum 636"
+        },
+        {
+          "name": "viejos",
+          "value": 56,
+          "notes": "f. 33c; EXACT sum 636"
+        },
+        {
+          "name": "muchachos",
+          "value": 156,
+          "notes": "f. 33c; EXACT sum 636"
+        },
+        {
+          "name": "mujeres",
+          "value": 264,
+          "notes": "f. 33c; EXACT sum 636"
+        }
+      ],
+      "stated_total": 636
+    },
+    {
+      "label": "carumas_davalos_1575_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 199,
+          "notes": "f. 33d; printed total 975 vs exact sum 976 (+1)"
+        },
+        {
+          "name": "viejos",
+          "value": 42,
+          "notes": "f. 33d; printed total 975 vs exact sum 976 (+1)"
+        },
+        {
+          "name": "muchachos",
+          "value": 208,
+          "notes": "f. 33d; printed total 975 vs exact sum 976 (+1)"
+        },
+        {
+          "name": "mujeres",
+          "value": 527,
+          "notes": "f. 33d; printed total 975 vs exact sum 976 (+1)"
+        }
+      ],
+      "stated_total": 975
+    },
+    {
+      "label": "ilo_e_ite_1575_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 50,
+          "notes": "f. 33d-34; Cook 1975 prints 'doscientos ocho' by dittography from Carumas above; Vázquez §1863 confirms 22 -> exact sum 199"
+        },
+        {
+          "name": "viejos",
+          "value": 18,
+          "notes": "f. 33d-34; Cook 1975 prints 'doscientos ocho' by dittography from Carumas above; Vázquez §1863 confirms 22 -> exact sum 199"
+        },
+        {
+          "name": "muchachos",
+          "value": 22,
+          "notes": "f. 33d-34; Cook 1975 prints 'doscientos ocho' by dittography from Carumas above; Vázquez §1863 confirms 22 -> exact sum 199"
+        },
+        {
+          "name": "mujeres",
+          "value": 109,
+          "notes": "f. 33d-34; Cook 1975 prints 'doscientos ocho' by dittography from Carumas above; Vázquez §1863 confirms 22 -> exact sum 199"
+        }
+      ],
+      "stated_total": 199
+    },
+    {
+      "label": "guaypaz_yuminas_1575_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 12,
+          "notes": "f. 34; EXACT sum 60"
+        },
+        {
+          "name": "viejos",
+          "value": 1,
+          "notes": "f. 34; EXACT sum 60"
+        },
+        {
+          "name": "muchachos",
+          "value": 10,
+          "notes": "f. 34; EXACT sum 60"
+        },
+        {
+          "name": "mujeres",
+          "value": 37,
+          "notes": "f. 34; EXACT sum 60"
+        }
+      ],
+      "stated_total": 60
+    },
+    {
+      "label": "tacna_1575_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 660,
+          "notes": "f. 36c; EXACT sum 2849"
+        },
+        {
+          "name": "viejos",
+          "value": 134,
+          "notes": "f. 36c; EXACT sum 2849"
+        },
+        {
+          "name": "muchachos",
+          "value": 683,
+          "notes": "f. 36c; EXACT sum 2849"
+        },
+        {
+          "name": "mujeres",
+          "value": 1372,
+          "notes": "f. 36c; EXACT sum 2849"
+        }
+      ],
+      "stated_total": 2849
+    },
+    {
+      "label": "hilavaya_ilabaya_1575_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 299,
+          "notes": "f. 37c; EXACT sum 1468"
+        },
+        {
+          "name": "viejos",
+          "value": 72,
+          "notes": "f. 37c; EXACT sum 1468"
+        },
+        {
+          "name": "muchachos",
+          "value": 342,
+          "notes": "f. 37c; EXACT sum 1468"
+        },
+        {
+          "name": "mujeres",
+          "value": 755,
+          "notes": "f. 37c; EXACT sum 1468"
+        }
+      ],
+      "stated_total": 1468
+    },
+    {
+      "label": "carumas_hernan_bueno_1575_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 216,
+          "notes": "f. 36; EXACT sum 1121"
+        },
+        {
+          "name": "viejos",
+          "value": 59,
+          "notes": "f. 36; EXACT sum 1121"
+        },
+        {
+          "name": "muchachos",
+          "value": 229,
+          "notes": "f. 36; EXACT sum 1121"
+        },
+        {
+          "name": "mujeres",
+          "value": 617,
+          "notes": "f. 36; EXACT sum 1121"
+        }
+      ],
+      "stated_total": 1121
+    },
+    {
+      "label": "cuquivaya_culani_1575_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 90,
+          "notes": "f. 37; EXACT sum 409"
+        },
+        {
+          "name": "viejos",
+          "value": 8,
+          "notes": "f. 37; EXACT sum 409"
+        },
+        {
+          "name": "muchachos",
+          "value": 87,
+          "notes": "f. 37; EXACT sum 409"
+        },
+        {
+          "name": "mujeres",
+          "value": 224,
+          "notes": "f. 37; EXACT sum 409"
+        }
+      ],
+      "stated_total": 409
+    },
+    {
+      "label": "lluta_y_arica_1575_tribute_items_and_pesos",
+      "unit": "mixed_and_pesos_ensayados",
+      "values": [
+        {
+          "name": "plata_ensayada_pesos",
+          "value": 920,
+          "notes": "184 net tributarios (2 caciques exempt)"
+        },
+        {
+          "name": "maiz_fanegas",
+          "value": 60,
+          "notes": "60 fanegas a 6 tomines = 45 pesos (printed 40 ps in paren)"
+        },
+        {
+          "name": "pescado_seco_arrobas",
+          "value": 80,
+          "notes": "80 arrobas a 4 tomines = 40 pesos"
+        },
+        {
+          "name": "gallinas_unidades",
+          "value": 56,
+          "notes": "56 gallinas a 1 tomin = 7 pesos"
+        },
+        {
+          "name": "tasa_total_pesos",
+          "value": 1012,
+          "notes": "920+45+40+7=1012 EXACT!"
+        },
+        {
+          "name": "costas_doctrina_pesos",
+          "value": 350,
+          "notes": "f. 35b"
+        },
+        {
+          "name": "costas_justicias_pesos",
+          "value": 127,
+          "notes": "84 aplicados + residuo"
+        },
+        {
+          "name": "costas_caciques_pesos",
+          "value": 30,
+          "notes": "f. 35b"
+        }
+      ],
+      "stated_total": null
+    },
+    {
+      "label": "vegazo_davalos_6_tasas_total_pesos_ensayados",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Tarapacá",
+          "value": 3780,
+          "notes": "3591 plata + 139 pescado (278 arr) + 50 aves (400)"
+        },
+        {
+          "name": "Pica y Loa",
+          "value": 869,
+          "notes": "711 plata + 120 ropa (60 pz) + 20 pescado (40 arr) + 18 aves (144)"
+        },
+        {
+          "name": "Lluta y Arica",
+          "value": 1012,
+          "notes": "920 plata + 45 maiz (60 fan) + 40 pescado (80 arr) + 7 gallinas (56)"
+        },
+        {
+          "name": "Carumas (Dávalos)",
+          "value": 1083.5,
+          "notes": "886.5 plata + 140 ropa (70 pz) + 22.5 trigo (30 fan) + 15 maiz (20 fan) + 19.5 gallinas (156)"
+        },
+        {
+          "name": "Ilo e Ite",
+          "value": 269.5,
+          "notes": "220.5 plata + 35 pescado (70 arr) + 14 aves (112)"
+        },
+        {
+          "name": "Guaypaz y Yuminas",
+          "value": 49.5,
+          "notes": "38.5 plata + 4 maiz + 2 gallinas (16) + 5 sementera"
+        }
+      ],
+      "stated_total": 7063.5
+    },
+    {
+      "label": "tacna_1575_itemized_tribute_pesos",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "plata_ensayada",
+          "value": 2624,
+          "notes": "656 net tributarios (4 caciques exempt)"
+        },
+        {
+          "name": "ropa_algodon_200_piezas",
+          "value": 400,
+          "notes": "200 piezas a 2 pesos"
+        },
+        {
+          "name": "trigo_160_fanegas",
+          "value": 120,
+          "notes": "160 fanegas a 6 tomines"
+        },
+        {
+          "name": "maiz_100_fanegas",
+          "value": 75,
+          "notes": "100 fanegas a 6 tomines"
+        },
+        {
+          "name": "pescado_seco_80_arrobas",
+          "value": 40,
+          "notes": "80 arrobas a 4 tomines"
+        },
+        {
+          "name": "aves_castilla_178_unidades",
+          "value": 21,
+          "notes": "178 aves a 1 tomin (exact 22.25; printed 21 ps -> sum 3280; paren 3288)"
+        }
+      ],
+      "stated_total": 3280
+    },
+    {
+      "label": "hilavaya_1575_itemized_tribute_pesos",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "plata_ensayada",
+          "value": 1327.5,
+          "notes": "295 net tributarios (4 caciques exempt)"
+        },
+        {
+          "name": "ropa_algodon_80_piezas",
+          "value": 160,
+          "notes": "80 piezas a 2 pesos"
+        },
+        {
+          "name": "trigo_80_fanegas",
+          "value": 60,
+          "notes": "80 fanegas a 6 tomines"
+        },
+        {
+          "name": "maiz_60_fanegas",
+          "value": 45,
+          "notes": "60 fanegas a 6 tomines"
+        },
+        {
+          "name": "aji_20_cestos",
+          "value": 15,
+          "notes": "20 cestos a 6 tomines"
+        },
+        {
+          "name": "aves_castilla_120_unidades",
+          "value": 15,
+          "notes": "120 aves a 1 tomin"
+        }
+      ],
+      "stated_total": 1622.5
+    }
+  ],
+  "raw_notes": "Complete granular extraction of the 6 Lucas Martínez Vegazo / Doña María Dávalos sub-repartimientos (missing as sub-units in KHP-03's summary) plus Tacna, Cuquivaya, Hilavaya, and Carumas de Hernán Bueno directly from Cook (1975) ff. 33c-38a (AGI Contaduría 1786). Exact arithmetic: 6 Vegazo tasas sum = 3780+869+1012+1083.5+269.5+49.5 = 7063.5 EXACT! Hilavaya tasa = 1622.5 EXACT! Tacna = 3280 EXACT!"
+}

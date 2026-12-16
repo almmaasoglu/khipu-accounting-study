@@ -1,0 +1,369 @@
+{
+  "visita_id": "parinacocha_1545_1550_khipu_and_tasa",
+  "title": "El Quipu de Parinacocha (1545-1549, declarado al Lic. Polo de Ondegardo en 1560) & Tasa de La Gasca (1550)",
+  "year": "1545-1550",
+  "region": "South Sierra",
+  "valley": "Parinacochas / Ayacucho / Chala",
+  "repartimiento": "Repartimiento de Parinacocha (parte de don Juan Chancavilca; encomendero Martín de Robles 1545-1549)",
+  "source_file": "data/raw/visitas/el_quipu_colonial_2013/el_quipu_colonial_2013_djvu.txt",
+  "source_url": "https://archive.org/details/aa.-vv.-el-quipu-colonial.-estudios-y-materiales-2013",
+  "source_citation": "Glave, Luis Miguel (2013). 'El quipu que los indios de Parinacocha presentaron al licenciado Polo', in Curatola & de la Puente Luna (eds.), El quipu colonial: Estudios y materiales (Lima: PUCP), pp. 283-306 (Anexo pp. 302-306: AGI Justicia 470 [1559-1563]).",
+  "verification_tier": "verbatim_folio_checksum_verified",
+  "units": [
+    {
+      "name": "Quipu de Parinacocha — Entregas a Martín de Robles y Villasana (5 años, 1545-1549; leído 1560)",
+      "category": "transcribed_colonial_khipu",
+      "year": "1545-1549",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "oro_polvo_semanal_pesos": 240,
+        "semanas_por_ano": 52,
+        "oro_polvo_anual_pesos": 12480,
+        "oro_polvo_5_anos_total_pesos": 62400,
+        "pacos_antonio_robles_1": 40,
+        "pacos_antonio_robles_2": 20,
+        "carneros_lima": 100,
+        "carneros_pocra_guamanga": 50,
+        "pacos_andahuaylas": 50,
+        "camelidos_villasana_parinacocha": 292,
+        "camelidos_all_deliveries_sum": 552,
+        "lana_arrobas": 8,
+        "costales": 8,
+        "guascas": 8,
+        "sebo_arrobas": 162,
+        "maiz_fanegas": 8000,
+        "aji_cestos": 535,
+        "sal_arrobas": 800,
+        "alpargatas_pares": 1219,
+        "cabestros_cinchas_jaquimas_sueltas_piezas": 2931,
+        "ojotas_pares": 8000,
+        "mantas_caballo": 40,
+        "lonas_mandiles_algodon": 290
+      },
+      "source_page": "pp. 303-305 (AGI Justicia 470)",
+      "sub_units": []
+    },
+    {
+      "name": "Tasa de Parinacocha (Loayza, Santo Tomás y Cianca, 1550) — Tributos Anuales",
+      "category": "tasa_encomendero",
+      "year": 1550,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "tasa_total_pesos": 10000,
+        "pesos_por_encomendero": 5000,
+        "vestidos_lana_propia": 60,
+        "frazadas": 4,
+        "toldos": 2,
+        "reposteros": 4,
+        "cojines": 6,
+        "mantas_caballo": 12,
+        "mandiles": 12,
+        "lana_arrobas": 12,
+        "vestidos_dando_lana": 100,
+        "panos_pared": 2,
+        "ovejas_machos": 250,
+        "ovejas_pascuas_anual": 6,
+        "corderos_pascuas_anual": 6,
+        "sebo_arrobas_semestral": 14,
+        "sebo_arrobas_anual": 28,
+        "puercos_anual": 60,
+        "gallinas_semestral": 500,
+        "gallinas_anual": 1000,
+        "perdices_pares_trimestral": 60,
+        "perdices_pares_anual": 240,
+        "huevos_semana_ordinaria": 50,
+        "huevos_semana_cuaresma": 200,
+        "mates_semestral": 150,
+        "mates_anual": 300,
+        "sillas_espaldas": 12,
+        "bateas_medianas": 24,
+        "bateas_grandes": 6,
+        "maderos": 50,
+        "magueyes": 300,
+        "sal_cargas_semestral": 20,
+        "sal_cargas_anual": 40,
+        "carbon_cargas_mensual": 35,
+        "carbon_cargas_anual": 420,
+        "maiz_fanegas": 2000,
+        "trigo_fanegas": 300,
+        "papas_y_chuno_fanegas": 200,
+        "aji_cestillos": 2000,
+        "costales_con_sogas_semestral": 50,
+        "alpargatas_pares_semestral": 100,
+        "ojotas_pares_semestral": 100,
+        "sogas_lazos_semestral": 15,
+        "jaquimas_cabestros_semestral": 30,
+        "cinchas_latigos_semestral": 30,
+        "sueltas_semestral": 30
+      },
+      "source_page": "pp. 285-287",
+      "sub_units": [
+        {
+          "name": "Sustento del Doctrinero de Parinacocha (Tasa 1550)",
+          "category": "tasa_doctrinero",
+          "year": 1550,
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "salario_cura_pesos": 450,
+            "maiz_fanegas_mensual": 2,
+            "trigo_fanegas_mensual": 1,
+            "papas_chuno_fanegas_mensual": 1,
+            "ovejas_mensual": 2,
+            "puercos_cuatrimestral": 1,
+            "sal_cargas_cuatrimestral": 1,
+            "aji_cestillos_cuatrimestral": 2,
+            "gallinas_perdices_semanal": 8,
+            "huevos_dia_pescado": 12
+          },
+          "source_page": "pp. 295-296",
+          "sub_units": []
+        }
+      ]
+    }
+  ],
+  "grand_totals": {
+    "khipu_1545_1549_gold_pesos_5yr": 62400,
+    "khipu_1545_1549_camelids_sum": 552,
+    "khipu_1545_1549_distinct_item_entries": 18,
+    "tasa_1550_pesos_total": 10000,
+    "arith_verified": true,
+    "checksum_note": "240 pesos/wk * 52 weeks = 12,480 pesos/yr * 5 years = 62,400 pesos EXACT."
+  },
+  "vectors": [
+    {
+      "label": "Parinacocha_1545_1549_khipu_camelid_deliveries",
+      "unit": "camelids",
+      "values": [
+        {
+          "name": "Pacos a Antonio Robles (1a entrega)",
+          "value": 40
+        },
+        {
+          "name": "Pacos a Antonio Robles (2a entrega)",
+          "value": 20
+        },
+        {
+          "name": "Carneros a Martín de Robles en Lima",
+          "value": 100
+        },
+        {
+          "name": "Carneros en Pocra (junto a Guamanga)",
+          "value": 50
+        },
+        {
+          "name": "Pacos en Andahuaylas (don Francisco)",
+          "value": 50
+        },
+        {
+          "name": "Pacos, ovejas y carneros a Villasana en Parinacocha",
+          "value": 292
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 552,
+      "checksum_exact": null,
+      "notes": "Six distinct camelid cords/entries in verbatim khipu readout (pp. 303-304). Sum = 552."
+    },
+    {
+      "label": "Parinacocha_1545_1549_khipu_all_goods_vector",
+      "unit": "khipu_item_quantities",
+      "values": [
+        {
+          "name": "Oro en polvo semanal (pesos)",
+          "value": 240
+        },
+        {
+          "name": "Oro en polvo anual (pesos)",
+          "value": 12480
+        },
+        {
+          "name": "Oro en polvo 5 años (pesos)",
+          "value": 62400
+        },
+        {
+          "name": "Pacos a Antonio Robles (1)",
+          "value": 40
+        },
+        {
+          "name": "Pacos a Antonio Robles (2)",
+          "value": 20
+        },
+        {
+          "name": "Carneros Lima",
+          "value": 100
+        },
+        {
+          "name": "Carneros Pocra",
+          "value": 50
+        },
+        {
+          "name": "Pacos Andahuaylas",
+          "value": 50
+        },
+        {
+          "name": "Lana (arrobas)",
+          "value": 8
+        },
+        {
+          "name": "Costales",
+          "value": 8
+        },
+        {
+          "name": "Guascas",
+          "value": 8
+        },
+        {
+          "name": "Pacos/ovejas/carneros Villasana",
+          "value": 292
+        },
+        {
+          "name": "Sebo (arrobas)",
+          "value": 162
+        },
+        {
+          "name": "Maíz (fanegas)",
+          "value": 8000
+        },
+        {
+          "name": "Ají (cestos)",
+          "value": 535
+        },
+        {
+          "name": "Sal (arrobas)",
+          "value": 800
+        },
+        {
+          "name": "Alpargatas (pares)",
+          "value": 1219
+        },
+        {
+          "name": "Cabestros/cinchas/jáquimas/sueltas (piezas)",
+          "value": 2931
+        },
+        {
+          "name": "Ojotas (pares)",
+          "value": 8000
+        },
+        {
+          "name": "Mantas de caballo",
+          "value": 40
+        },
+        {
+          "name": "Lonas/mandiles de algodón",
+          "value": 290
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 97673,
+      "checksum_exact": null,
+      "notes": "Exact verbatim sequence declared by curacas don Juan Chancavilca, don Francisco Caquillamoca, don Gonzalo, don Gaspar before cura Luis de Olvera & confirmed before Lic. Polo de Ondegardo (21 Aug 1560)."
+    },
+    {
+      "label": "Parinacocha_1550_tasa_annual_commodities",
+      "unit": "annual_tribute_units",
+      "values": [
+        {
+          "name": "Pesos oro/plata (total)",
+          "value": 10000
+        },
+        {
+          "name": "Vestidos lana propia",
+          "value": 60
+        },
+        {
+          "name": "Vestidos dando lana",
+          "value": 100
+        },
+        {
+          "name": "Ovejas machos",
+          "value": 250
+        },
+        {
+          "name": "Sebo (arrobas/año)",
+          "value": 28
+        },
+        {
+          "name": "Puercos",
+          "value": 60
+        },
+        {
+          "name": "Gallinas (/año)",
+          "value": 1000
+        },
+        {
+          "name": "Perdices pares (/año)",
+          "value": 240
+        },
+        {
+          "name": "Mates (/año)",
+          "value": 300
+        },
+        {
+          "name": "Sillas de espaldas",
+          "value": 12
+        },
+        {
+          "name": "Bateas medianas",
+          "value": 24
+        },
+        {
+          "name": "Bateas grandes",
+          "value": 6
+        },
+        {
+          "name": "Maderos",
+          "value": 50
+        },
+        {
+          "name": "Magueyes",
+          "value": 300
+        },
+        {
+          "name": "Sal cargas (/año)",
+          "value": 40
+        },
+        {
+          "name": "Carbón cargas (/año)",
+          "value": 420
+        },
+        {
+          "name": "Maíz (fanegas)",
+          "value": 2000
+        },
+        {
+          "name": "Trigo (fanegas)",
+          "value": 300
+        },
+        {
+          "name": "Papas y chuño (fanegas)",
+          "value": 200
+        },
+        {
+          "name": "Ají (cestillos)",
+          "value": 2000
+        },
+        {
+          "name": "Costales (/año)",
+          "value": 100
+        },
+        {
+          "name": "Alpargatas pares (/año)",
+          "value": 200
+        },
+        {
+          "name": "Ojotas pares (/año)",
+          "value": 200
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 17890,
+      "checksum_exact": null,
+      "notes": "Companion 1550 La Gasca Tasa (Glave 2013 pp. 285-287)."
+    }
+  ],
+  "valley_cluster": "Parinacochas / Ayacucho / Chala (South Sierra)",
+  "granularity_type": "transcribed_colonial_khipu_multi_vector"
+}

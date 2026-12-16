@@ -1,0 +1,460 @@
+{
+  "visita_id": "toledo_1575_la_plata",
+  "title": "Tasa de la Visita General de Francisco de Toledo (1570-1575): Provincia de La Plata",
+  "year": 1575,
+  "region": "Altiplano / Charcas",
+  "valley": "La Plata / Potosí / Cochabamba / Paria / Carangas",
+  "repartimiento": "Distrito de la Ciudad de La Plata (26 repartimientos)",
+  "source_url": "https://archive.org/details/cook-noble-david-ed.-tasa-de-la-visita-general-de-francisco-de-toledo-1975_202011",
+  "source_citation": "Cook, Noble David (ed.) (1975). Tasa de la Visita General de Francisco de Toledo (1570-1575), con estudios de Alejandro Málaga Medina y Thérèse Bouysse-Cassagne. Lima: Universidad Nacional Mayor de San Marcos.",
+  "units": [
+    {
+      "name": "REPARTIMIENTO DE PARIA",
+      "category": "repartimiento",
+      "tributarios": 3801,
+      "viejos": 882,
+      "muchachos": 4200,
+      "mujeres": 8451,
+      "total_pop": 17334,
+      "tribute_items": {
+        "ropa_abasca_piezas": 154,
+        "caciques_exempt": 2
+      },
+      "sub_units": [
+        {
+          "name": "soras",
+          "category": "parcialidad_or_ethnic_group",
+          "tributarios": 420,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "casayas soras",
+          "category": "parcialidad_or_ethnic_group",
+          "tributarios": 823,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "luiros",
+          "category": "parcialidad_or_ethnic_group",
+          "tributarios": 2558,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L10384-L10614"
+    },
+    {
+      "name": "REPARTIMIENTO DE CH AY ANTA",
+      "category": "repartimiento",
+      "tributarios": null,
+      "viejos": 627,
+      "muchachos": 627,
+      "mujeres": 6306,
+      "total_pop": 12504,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "incomplete",
+      "source_lines": "L10615-L10812"
+    },
+    {
+      "name": "CHUQU1COTA Y SABAYA",
+      "category": "repartimiento",
+      "tributarios": 2385,
+      "viejos": 480,
+      "muchachos": 5092,
+      "mujeres": 2049,
+      "total_pop": null,
+      "tribute_items": {
+        "caciques_exempt": 3
+      },
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L10813-L11005"
+    },
+    {
+      "name": "€0LQBEMARCA Y ANBAMAKCA",
+      "category": "repartimiento",
+      "tributarios": null,
+      "viejos": 372,
+      "muchachos": 4188,
+      "mujeres": 703,
+      "total_pop": null,
+      "tribute_items": {
+        "tasa_total_pesos": 13677,
+        "ropa_abasca_piezas": 132,
+        "caciques_exempt": 6
+      },
+      "sub_units": [],
+      "arith_status": "incomplete",
+      "source_lines": "L11006-L11128"
+    },
+    {
+      "name": "REPARTIMIENTO DE MACHA CHAQUI Y SUS ANEJOS",
+      "category": "repartimiento",
+      "tributarios": 176,
+      "viejos": 4843,
+      "muchachos": 921,
+      "mujeres": 5256,
+      "total_pop": null,
+      "tribute_items": {
+        "costas_total_pesos": 13143
+      },
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L11129-L11331"
+    },
+    {
+      "name": "AULLAGAS Y URUQUILLAS",
+      "category": "repartimiento",
+      "tributarios": 1371,
+      "viejos": 157,
+      "muchachos": 1121,
+      "mujeres": 2202,
+      "total_pop": 4451,
+      "tribute_items": {
+        "tasa_total_pesos": 8187,
+        "plata_pesos": 7733,
+        "maiz_fanegas": 600
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_4851_vs_4451",
+      "source_lines": "L11332-L11494"
+    },
+    {
+      "name": "PUNA",
+      "category": "repartimiento",
+      "tributarios": 1164,
+      "viejos": 314,
+      "muchachos": 1482,
+      "mujeres": 3008,
+      "total_pop": 5968,
+      "tribute_items": {
+        "caciques_exempt": 6
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L11495-L11578"
+    },
+    {
+      "name": "QUILLACAS y ASANAQUES",
+      "category": "repartimiento",
+      "tributarios": 2545,
+      "viejos": 381,
+      "muchachos": 2805,
+      "mujeres": 5795,
+      "total_pop": 11526,
+      "tribute_items": {
+        "caciques_exempt": 9
+      },
+      "sub_units": [
+        {
+          "name": "asanaques y quillacas",
+          "category": "parcialidad_or_ethnic_group",
+          "tributarios": 2145,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "restantes uros",
+          "category": "parcialidad_or_ethnic_group",
+          "tributarios": 400,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L11579-L11682"
+    },
+    {
+      "name": "SACASE",
+      "category": "repartimiento",
+      "tributarios": 1049,
+      "viejos": 272,
+      "muchachos": 1296,
+      "mujeres": 2544,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L11683-L11772"
+    },
+    {
+      "name": "TOTORA",
+      "category": "repartimiento",
+      "tributarios": 1338,
+      "viejos": 443,
+      "muchachos": 3586,
+      "mujeres": 1669,
+      "total_pop": null,
+      "tribute_items": {
+        "ropa_abasca_piezas": 50,
+        "caciques_exempt": 2
+      },
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L11773-L12026"
+    },
+    {
+      "name": "CHICHAS",
+      "category": "repartimiento",
+      "tributarios": 833,
+      "viejos": 217,
+      "muchachos": 720,
+      "mujeres": 1398,
+      "total_pop": 3168,
+      "tribute_items": {
+        "caciques_exempt": 4
+      },
+      "sub_units": [
+        {
+          "name": "Main group (los demás)",
+          "category": "parcialidad_or_ethnic_group",
+          "tributarios": 313,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "la parcialidad",
+          "category": "parcialidad_or_ethnic_group",
+          "tributarios": 520,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L12027-L12109"
+    },
+    {
+      "name": "POCGNA",
+      "category": "repartimiento",
+      "tributarios": 899,
+      "viejos": 296,
+      "muchachos": 984,
+      "mujeres": 2313,
+      "total_pop": null,
+      "tribute_items": {
+        "coca_cestos": 1604
+      },
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L12110-L12223"
+    },
+    {
+      "name": "SIPE SIPE",
+      "category": "repartimiento",
+      "tributarios": 819,
+      "viejos": 12,
+      "muchachos": 846,
+      "mujeres": 1814,
+      "total_pop": 3691,
+      "tribute_items": {
+        "maiz_fanegas": 600
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_3491_vs_3691",
+      "source_lines": "L12224-L12301"
+    },
+    {
+      "name": "YAMPARAES",
+      "category": "repartimiento",
+      "tributarios": 566,
+      "viejos": 119,
+      "muchachos": 646,
+      "mujeres": 1400,
+      "total_pop": 2727,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "sum_diff_2731_vs_2727",
+      "source_lines": "L12302-L12356"
+    },
+    {
+      "name": "CONDES",
+      "category": "repartimiento",
+      "tributarios": 326,
+      "viejos": 45,
+      "muchachos": 309,
+      "mujeres": 554,
+      "total_pop": 1234,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L12357-L12407"
+    },
+    {
+      "name": "COCHABAMBA DE SANCTIAGO DEL PASO",
+      "category": "repartimiento",
+      "tributarios": 684,
+      "viejos": 242,
+      "muchachos": 784,
+      "mujeres": 784,
+      "total_pop": 3298,
+      "tribute_items": {
+        "trigo_fanegas": 2,
+        "maiz_fanegas": 400,
+        "caciques_exempt": 4
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_2494_vs_3298",
+      "source_lines": "L12438-L12525"
+    },
+    {
+      "name": "TARABUCO",
+      "category": "repartimiento",
+      "tributarios": 531,
+      "viejos": 154,
+      "muchachos": 581,
+      "mujeres": 581,
+      "total_pop": 2876,
+      "tribute_items": {
+        "coca_cestos": 480
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_1847_vs_2876",
+      "source_lines": "L12526-L12603"
+    },
+    {
+      "name": "SAN MIGUEL. BE TITIFAYA EN COCHABAMBA",
+      "category": "repartimiento",
+      "tributarios": 504,
+      "viejos": 183,
+      "muchachos": 597,
+      "mujeres": 1289,
+      "total_pop": 2573,
+      "tribute_items": {
+        "maiz_fanegas": 350,
+        "caciques_exempt": 2
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L12604-L12680"
+    },
+    {
+      "name": "MISQUE",
+      "category": "repartimiento",
+      "tributarios": 227,
+      "viejos": 207,
+      "muchachos": 234,
+      "mujeres": 744,
+      "total_pop": 1403,
+      "tribute_items": {
+        "caciques_exempt": 2
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_1412_vs_1403",
+      "source_lines": "L12681-L12744"
+    },
+    {
+      "name": "MORO MORO",
+      "category": "repartimiento",
+      "tributarios": 279,
+      "viejos": 86,
+      "muchachos": 345,
+      "mujeres": 764,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L12745-L12815"
+    },
+    {
+      "name": "URINOCA",
+      "category": "repartimiento",
+      "tributarios": 211,
+      "viejos": 39,
+      "muchachos": 465,
+      "mujeres": 223,
+      "total_pop": 1155,
+      "tribute_items": {
+        "tasa_total_pesos": 1500
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_938_vs_1155",
+      "source_lines": "L12816-L12914"
+    },
+    {
+      "name": "PACCHA",
+      "category": "repartimiento",
+      "tributarios": 283,
+      "viejos": 48,
+      "muchachos": 40,
+      "mujeres": 476,
+      "total_pop": 1147,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "sum_diff_847_vs_1147",
+      "source_lines": "L12915-L12982"
+    },
+    {
+      "name": "VILLA VERDE DE LA FUENTE DE INDIOS CHÜRUMATAS Y MOYOS",
+      "category": "repartimiento",
+      "tributarios": 152,
+      "viejos": 17,
+      "muchachos": 90,
+      "mujeres": 252,
+      "total_pop": 511,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L12983-L13277"
+    },
+    {
+      "name": "[Fo46] v YNGAS GUALPAROCAS",
+      "category": "repartimiento",
+      "tributarios": 135,
+      "viejos": 49,
+      "muchachos": 135,
+      "mujeres": 335,
+      "total_pop": 654,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L13278-L13320"
+    },
+    {
+      "name": "AYQUILI",
+      "category": "repartimiento",
+      "tributarios": 47,
+      "viejos": 11,
+      "muchachos": 35,
+      "mujeres": 61,
+      "total_pop": 154,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L13321-L13394"
+    },
+    {
+      "name": "TOTORA",
+      "category": "repartimiento",
+      "tributarios": 27,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": null,
+      "total_pop": null,
+      "tribute_items": {
+        "coca_cestos": 330
+      },
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L13395-L13476"
+    }
+  ],
+  "grand_totals": {
+    "repartimientos_extracted": 26,
+    "exact_4cat_sum_verified": 9,
+    "repartimientos_with_sub_units": 3,
+    "repartimientos_with_tribute_items": 17,
+    "tributarios_sum": 20352,
+    "total_pop_sum": 76374
+  }
+}

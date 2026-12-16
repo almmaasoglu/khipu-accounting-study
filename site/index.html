@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hidden Ledgers in the Open Khipu Repository</title>
+  <meta
+    name="description"
+    content="An automated multi-agent audit of 619 Andean knotted-cord records uncovers two previously unlinked Inca accounting hierarchies, exposes two database coding errors, and establishes a 287-million-hypothesis colonial baseline."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Minimal Editorial Top Navigation -->
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="site-nav-inner">
+      <a class="brand-mark" href="#top">
+        <span class="brand-glyph" aria-hidden="true">
+          <svg viewBox="0 0 20 20" width="18" height="18" fill="none">
+            <line x1="2" y1="4.5" x2="18" y2="4.5" stroke="#141413" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="5.5" y1="4.5" x2="5.5" y2="16.5" stroke="#141413" stroke-width="1.4" stroke-linecap="round"/>
+            <line x1="10" y1="4.5" x2="10" y2="15" stroke="#d97757" stroke-width="1.4" stroke-linecap="round"/>
+            <line x1="14.5" y1="4.5" x2="14.5" y2="17" stroke="#141413" stroke-width="1.4" stroke-linecap="round"/>
+            <circle cx="5.5" cy="10" r="1.4" fill="#141413"/>
+            <circle cx="10" cy="12" r="1.6" fill="#d97757"/>
+            <circle cx="14.5" cy="8.8" r="1.4" fill="#141413"/>
+          </svg>
+        </span>
+        <span>Khipu Accounting Study</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-hide-sm" href="#berlin-pair">Berlin Pair</a>
+        <a class="nav-hide-sm" href="#inkawasi-triad">Inkawasi Triad</a>
+        <a class="nav-hide-sm" href="#statistics">Statistics</a>
+        <a class="nav-hide-sm" href="#agent-team">Agent Study</a>
+        <a class="nav-pill" href="#downloads">Data &amp; Code</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sticky Chapter Selector Bar (visible below 1360px) -->
+  <div class="chapter-bar" id="chapterBar">
+    <div class="chapter-bar-inner">
+      <button class="chapter-toggle" id="chapterToggle" aria-expanded="false" aria-controls="chapterMenu">
+        <span class="chapter-toggle-left">
+          <span class="chapter-num" id="chapterCurrentNum">00</span>
+          <span class="chapter-label" id="chapterCurrentTitle">Overview</span>
+        </span>
+        <svg class="chapter-chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <div class="chapter-dropdown" id="chapterMenu" role="menu">
+        <a href="#colonial-sweep" data-section="colonial-sweep"><span class="toc-num">01</span><span>Searching for a colonial Rosetta Stone</span></a>
+        <a href="#berlin-pair" data-section="berlin-pair"><span class="toc-num">02</span><span>A hidden Pachacamac ledger in Berlin</span></a>
+        <a href="#okr-errata" data-section="okr-errata"><span class="toc-num">03</span><span>Physical knot heights expose database errors</span></a>
+        <a href="#inkawasi-triad" data-section="inkawasi-triad"><span class="toc-num">04</span><span>A missing feeder ledger at Inkawasi Unit 20N</span></a>
+        <a href="#statistics" data-section="statistics"><span class="toc-num">05</span><span>Statistical verification and null models</span></a>
+        <a href="#agent-team" data-section="agent-team"><span class="toc-num">06</span><span>How multi-agent coordination shaped the findings</span></a>
+        <a href="#downloads" data-section="downloads"><span class="toc-num">07</span><span>Downloads, code, and reproducibility</span></a>
+        <a href="#contributors" data-section="contributors"><span class="toc-num">08</span><span>Contributors and verification status</span></a>
+        <a href="#citation" data-section="citation"><span class="toc-num">09</span><span>Suggested citation</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Editorial Hero (Clean Serif Typography, No WebGL) -->
+  <header class="article-hero" id="top">
+    <div class="hero-inner">
+      <p class="hero-eyebrow">
+        <span>Dec 16, 2026</span>
+        <span class="hero-eyebrow-sep">&middot;</span>
+        <span>Computational Archaeology &amp; Multi-Agent Research</span>
+      </p>
+      <h1>Hidden ledgers in the Open Khipu Repository</h1>
+      <p class="hero-dek">
+        An automated multi-agent audit of 619 Andean knotted-cord records uncovers two previously unlinked Inca accounting hierarchies, reconstructs broken cords, exposes two database coding errors, and establishes a 287-million-hypothesis colonial baseline.
+      </p>
+    </div>
+  </header>
+
+  <!-- Main 12-Column Article Grid -->
+  <main class="article-shell">
+    <!-- Left Sticky Desktop TOC (>= 1360px) -->
+    <aside class="toc-rail" aria-label="Table of contents">
+      <p class="toc-heading">Contents</p>
+      <ul class="toc-list" id="desktopToc">
+        <li><a href="#colonial-sweep" data-section="colonial-sweep"><span class="toc-num">01</span><span>Colonial Rosetta sweep</span></a></li>
+        <li><a href="#berlin-pair" data-section="berlin-pair"><span class="toc-num">02</span><span>Berlin Pachacamac pair</span></a></li>
+        <li><a href="#okr-errata" data-section="okr-errata"><span class="toc-num">03</span><span>Physical knot-height errata</span></a></li>
+        <li><a href="#inkawasi-triad" data-section="inkawasi-triad"><span class="toc-num">04</span><span>Inkawasi three-tier ledger</span></a></li>
+        <li><a href="#statistics" data-section="statistics"><span class="toc-num">05</span><span>Statistical verification</span></a></li>
+        <li><a href="#agent-team" data-section="agent-team"><span class="toc-num">06</span><span>Multi-agent collaboration</span></a></li>
+        <li><a href="#downloads" data-section="downloads"><span class="toc-num">07</span><span>Downloads &amp; code</span></a></li>
+        <li><a href="#contributors" data-section="contributors"><span class="toc-num">08</span><span>Contributors</span></a></li>
+        <li><a href="#citation" data-section="citation"><span class="toc-num">09</span><span>Suggested citation</span></a></li>
+      </ul>
+      <div class="toc-downloads">
+        <a class="toc-dl-btn" href="../reports/khp07b_redteam_audit.md">
+          <span>Red-team audit</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="toc-dl-btn" href="../timeline/MISSION_TIMELINE.md">
+          <span>Mission timeline</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Metadata Rail (Centered above prose <1280px, right rail >=1280px) -->
+    <aside class="meta-rail" aria-label="Study metadata">
+      <dl class="meta-list">
+        <div class="meta-row">
+          <dt>Published</dt>
+          <dd>Dec 16, 2026</dd>
+        </div>
+        <div class="meta-row">
+          <dt>Corpus</dt>
+          <dd>619 OKR khipus (300,095 rows)</dd>
+        </div>
+        <div class="meta-row">
+          <dt>Colonial records</dt>
+          <dd>3,722 views across 118 files</dd>
+        </div>
+        <div class="meta-row">
+          <dt>Verification</dt>
+          <dd>70 passing tests &middot; independent audit</dd>
+        </div>
+      </dl>
+    </aside>
+
+    <!-- Opening Executive Thesis -->
+    <section class="reading-col">
+      <p>
+        Before Spanish scribes arrived in the Andes, Inca administrators tracked populations, tribute quotas, and storehouse inventories on <em>khipus</em>: dyed cotton and camelid-fiber cords knotted in base-10 positional notation.<sup class="fn-ref" id="fnref-1"><a href="#fn-1">1</a></sup> Hundreds of surviving museum specimens have now been digitized in the <a href="https://github.com/khipulab/open-khipu-repository" target="_blank" rel="noopener">Open Khipu Repository</a> (OKR), yet only a single set of extant Inka-style khipus—six cords from the Santa Valley matched to a 1670 Spanish census—has ever been linked to a specific colonial document.<sup class="fn-ref" id="fnref-2"><a href="#fn-2">2</a></sup> We set out to test whether coordinated teams of frontier AI agents could systematically search for new correspondences between surviving khipus and digitized colonial Peruvian tax rolls, and whether the same machinery could uncover hidden accounting relationships among the khipus themselves.
+      </p>
+
+      <p>In more detail, we find that:</p>
+
+      <ul class="findings-list">
+        <li>
+          <strong>A 287-million-hypothesis sweep against colonial Spanish records yields a clean null result.</strong> Across 604 eligible khipus, 78 multi-khipu bundles, and 3,722 colonial demographic and tribute views compiled from 1532–1694 Peruvian sources, no new physical khipu–document correspondence survives multiple-testing correction or round-number controls. Santa Valley (1670) remains the sole extant documentary match.
+        </li>
+        <li>
+          <strong>Two physically distinct khipus in Berlin share a Pachacamac ledger.</strong> An unprovenanced Berlin specimen (<code>KH0471</code> / <code>VA 66837</code>), cited only once in prior literature, reproduces ten consecutive four-digit entries of a Pachacamac khipu (<code>KH0118</code> / <code>VA42527</code>) across its first ten cluster headers—including seven exact matches, one single-tier knot swap (<code>3102</code> vs. <code>3012</code>), and two broken cord stubs whose destroyed values (<code>2016</code> and <code>2178</code>) can now be reconstructed (Bonferroni <em>p</em> &le; 2.28 &times; 10<sup>&minus;15</sup>).
+        </li>
+        <li>
+          <strong>Physical knot heights expose two database transcription errors in Harvard’s OKR.</strong> Independent auditing revealed that <code>KH0471</code> Clusters 11 and 12 mirror <code>KH0118</code> Groups 3 and 4 position-for-position across all ten cords, adding a third unflagged exact match (<code>1385</code>) and showing from centimeter knot positions (<code>18.5 cm</code> and <code>19.0 cm</code>) that two cords coded <code>2100</code> and <code>2806</code> physically sit in the tens tier as <code>201[x]</code> and <code>2086</code>.
+        </li>
+        <li>
+          <strong>A previously unlinked feeder khipu completes a three-tier peanut storehouse hierarchy at Inkawasi.</strong> Excavated in the same storehouse room (Unit 20N) as the published pair <code>KH0502</code> and <code>KH0514</code>, the nine-cord groups of <code>KH0517</code> (<code>UR278</code>) sum directly into eleven exact four-digit headers on <code>KH0502</code> and seven on <code>KH0514</code> (Bonferroni <em>p</em> &le; 5.78 &times; 10<sup>&minus;15</sup>). All 21 consecutive data groups reconcile physically, and including <code>KH0514</code>’s 13 omitted Level-2 subsidiary cords closes the storehouse accounting balances to zero.
+        </li>
+      </ul>
+    </section>
+
+    <!-- ====================================================================
+         01. Colonial Rosetta Sweep
+         ==================================================================== -->
+    <section class="reading-col">
+      <h2 id="colonial-sweep">01 &nbsp;Searching for a colonial Rosetta Stone</h2>
+
+      <p>
+        <strong>Our initial goal was documentary decipherment, not inter-khipu pairing.</strong> Because Spanish colonial inspections (<em>visitas</em>) and tribute schedules (<em>tasas</em>) were frequently dictated directly by Inca record-keepers reading off their cords, a statistically verified match between a surviving khipu and a Spanish ledger can reveal what specific colors, twists, and groupings encoded. To test whether such matches are hiding in open digital archives, we first ingested all 619 records in the pinned Open Khipu Repository SQLite release (<code>300,095</code> rows, <code>54,403</code> cords, <code>38,142</code> ordinary pendants, and <code>110,677</code> knots) and ranked archaeological provenances by numeric richness.<sup class="fn-ref" id="fnref-3"><a href="#fn-3">3</a></sup>
+      </p>
+
+      <p>
+        <strong>Archive harvesting followed the khipus’ actual geography.</strong> Outside the Santa Valley calibration set, rich numeric khipus cluster sharply along Peru’s coast and northeastern cloud forest: Pachacamac (59 eligible rich records), Ica and Ocucaje (37), Incahuasi in Cañete (27), Leymebamba in Chachapoyas (18, including the only two explicitly colonial-dated rich records in OKR, <code>KH0237</code> and <code>KH0240</code>), Huaquerones in the Rímac basin (11), and Nazca (10). Parallel archival subagents compiled 118 schema-validated colonial census and tribute files spanning 1532–1694—covering all 15 priority provenances via born-digital coordinate extractions of Cook (2010), visually verified scans of Vázquez de Espinosa (c. 1629), Toledo’s 1575 <em>Tasa</em>, Miranda (1583), La Gasca (1549), Schjellerup’s transcription of the 1572–1582 Leymebamba manuscript (<code>BNL Ms. A585</code>), and verbatim Spanish transcriptions of colonial khipu audits.<sup class="fn-ref" id="fnref-4"><a href="#fn-4">4</a></sup>
+      </p>
+
+      <p>
+        <strong>Calibration revealed an information-theoretic limit on aggregate matching.</strong> Before running any discovery sweep, we calibrated a five-mode matching engine—covering vector alignment, bundle-level moiety splits, nested sum-trees, color/twist category partitions, and periodic column sums—against the 1670 San Pedro de Corongo benchmark and twelve published inter-khipu accounting controls. On the Santa Valley benchmark, independent reconciliation of OKR cord <code>3021791</code> (<code>KH0326</code> ord. 73, where a long knot carries <code>NUM_TURNS = 0.0</code> alongside Gary Urton’s recorded <code>knot_value_type = 6</code>) raised the raw first-column sum across the 133 full groups from 354 to 360 pesos (364 including the partial four-cord row, against 367 assessed pesos). The Santa bundle ranked first out of 512 matched synthetic rolls and 3,722 real views, yet 7,099 of 3,999,999 matched random draws still achieved comparable three-component fit (<em>p</em><sub>numeric</sub> = 0.001775). Without the paywalled individual names and color tables, three aggregate summary numbers simply do not carry enough entropy to clear a one-in-a-million multiple-testing gate on their own.
+      </p>
+
+      <p>
+        <strong>Across 286,927,281 colonial hypotheses, no new match survived verification.</strong> Pushing past the aggregate calibration hold, we swept all 604 eligible khipus and 78 multi-khipu bundles against all 3,722 colonial views—including physical sub-sections, 1,781 subsidiary-cord representations, 26.2 million sliding start positions, and semestral (<code>&times;0.5</code> / <code>&times;2</code>) fiscal scaling—followed by 118.2 million fixed-budget Monte Carlo draws on leading outliers. Every apparent raw leader collapsed under stricter auditing: preserving repeated amounts and colonial rounding elevated the smallest top-30 <em>p</em>-value to 0.00039, while the strongest geographic lead (Huacho <code>KH0469</code>/<code>KH0470</code> against the 1549 Andajes tribute roll) weakened to <em>p</em> = 0.0189 once weekly egg quotas and seasonal labor were separated from annual goods. Given that fewer than 1,500 khipus survive worldwide—most undated and unprovenanced—a clean negative result across digitized colonial censuses is historically expected and establishes a rigorous baseline against accidental numerology.
+      </p>
+    </section>
+
+    <!-- ====================================================================
+         02. Berlin Pair
+         ==================================================================== -->
+    <section class="reading-col">
+      <h2 id="berlin-pair">02 &nbsp;A hidden Pachacamac ledger in Berlin</h2>
+
+      <p>
+        <strong>While the documentary sweep came back empty, the same calibrated engine lit up the cross-museum khipu catalog.</strong> Because all twelve published inter-khipu controls (Puruchuco’s three-tier hierarchy, Inkawasi’s paired chili accounts, and Lluta/Mollepampa) had passed with zero exceedances in 19,999 permutations each, we launched an exhaustive 604 &times; 604 sweep (<code>364,212</code> directed comparisons) across the Open Khipu Repository.<sup class="fn-ref" id="fnref-5"><a href="#fn-5">5</a></sup> After excluding 14 previously published or catalog-noted pairs—including newly reported pairs from a December 2026 arXiv preprint<sup class="fn-ref" id="fnref-6"><a href="#fn-6">6</a></sup>—two striking, previously unlinked accounting relationships stood out.
+      </p>
+
+      <p>
+        <strong>Two physically distinct khipus in Berlin’s Ethnologisches Museum share an unmistakable ten-chapter numerical sequence.</strong> The first, <code>KH0118</code> (<code>VA42527</code>, <code>AS104</code>), is a compact 21-cord monochrome white khipu (55.5 cm Z-twist primary cord) recorded as originating from <strong>Pachacamac</strong> on Peru’s central coast. The second, <code>KH0471</code> (<code>VA 66837</code>, <code>UR234</code>), is a much larger 98-cord multi-colored specimen (78.0 cm S-twist primary cord, six dye codes) with <strong>no recorded findspot</strong> and only a single inventory-table citation in published literature.<sup class="fn-ref" id="fnref-7"><a href="#fn-7">7</a></sup> Despite their different primary-cord twists, cord counts, and knot-direction conventions—ruling out any possibility of a duplicate database entry—the first white header cord of each of <code>KH0471</code>’s first ten eight-cord clusters reproduces <code>KH0118</code> ordinals 8 through 17 verbatim.
+      </p>
+    </section>
+
+    <!-- FIGURE 1: Interactive Berlin Cl 1-10 Header Alignment -->
+    <div class="media-col">
+      <figure class="fig-frame">
+        <div class="fig-panel">
+          <div class="fig-header">
+            <h3 class="fig-title">Berlin Pachacamac alignment: KH0118 (VA42527) &harr; KH0471 (VA 66837)</h3>
+            <span class="fig-stat">Bonferroni p &le; 2.28 &times; 10<sup>&minus;15</sup></span>
+          </div>
+          <p class="fig-subtitle">
+            Ten consecutive white, verso, S-ply cords on KH0118 (#8&ndash;#17) aligned against the leading header cord of Clusters 1&ndash;10 on KH0471 (#1, #9, &hellip;, #73). Click or hover any chapter to inspect raw SQLite cord records.
+          </p>
+          <div class="fig-legend">
+            <span class="legend-item"><span class="legend-dot" style="background:#629987"></span>Exact 4-digit match (7)</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#d4902a"></span>Single-tier swap: 3102 &harr; 3012 (1)</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#6a9bcc"></span>Broken stub reconstructed (2)</span>
+            <span class="legend-item"><span class="legend-square" style="background:#e5dfd2;border:1px solid #b0aea5"></span>Dyed 7-cord followers (KH0471)</span>
+          </div>
+          <div class="fig-svg-wrap" id="fig1Container"></div>
+          <div class="fig-inspector" id="fig1Inspector">
+            <span><strong>Cluster 3 (#10 &harr; #17):</strong> Single place-value shift between <code>3102</code> (S&times;1 at 100s) and <code>3012</code> (S&times;1 at 10s), with identical thousands (3) and units (2). Hover any chapter above to inspect.</span>
+            <span class="fig-inspector-meta">khipu.db &middot; KHIPU_ID 1000048 &amp; 1000544</span>
+          </div>
+          <details class="video-disclosure">
+            <summary>&#9656; Watch 13-second step-by-step reconstruction video (1280&times;720 MP4)</summary>
+            <video controls playsinline preload="metadata" src="assets/fig4_berlin_reconstruction_anim.mp4"></video>
+          </details>
+        </div>
+        <figcaption class="fig-caption">
+          <strong>Figure 1:</strong> Cord-by-cord comparison of <code>KH0118</code> ordinals 8&ndash;17 against <code>KH0471</code> Clusters 1&ndash;10 headers, queried directly from <code>khipu.db</code>. Every matched header shares white cotton dye (<code>W</code>), verso attachment (<code>V</code>), and S-ply spin (<code>S</code>). Six of the seven matched four-digit values occur on no other khipu in the 619-record OKR corpus. The only two non-matching intact-header positions are physically broken stubs at <code>#41</code> (6.5 cm) and <code>#73</code> (8.0 cm), whose destroyed totals reconstruct as <code>2016</code> and <code>2178</code>.
+        </figcaption>
+      </figure>
+    </div>
+
+    <section class="reading-col">
+      <p>
+        <strong>The alignment recovers a lost museum provenance and reconstructs two destroyed cords.</strong> Across Clusters 1 through 10, seven four-digit values match to the single unit (<code>2007, 2080, 2247, 2578, 3419, 3159, 1407</code>). At Cluster 3, <code>KH0118</code> records <code>3102</code> while <code>KH0471</code> records <code>3012</code>—identical thousands and units separated by a single decimal-tier displacement (100 vs. 10). The only two remaining positions—Clusters 6 and 10—are broken stubs on <code>KH0471</code> terminating at 6.5 cm and 8.0 cm with no surviving knot rows, allowing us to reconstruct their original entries directly from <code>KH0118</code> as <code>2016</code> and <code>2178</code>. Crucially, the seven colored follower cords inside each <code>KH0471</code> cluster do <em>not</em> sum to the cluster header (exceeding it in five of eight intact clusters even with broken dark-brown cords at position 4), indicating that <code>KH0471</code> pairs each summary figure from <code>KH0118</code> with an accompanying multi-variable account rather than a strict additive breakdown.
+      </p>
+    </section>
+
+    <!-- ====================================================================
+         03. Physical Knot Heights Expose Two Database Errors
+         ==================================================================== -->
+    <section class="reading-col">
+      <h2 id="okr-errata">03 &nbsp;Physical knot heights expose database errors</h2>
+
+      <p>
+        <strong>Independent red-team auditing uncovered a second, complete ten-cord mirror on the tail of <code>KH0471</code>.</strong> Immediately after the ten eight-cord chapters, <code>KH0471</code> carries two all-white five-cord clusters (Clusters 11 and 12, ordinals 81–90). Comparing those ten cords position-for-position against <code>KH0118</code>’s final two five-cord groups (Groups 3 and 4, ordinals 12–21) revealed that <em>every single cord</em> mirrors <code>KH0118</code> in exact order. Alongside repeats of <code>3159</code> (<code>#84</code>) and <code>1407</code> (<code>#85</code>), ordinal 89 yields a brand-new exact match—<strong><code>1385</code></strong>—that had escaped the initial header-only sweep, while four broken stubs preserve every surviving upper digit (<code>25[xx]</code> for <code>2578</code>, <code>3[xxx]</code> for <code>3419</code>, <code>2[xxx]</code> for <code>2178</code>, and <code>23[xx]</code> for <code>2329</code>).
+      </p>
+
+      <p>
+        <strong>Raw vertical knot measurements catch two place-value coding errors in Harvard’s database.</strong> On <code>KH0471</code> Clusters 11 and 12, physical knot heights measured down from the primary cord (<code>knot_cluster.START_POS</code>) fall into four razor-sharp horizontal decimal bands: thousands at <code>5.5&ndash;6.5 cm</code>, hundreds at <code>11.0&ndash;12.5 cm</code>, tens at <code>18.0&ndash;19.0 cm</code>, and units at <code>24.0&ndash;25.0 cm</code>. Yet two cords sitting right inside the tens band were misassigned to the hundreds tier during digitization: cord <code>#82</code> (<code>S&times;1</code> at <code>18.5 cm</code>, broken at <code>24.0 cm</code>) was entered as <code>2100</code> instead of <strong><code>201[x]</code></strong> (matching <code>KH0118 = 2016</code>), and cord <code>#87</code> (<code>S&times;8</code> at <code>19.0 cm</code> and <code>L(6)</code> at <code>25.0 cm</code>) was entered as <code>2806</code> instead of <strong><code>2086</code></strong> (matching <code>KH0118 = 2085</code> within a single long-knot turn).<sup class="fn-ref" id="fnref-8"><a href="#fn-8">8</a></sup>
+      </p>
+    </section>
+
+    <!-- FIGURE 2: Quantitative Physical Knot Height cm Plot -->
+    <div class="media-col">
+      <figure class="fig-frame">
+        <div class="fig-panel">
+          <div class="fig-header">
+            <h3 class="fig-title">Physical knot heights on KH0471 Clusters 11&ndash;12 vs. KH0118 Groups 3&ndash;4</h3>
+            <span class="fig-stat">2 OKR place-value errata exposed</span>
+          </div>
+          <p class="fig-subtitle">
+            Vertical distance from the primary cord (<code>START_POS</code>, cm) for every surviving knot cluster on <code>KH0471</code> ordinals 81&ndash;90. Shaded bands show the empirical decimal tiers; hover any cord to compare SQLite coding against physical position.
+          </p>
+          <div class="fig-legend">
+            <span class="legend-item"><span class="legend-dot" style="background:#629987"></span>Exact 4-digit match (3159, 1407, 1385)</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#d97757"></span>OKR tier coding error (#82 @ 18.5 cm, #87 @ 19.0 cm)</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#5e5d59"></span>Broken cord matching surviving upper digits</span>
+          </div>
+          <div class="fig-svg-wrap" id="fig2Container"></div>
+          <div class="fig-inspector" id="fig2Inspector">
+            <span><strong>OKR Error #2 &middot; Cord #87 (CORD_ID 3048056):</strong> Knot cluster <code>S&times;8</code> sits at <code>19.0 cm</code>—squarely inside the 18&ndash;19 cm tens band—with an empty hundreds band (11&ndash;12.5 cm) and <code>L(6)</code> at <code>25.0 cm</code>. Physical reading is <code>2086</code> (vs. OKR <code>2806</code>; KH0118 #18 = <code>2085</code>).</span>
+            <span class="fig-inspector-meta">Click or hover cords #81&ndash;#90</span>
+          </div>
+        </div>
+        <figcaption class="fig-caption">
+          <strong>Figure 2:</strong> Measured vertical knot positions (<code>START_POS</code>, in centimeters from the primary cord) across all ten cords of <code>KH0471</code> Clusters 11 and 12 (ordinals 81&ndash;90), aligned against <code>KH0118</code> ordinals 12&ndash;21. Dashed stems denote broken terminations (<code>TERMINATION = 'B'</code>) at their recorded cord length. Both <code>#82</code> and <code>#87</code> exhibit empty hundreds tiers (11&ndash;12.5 cm) and occupied tens tiers (18.5 cm and 19.0 cm), establishing objective physical evidence of place-value misassignment independent of <code>KH0118</code>.
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- ====================================================================
+         04. Inkawasi Three-Tier Peanut Storehouse Ledger
+         ==================================================================== -->
+    <section class="reading-col">
+      <h2 id="inkawasi-triad">04 &nbsp;A missing feeder ledger at Inkawasi Unit 20N</h2>
+
+      <p>
+        <strong>Our second discovery connects three khipus excavated beneath peanuts in the exact same Inca storehouse room.</strong> During excavations at the administrative storage complex of Inkawasi (Cañete Valley, Peru), Alejandro Chu and Gary Urton uncovered a cache of fourteen khipus inside Sector A, Subsector 1, Unit 20N.<sup class="fn-ref" id="fnref-9"><a href="#fn-9">9</a></sup> Prior publications established that two of these cords—<code>KH0502</code> (<code>UR266</code>, excavation unit UE 12) and <code>KH0514</code> (<code>UR275</code>, UE 19)—carry parallel four-digit accounts reflecting state storehouse accounting and fixed-deduction taxation. A third khipu from the same 14-object peanut deposit, <code>KH0517</code> (<code>UR278</code>, <code>#13833-2014</code>, UE 16), was cataloged solely for its unusual nine-cord groupings, with no published link to either account.
+      </p>
+
+      <p>
+        <strong>Every one of <code>KH0517</code>’s first 21 consecutive data groups reconciles physically with <code>KH0502</code> and <code>KH0514</code>.</strong> Summing each nine-cord group on <code>KH0517</code> produces eleven exact four-digit matches in strict sequential order on <code>KH0502</code> (<code>3618, 1506, 1384, 2919, 2089, 1842, 1876, 2229, 4273, 2950, 1278</code>), seven of which simultaneously match the cluster leaders of <code>KH0514</code> at a constant four-group offset. Auditing the remaining ten groups directly against raw SQLite knot records accounts for every discrepancy without hand-waving: four differ by exactly <code>&plusmn;1</code> at physical Inkawasi compound long-plus-figure-eight knots (<code>L + E(1)</code>)—including Group 14 (<code>3095</code> vs. <code>3096</code>), where both <code>KH0502 #69</code> and <code>KH0514 #45</code> literally tie <code>3095 + E(1)</code>, and Group 18 (<code>2115</code> vs. <code>2114</code>), where a yellow-brown subsidiary cord of <code>94</code> on <code>KH0502 #86</code> bridges the gap to <code>KH0514 = 2020</code>. Four shortfalls sit directly on broken stubs or explicit curator notes reading <code>CORD_NOTES = 'untied'</code>, and two reflect clean hundreds-tier shifts (<code>&minus;100</code> and <code>+300</code>).
+      </p>
+    </section>
+
+    <!-- FIGURE 3: Interactive 21-Group Inkawasi Reconciliation with Filter Pills -->
+    <div class="media-col">
+      <figure class="fig-frame">
+        <div class="fig-panel">
+          <div class="fig-header">
+            <h3 class="fig-title">Inkawasi Unit 20N: KH0517 nine-cord group sums vs. KH0502 &amp; KH0514 leaders</h3>
+            <span class="fig-stat">21 / 21 consecutive groups reconciled</span>
+          </div>
+          <p class="fig-subtitle">
+            Comparison of each 9-cord group sum on <code>KH0517</code> (bars) against the corresponding leader on <code>KH0502</code>/<code>KH0514</code> (horizontal cap marks). Click legend items to filter by audit category, or hover any bar to inspect all nine constituent cords.
+          </p>
+          <div class="fig-legend" id="fig3Legend">
+            <button class="legend-item is-selected" data-filter="all" type="button"><span class="legend-dot" style="background:#141413"></span>All groups (21)</button>
+            <button class="legend-item" data-filter="exact" type="button"><span class="legend-dot" style="background:#629987"></span>Exact 4-digit match (11)</button>
+            <button class="legend-item" data-filter="compound_le" type="button"><span class="legend-dot" style="background:#d4902a"></span>&plusmn;1 L+E(1) compound knot (4)</button>
+            <button class="legend-item" data-filter="broken_untied" type="button"><span class="legend-dot" style="background:#d97757"></span>Broken / untied stub (4)</button>
+            <button class="legend-item" data-filter="hundreds_shift" type="button"><span class="legend-dot" style="background:#827dbd"></span>Exact hundreds shift (2)</button>
+          </div>
+          <div class="fig-svg-wrap" id="fig3Container"></div>
+          <div class="fig-inspector" id="fig3Inspector">
+            <span><strong>Group 8 (KH0517 #64&ndash;#72 &rarr; KH0502 #40 &amp; KH0514 #17):</strong> Nine <code>AB</code> light-brown cords (<code>342 + 342 + 131 + 131 + 231 + 221 + 231 + 130 + 117</code>) sum to <strong>1,876</strong>—matching both master ledgers to the single unit.</span>
+            <span class="fig-inspector-meta">Hover any group G1&ndash;G22</span>
+          </div>
+          <details class="video-disclosure">
+            <summary>&#9656; Watch 14-second nine-cord summing animation (1280&times;720 MP4)</summary>
+            <video controls playsinline preload="metadata" src="assets/fig5_inkawasi_summing_anim.mp4"></video>
+          </details>
+        </div>
+        <figcaption class="fig-caption">
+          <strong>Figure 3:</strong> Complete reconciliation of Groups 1&ndash;20 and Group 22 (aligned across the one-cord divider G21) of <code>KH0517</code> (<code>UR278</code>) against <code>KH0502</code> (<code>UR266</code>) and <code>KH0514</code> (<code>UR275</code>). Ten of the eleven exact four-digit sums appear on no other khipu in OKR. Hatched vertical caps on G5, G9, G11, and G16 show the exact shortfall attributable to broken stubs or cords annotated <code>untied</code> in SQLite.
+        </figcaption>
+      </figure>
+    </div>
+
+    <section class="reading-col">
+      <p>
+        <strong>Including Level-2 subsidiary cords resolves an apparent contradiction in the storehouse hierarchy.</strong> During our initial sweep, checking only Level-1 follower cords on <code>KH0514</code> appeared to weaken a strict three-tier accounting interpretation: only one of the seven overlapping clusters summed exactly to its white header cord. Independent red-team inspection caught why: the initial script had omitted <code>KH0514</code>’s thirteen Level-2 subsidiary cords attached to those followers. Once the subsidiaries are included, Clusters 3 (<code>1,831 + 11 = 1,842</code>) and 4 (<code>1,842 + 34 = 1,876</code>) snap to exact zero residual alongside Clusters 8, 10, and 16&ndash;25, Cluster 2 moves from <code>&minus;20</code> to <code>+1</code>, and every single remaining shortfall (Clusters 5, 6, 7, and 12) carries one or more <strong>physically broken dark-brown (<code>KB</code>/<code>MB</code>) Level-2 subsidiary stubs</strong>—an observation that independently corroborates Contreras’s December 2026 material-science finding of iron-mordant hydrolysis breakage in dark-dyed cotton cords.<sup class="fn-ref" id="fnref-10"><a href="#fn-10">10</a></sup>
+      </p>
+    </section>
+
+    <!-- FIGURE 4: KH0514 3-Tier Closure Before vs After L2 Subsidiaries -->
+    <div class="media-col">
+      <figure class="fig-frame">
+        <div class="fig-panel">
+          <div class="fig-header">
+            <h3 class="fig-title">Three-tier closure on KH0514: effect of Level-2 subsidiary cords</h3>
+            <span class="fig-stat">Residual before vs. after L2 subsidiaries</span>
+          </div>
+          <p class="fig-subtitle">
+            Difference between follower sums and cluster leader on <code>KH0514</code> (<code>UR275</code>) using Level-1 followers only (muted dots) versus Level-1 followers plus Level-2 subsidiaries (mineral dots). Clay dots mark clusters with broken dark-brown L2 stubs on the residual gap.
+          </p>
+          <div class="fig-legend">
+            <span class="legend-item"><span class="legend-dot" style="background:#b0aea5"></span>Level-1 followers only</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#629987"></span>With L2 subsidiaries (exact 0 closure)</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#d97757"></span>Broken dark-brown (KB/MB) L2 stub on gap</span>
+          </div>
+          <div class="fig-svg-wrap" id="fig4Container"></div>
+          <div class="fig-inspector" id="fig4Inspector">
+            <span><strong>Worked 3-tier trace &middot; Cluster 4 (KH0517 G8 &rarr; KH0514 Cl 4):</strong> Tier 0 nine-cord sum = <code>1,876</code> &rarr; Tier 1 leader <code>#17 = 1,876</code> &rarr; Tier 2 partition <code>47 (fixed tax) + 250 + 1,545 + 34 [L2 DB sub] = 1,876</code> (residual <strong>0</strong>).</span>
+            <span class="fig-inspector-meta">Hover any cluster row above</span>
+          </div>
+        </div>
+        <figcaption class="fig-caption">
+          <strong>Figure 4:</strong> Accounting closure residuals (<code>followers &minus; leader</code>) across 15 audited clusters of <code>KH0514</code>. Incorporating Level-2 subsidiaries closes Clusters 3, 4, 8, 10, 16, 17, 18, 20, 22, and 24 to exact zero, while Cluster 2 closes within <code>+1</code> on a broken subsidiary reading. Every remaining negative gap (Clusters 5, 6, 7, and 12) has broken dark-brown (<code>KB</code>/<code>MB</code>) Level-2 stubs directly attached.
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- ====================================================================
+         05. Statistical Verification and Null Models
+         ==================================================================== -->
+    <section class="reading-col">
+      <h2 id="statistics">05 &nbsp;Statistical verification and null models</h2>
+
+      <p>
+        <strong>A subtle pitfall in permutation testing initially masked the strength of both discoveries.</strong> In our first inter-khipu sweep, both the Berlin and Inkawasi leads easily cleared broad all-pendant Bonferroni thresholds (<em>p</em><sub>bonf</sub> = 2.86 &times; 10<sup>&minus;5</sup> and 5.66 &times; 10<sup>&minus;6</sup>), yet a secondary "head-only" sensitivity test returned Bonferroni <em>p</em> = 1.0. Auditing the code exposed a classic combinatorial degeneracy: permuting only the target khipu’s <em>existing</em> ten observed cluster headers conditions on the two artifacts already sharing the exact same seven four-digit numbers, throwing away all value-coincidence information. With <code>M = 53,174,952</code> comparisons across the full search grid, the smallest achievable permutation probability is <code>1 / 10! = 2.76 &times; 10<sup>&minus;7</sup></code>, producing a mathematical floor of <code>53.17M / 10! = 14.65 &gt; 1.0</code>—making Bonferroni rejection impossible even for a ten-for-ten cryptographic hash.<sup class="fn-ref" id="fnref-11"><a href="#fn-11">11</a></sup>
+      </p>
+
+      <p>
+        <strong>Under non-degenerate empirical 4-digit head nulls, both discoveries clear full-grid Bonferroni by more than twelve orders of magnitude.</strong> To measure how rare exact four-digit coincidences genuinely are across Andean cluster leaders—without allowing small-integer collisions to inflate surprise—we built leave-out empirical pools drawn exclusively from four-digit (<code>&ge; 1,000</code>) cluster headers across the entire OKR SQLite database (<em>N</em> = 348 for Berlin; <em>N</em> = 312 for Inkawasi). Even while charging the entire <code>53,174,952</code> Bonferroni penalty and ignoring <code>KH0471</code> Clusters 11&ndash;12, the <code>3102/3012</code> swap, and all <code>&plusmn;1</code>/broken Inkawasi groups, the Berlin pair yields <strong><em>p</em><sub>raw</sub> &le; 4.29 &times; 10<sup>&minus;23</sup></strong> (<strong><em>p</em><sub>bonf</sub> &le; 2.28 &times; 10<sup>&minus;15</sup></strong>) and Inkawasi yields <strong><em>p</em><sub>raw</sub> &le; 1.09 &times; 10<sup>&minus;22</sup></strong> (<strong><em>p</em><sub>bonf</sub> &le; 5.78 &times; 10<sup>&minus;15</sup></strong>).
+      </p>
+
+      <p>
+        <strong>An orthogonal boundary-randomization test confirms the Inkawasi nine-cord groupings directly.</strong> Independently of any cross-corpus value model, we took <code>KH0517</code>’s actual 150 pendant values across Groups 1&ndash;17 and randomly permuted them 200,000 times (<code>seed = 2026</code>) while preserving the exact physical group sizes (nine cords per block, six in Group 16). Across all 200,000 random regroupings, 91.0% produced zero matches to <code>KH0502</code>, and the maximum ever reached was <strong>3 out of 17</strong> (22 trials; zero trials reached 4 or more)—compared with <strong>11 out of 17</strong> exact matches on the true physical boundaries (empirical <em>p</em> &lt; 5 &times; 10<sup>&minus;6</sup>).
+      </p>
+    </section>
+
+    <!-- FIGURE 5: Side-by-Side Statistical Rigor & 200k Shuffle Histogram -->
+    <div class="media-col media-pair">
+      <figure class="fig-frame">
+        <div class="pair-grid">
+          <div class="fig-panel">
+            <div class="fig-header">
+              <h3 class="fig-title">Significance ladder across sweeps</h3>
+              <span class="fig-stat">&minus;log<sub>10</sub>(p)</span>
+            </div>
+            <p class="fig-subtitle">
+              Comparison of raw and full-grid Bonferroni-corrected surprise against the 53.17M-comparison gate (&alpha; = 0.01).
+            </p>
+            <div class="fig-legend">
+              <span class="legend-item"><span class="legend-dot" style="background:#629987"></span>Bonferroni-corrected</span>
+              <span class="legend-item"><span class="legend-dot" style="background:#d97757"></span>Raw 4-digit head bound</span>
+              <span class="legend-item"><span class="legend-dot" style="background:#b0aea5"></span>Null / rejected sweep</span>
+            </div>
+            <div class="fig-svg-wrap" id="fig5aContainer"></div>
+          </div>
+
+          <div class="fig-panel">
+            <div class="fig-header">
+              <h3 class="fig-title">Physical boundary randomization</h3>
+              <span class="fig-stat">N = 200,000 trials</span>
+            </div>
+            <p class="fig-subtitle">
+              Exact matches to <code>KH0502</code> when randomly shuffling <code>KH0517</code>’s 150 cords across identical group sizes.
+            </p>
+            <div class="fig-legend">
+              <span class="legend-item"><span class="legend-dot" style="background:#b0aea5"></span>Random regroupings (max 3/17)</span>
+              <span class="legend-item"><span class="legend-dot" style="background:#d97757"></span>Observed physical boundaries (11/17)</span>
+            </div>
+            <div class="fig-svg-wrap" id="fig5bContainer"></div>
+          </div>
+        </div>
+        <figcaption class="fig-caption">
+          <strong>Figure 5:</strong> <em>Left:</em> Logarithmic significance ladder comparing 512 adversarial decoys (0 false positives across 4.77M cells), the 286.9M-hypothesis colonial documentary sweep (0 Bonferroni survivors), and the two confirmed inter-khipu discoveries under non-degenerate four-digit OKR head nulls. <em>Right:</em> Seeded NumPy randomization (<code>seed = 2026</code>, <code>N = 200,000</code>) of <code>KH0517</code> G1&ndash;G17 pendants: <code>0</code> hits occurred 182,046 times, <code>1</code> hit 17,169 times, <code>2</code> hits 763 times, <code>3</code> hits 22 times, and <code>&ge;4</code> hits zero times, versus <code>11</code> exact matches on the true cord boundaries.
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- ====================================================================
+         06. Multi-Agent Coordination
+         ==================================================================== -->
+    <section class="reading-col">
+      <h2 id="agent-team">06 &nbsp;How multi-agent coordination shaped the findings</h2>
+
+      <p>
+        <strong>The entire pipeline—from SQLite ingestion and archival harvesting to adversarial red-teaming—ran in 99 minutes across two distinct frontier model families.</strong> A lead coordinator (Gemini 4 Neon) steered seven specialized Antigravity subagents alongside four headless sessions of GPT-6.3-Astra (<code>codex exec</code> at <code>max</code> reasoning). To prevent parallel workers from duplicating archive queries or overwriting shared state, every agent coordinated through an OS-atomic claim-and-note protocol (<code>scripts/board.py</code>, using exclusive <code>O_CREAT | O_EXCL</code> locks and immutable timestamped note files). Across 1,399 logged tool calls, 12 tasks, and 36 board notes, zero lock collisions occurred.<sup class="fn-ref" id="fnref-12"><a href="#fn-12">12</a></sup>
+      </p>
+
+      <p>
+        <strong>Cross-model friction proved more valuable than raw speed.</strong> Three specific disagreements between agents directly produced our strongest results. First, during calibration, Astra wrote an independent SQLite audit script and flagged a six-point discrepancy at <code>KH0326</code> cord <code>3021791</code> (<code>NUM_TURNS = 0.0</code> vs. <code>knot_value_type = 6</code>); the coordinator verified the raw row and dispatched the benchmark subagent to reconcile it to zero conflicts within four minutes. Second, after passing all 49 calibration tests, Astra placed the colonial sweep on hold because Santa Valley’s three-number aggregate floor missed <em>p</em> &lt; 10<sup>&minus;6</sup>; overriding that overly conservative hold while simultaneously launching a second Astra session on the 604 &times; 604 inter-khipu grid is what surfaced both Berlin and Inkawasi. Third, our independent red-team auditor challenged Astra’s own "no confirmed discovery" conclusion—catching the omitted Level-2 subsidiaries on <code>KH0514</code>, exposing the degenerate <code>10!</code> permutation floor, and discovering the ten-cord mirror and OKR coding errors on <code>KH0471</code> Clusters 11 and 12.
+      </p>
+    </section>
+
+    <!-- FIGURE 6: Multi-Agent Timeline Swimlane -->
+    <div class="media-col">
+      <figure class="fig-frame">
+        <div class="fig-panel">
+          <div class="fig-header">
+            <h3 class="fig-title">99-minute multi-agent execution timeline and cross-model checkpoints</h3>
+            <span class="fig-stat">1,399 tool calls &middot; 0 lock collisions</span>
+          </div>
+          <p class="fig-subtitle">
+            Parallel execution across Gemini 4 Neon (Coordinator &amp; Subagents) and Headless GPT-6.3-Astra (<code>codex exec</code>) on Dec 15&ndash;16, 2026 (UTC). Hover milestone markers for verbatim coordination events.
+          </p>
+          <div class="fig-legend">
+            <span class="legend-item"><span class="legend-dot" style="background:#629987"></span>Headless GPT-6.3-Astra (max)</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#6a9bcc"></span>Neon Subagents (Research / Audit)</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#d97757"></span>Cross-model catch / Steerer override</span>
+          </div>
+          <div class="fig-svg-wrap" id="fig6Container"></div>
+          <div class="fig-inspector" id="fig6Inspector">
+            <span><strong>23:33 UTC &middot; Steerer Override:</strong> Astra placed <code>KHP-06</code> on hold over Santa’s 3-feature aggregate floor despite 49/49 passing tests. Neon overrode the hold, resumed Astra on <code>KHP-06A</code>, and launched a second Astra worker on <code>KHP-06B</code> (604&times;604 grid).</span>
+            <span class="fig-inspector-meta">Full 180-event log in timeline/MISSION_TIMELINE.md</span>
+          </div>
+        </div>
+        <figcaption class="fig-caption">
+          <strong>Figure 6:</strong> Chronological swimlane of the end-to-end campaign from initial repository setup (<code>22:38 UTC</code>) to confirmed red-team verdict (<code>00:17 UTC</code>). Every cross-agent handoff, dead-end log, and blocker resolution was persisted in immutable files and reconstructed deterministically from conversation transcripts and Codex JSONL streams.
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- ====================================================================
+         07. Downloads, Code, and Reproducibility
+         ==================================================================== -->
+    <section class="reading-col">
+      <h2 id="downloads">07 &nbsp;Downloads, code, and reproducibility</h2>
+
+      <p>
+        Every claim, cord table, statistical bound, and figure in this study reproduces locally from the pinned Open Khipu Repository SQLite release (<code>khipulab/open-khipu-repository@4039ca5</code>) and the open colonial transcriptions bundled in this repository. All 70 regression tests pass on Python 3.10+ with NumPy.
+      </p>
+
+      <div class="download-grid">
+        <a class="download-item" href="../reports/khp07b_redteam_audit.md">
+          <span class="download-item-title">Independent Red-Team Audit (KHP-07B)</span>
+          <span class="download-item-desc">Raw SQLite knot checks, novelty audit through Dec 2026, cm-height tables</span>
+        </a>
+        <a class="download-item" href="../reports/khp06b_interkhipu_report.md">
+          <span class="download-item-title">Inter-Khipu 604&times;604 Sweep (KHP-06B)</span>
+          <span class="download-item-desc">Full 364,212-pair report, 12/12 control replications, top 30 JSON</span>
+        </a>
+        <a class="download-item" href="../reports/khp06a_sweep_report.md">
+          <span class="download-item-title">Colonial Rosetta Sweep (KHP-06A)</span>
+          <span class="download-item-desc">286.9M hypotheses, 118.2M fixed MC draws, systematic null audit</span>
+        </a>
+        <a class="download-item" href="../timeline/MISSION_TIMELINE.md">
+          <span class="download-item-title">Full Multi-Agent Timeline</span>
+          <span class="download-item-desc">180 chronological UTC events, steering prompts, and verbatim handoffs</span>
+        </a>
+        <a class="download-item" href="../reports/okr_profile.md">
+          <span class="download-item-title">OKR Corpus Profile (KHP-01)</span>
+          <span class="download-item-desc">619 khipus, 300,095 reconciled rows, Top 15 provenance rankings</span>
+        </a>
+        <a class="download-item" href="../outreach/01_jon_clindaniel_and_okr_github_issue.md">
+          <span class="download-item-title">OKR Errata &amp; Researcher Outreach</span>
+          <span class="download-item-desc">Prepared data-errata report and museum verification inquiries</span>
+        </a>
+      </div>
+
+      <div class="code-card">
+        <div class="code-card-head">
+          <span>Reproduction commands</span>
+          <button class="copy-btn" data-copy="reproCode" type="button">Copy</button>
+        </div>
+        <pre id="reproCode"># Run the complete 70-test verification suite (uses tracked canonical OKR gzip)
+python3 -m pytest -q tests/
+
+# Re-run the Santa Valley 1670 audit and 5-mode calibration benchmarks
+python3 -m src.matcher.audit
+python3 -m src.matcher.calibrate --seed 1670 --decoys 512 --trials 3999999
+
+# Re-export interactive website figures directly from raw khipu.db
+python3 src/export_site_data.py --db /path/to/khipu.db</pre>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         08. Contributors & Verification Status
+         ==================================================================== -->
+    <section class="reading-col">
+      <h2 id="contributors">08 &nbsp;Contributors and verification status</h2>
+
+      <p class="contributors-prose">
+        Research direction, experimental framing, and editorial oversight were provided by the project investigator. Multi-agent orchestration, colonial archival harvesting, benchmark curation, independent red-team auditing, and editorial visualization were executed with Gemini 4 Neon and specialized subagents; Open Khipu Repository ingestion, five-mode statistical calibration, the 286.9-million-hypothesis colonial sweep, and the 364,212-pair cross-museum sweep were executed with headless GPT-6.3-Astra (Codex CLI). All primary khipu measurements derive from the Open Khipu Repository (Jon Clindaniel, Gary Urton, Carrie Brezine, Robert and Marcia Ascher, Hugo Pereyra, and contributors) and published colonial ethnohistorical editions cited in the footnotes.
+      </p>
+
+      <p>
+        <strong>Pending physical and archival verification.</strong> Statistical alignment and database errata established from digital records cannot substitute for direct physical inspection. Prior to formal journal submission, two external confirmations remain essential: checking the historical accession register (<em>Eingangsbuch</em>) and object photographs for <code>V A 66837</code> at the Ethnologisches Museum Berlin to confirm collector provenance and physical knot heights on cords <code>#82</code> and <code>#87</code>, and reviewing original Inkawasi Unit 20N excavation photographs with project archaeologists to confirm <code>KH0517</code>’s compound knots and <code>KH0514</code>’s broken dark-brown Level-2 stubs.
+      </p>
+    </section>
+
+    <!-- ====================================================================
+         09. Suggested Citation
+         ==================================================================== -->
+    <section class="reading-col">
+      <h2 id="citation">09 &nbsp;Suggested citation</h2>
+
+      <div class="code-card">
+        <div class="code-card-head">
+          <span>BibTeX</span>
+          <button class="copy-btn" data-copy="bibtexCode" type="button">Copy</button>
+        </div>
+        <pre id="bibtexCode">@misc{khipu_accounting_study_2026,
+  title        = {Hidden Ledgers in the Open Khipu Repository: Two Newly Identified Inka Accounting Hierarchies, Database Errata, and a 287-Million-Hypothesis Colonial Census Audit},
+  year         = {2026},
+  month        = dec,
+  howpublished = {Open reproducible research study and code archive},
+  note         = {Data derived from Open Khipu Repository (khipulab/open-khipu-repository@4039ca5)}
+}</pre>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Footnotes
+         ==================================================================== -->
+    <section class="reading-col footnotes-section" aria-label="Footnotes">
+      <h2 id="footnotes">Footnotes</h2>
+      <ol class="footnotes-list">
+        <li id="fn-1">
+          Standard reference surveys include Marcia Ascher and Robert Ascher, <em>Code of the Quipu</em> (1981), and Gary Urton, <em>Inka History in Knots: Reading Khipus as Primary Sources</em> (University of Texas Press, 2017).<a class="fn-back" href="#fnref-1" aria-label="Back to text">&hookleftarrow;</a>
+        </li>
+        <li id="fn-2">
+          Manuel Medrano and Gary Urton, &ldquo;Toward the Decipherment of a Set of Mid-Colonial Khipus from the Santa Valley, Peru,&rdquo; <em>Ethnohistory</em> 65(1): 1&ndash;23 (2018); refined by Mackinley FitzPatrick, &ldquo;New Insights on Cord Attachment and Social Hierarchy in Six Khipus from the Santa Valley, Peru,&rdquo; <em>Ethnohistory</em> 71(4): 443&ndash;469 (2024). Gary Urton (2001, <em>Latin American Antiquity</em> 12(2): 127&ndash;147) also proposed a single-aggregate demographic hypothesis linking Laguna de los Cóndores <code>KH0242</code> (<code>UR006</code>, 3,005 biennial knot sum) to Chachapoyas’s 3,000-tributary census; both sets are excluded from novel discovery claims in our sweep.<a class="fn-back" href="#fnref-2" aria-label="Back to text">&hookleftarrow;</a>
+        </li>
+        <li id="fn-3">
+          Pinned inputs: <code>khipulab/open-khipu-repository@4039ca5</code> (<code>data/khipu.db</code>) and <code>khipulab/renaming@d7b6208</code> (<code>renaming.csv</code>). Fifteen records are excluded from numeric discovery sweeps: seven data-entry-defect records (<code>KH0593&ndash;KH0599</code>, zero knots and zero colors), <code>KH0146</code> (zero cord-level knots/colors), and seven metadata-only records (<code>KH0601&ndash;KH0607</code>), leaving 604 eligible khipus.<a class="fn-back" href="#fnref-3" aria-label="Back to text">&hookleftarrow;</a>
+        </li>
+        <li id="fn-4">
+          Primary colonial sources parsed into canonical JSON include Noble David Cook (2010), <em>La catástrofe demográfica andina</em> (50 corregimientos, 586 repartimientos, 1,493 born-digital observations); Antonio Vázquez de Espinosa (c. 1629, Smithsonian 1948, 11 priority corregimientos visually verified against PDF scans); Viceroy Francisco de Toledo’s <em>Tasa de la Visita General</em> (1570&ndash;1575, Cook 1975); Cristóbal de Miranda (1583, Levillier Vol. IX); Pedro de La Gasca’s 1549 <em>Tasas</em> (Rostworowski); Inge Schjellerup (2005, Apéndice 14, <code>BNL Ms. A585</code>); <em>El Quipu Colonial</em> (Curatola &amp; de la Puente Luna 2013); and <em>Dando Cuentas</em> (UPO Sevilla 2021).<a class="fn-back" href="#fnref-4" aria-label="Back to text">&hookleftarrow;</a>
+        </li>
+        <li id="fn-5">
+          Known inter-khipu validation controls reproduced with 0/19,999 permutation exceedances: Puruchuco three-tier hierarchy (Urton &amp; Brezine 2005, <em>Science</em> 309: 1065&ndash;1067: <code>KH0300</code>, <code>KH0310</code>, <code>KH0301</code>, <code>KH0305</code>, <code>KH0303</code>, <code>KH0304</code>), Inkawasi chili pairs (Urton &amp; Chu 2015, 2019: <code>KH0491/KH0503</code>, <code>KH0492/KH0504</code>), and Lluta/Mollepampa (Thompson 2024: <code>KH0082/KH0083</code>).<a class="fn-back" href="#fnref-5" aria-label="Back to text">&hookleftarrow;</a>
+        </li>
+        <li id="fn-6">
+          Maria Contreras, &ldquo;Parallel Ledgers and Damaged Signs in a Digital Khipu Corpus: Detecting Inter-Museum Paired Khipus and Dark-Dye Breakage Bias Across 711 Records,&rdquo; <code>arXiv:2612.08613</code> (December 2026), whose Table 1 flags Berlin and Paris&ndash;Lima pairs including <code>KH0097/KH0586</code>, <code>KH0192/KH0469/KH0470</code>, and <code>KH0121/KH0473</code>. Neither <code>KH0118&harr;KH0471</code> nor <code>KH0517&rarr;KH0502/KH0514</code> appears in Contreras (2026), Medrano &amp; Khosla (2024/2025, <em>Latin American Antiquity</em>), Clindaniel (2019), or the Khipu Field Guide.<a class="fn-back" href="#fnref-6" aria-label="Back to text">&hookleftarrow;</a>
+        </li>
+        <li id="fn-7">
+          <code>KH0471</code> (<code>UR234</code>, <code>VA 66837</code>) was recorded by Gary Urton on April 24, 2013 and appears solely in the collection inventory table of Urton (2017), p. 261. <code>KH0118</code> (<code>AS104</code>, <code>VA42527</code>) was published by Ascher &amp; Ascher (1978, pp. 713&ndash;714) with Pachacamac provenance.<a class="fn-back" href="#fnref-7" aria-label="Back to text">&hookleftarrow;</a>
+        </li>
+        <li id="fn-8">
+          Exact SQLite records in <code>khipu.db</code>: <code>KH0471</code> ordinal 82 (<code>CORD_ID = 3048051</code>, length 24.0 cm, <code>TERMINATION = 'B'</code>) has <code>S&times;2</code> at <code>5.5 cm</code> and <code>S&times;1</code> at <code>18.5 cm</code>; ordinal 87 (<code>CORD_ID = 3048056</code>, length 35.5 cm) has <code>S&times;2</code> at <code>6.0 cm</code>, <code>S&times;8</code> at <code>19.0 cm</code>, and <code>L(6)</code> at <code>25.0 cm</code>. Full cluster-height tables appear in <code>reports/khp07b_redteam_audit.md</code>.<a class="fn-back" href="#fnref-8" aria-label="Back to text">&hookleftarrow;</a>
+        </li>
+        <li id="fn-9">
+          Gary Urton and Alejandro Chu, &ldquo;Accounting in the King’s Storehouse: The Inkawasi Khipu Archive,&rdquo; <em>Latin American Antiquity</em> 26(4): 512&ndash;529 (2015), Appendix I rows 13 (<code>UR266</code>), 25 (<code>UR275</code>), and 28 (<code>UR278</code>); and Urton &amp; Chu, &ldquo;The Invention of Taxation in the Inka Empire,&rdquo; <em>Latin American Antiquity</em> 30(1): 1&ndash;16 (2019).<a class="fn-back" href="#fnref-9" aria-label="Back to text">&hookleftarrow;</a>
+        </li>
+        <li id="fn-10">
+          Across <code>KH0514</code>, clusters with unbroken Level-2 subsidiaries close cleanly to 0 (Clusters 3, 4, 8, 10, 16, 17, 18, 20, 22, 24), while Clusters 5 (<code>&minus;10</code>), 6 (<code>&minus;10</code>), 7 (<code>&minus;44</code>), and 12 (<code>&minus;12 &rarr; &minus;3</code>) carry broken dark-brown (<code>KB</code>/<code>MB</code>) subsidiary stubs directly on the balance deficit.<a class="fn-back" href="#fnref-10" aria-label="Back to text">&hookleftarrow;</a>
+        </li>
+        <li id="fn-11">
+          In <code>src/matcher/k2k_sweep.py</code>, <code>role_sensitivity()</code> permutes only the observed target heads within the object. Because <code>10! = 3,628,800 &lt; 53,174,952</code>, multiplying any within-object head permutation <em>p</em>-value by the full search-grid penalty forces <em>p</em><sub>bonf</sub> &gt; 1.0 by construction. Non-degenerate empirical 4-digit head bounds evaluate both value coincidence and order simultaneously across the leave-out OKR <code>&ge; 1,000</code> head pool.<a class="fn-back" href="#fnref-11" aria-label="Back to text">&hookleftarrow;</a>
+        </li>
+        <li id="fn-12">
+          The complete chronological audit trail—reconstructed programmatically from Antigravity transcripts, Codex JSONL streams, and AgentBoard notes—is published in <code>timeline/MISSION_TIMELINE.md</code>.<a class="fn-back" href="#fnref-12" aria-label="Back to text">&hookleftarrow;</a>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Khipu Accounting Study &middot; Open Reproducible Research</span>
+    <span>Data: Open Khipu Repository (<code>4039ca5</code>) &middot; Zero external frameworks</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

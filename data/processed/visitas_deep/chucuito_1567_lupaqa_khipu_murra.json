@@ -1,0 +1,511 @@
+{
+  "visita_id": "chucuito_1567_lupaqa_khipu_murra",
+  "title": "Reino Lupaqa de Chucuito (1567): Composición Étnica de las 7 Cabeceras según el Último Khipu Incaico (Cuadro I) & Rebaños de Ilave (Cuadro III)",
+  "year": 1567,
+  "region": "Altiplano / Collao",
+  "valley": "Chucuito / Lago Titicaca (Chucuito, Acora, Ilave, Juli, Pomata, Yunguyo, Zepita)",
+  "repartimiento": "Provincia de Chucuito (Corona Real — Visita de Garci Diez de San Miguel, 1567)",
+  "source_file": "data/raw/visitas/murra_1975_formaciones/murra_1975_formaciones_djvu.txt",
+  "source_url": "https://archive.org/details/murra-john.-formaciones-economicas-y-politicas-del-mundo-andino-1975",
+  "source_citation": "Murra, John V. (1975). Formaciones económicas y políticas del mundo andino (Lima: IEP), Ch. 7 'Un reino aymara en 1567', Cuadro I (p. 195, from Garci Diez de San Miguel [1567] 1964: 64, 'unos hilos de lana con unos nudos en que dijo ser el quipo y cuenta de los indios tributarios que había en tiempo del ynga') & Cuadro III (p. 222, Ilave herds/revenues, Diez 1964: 105-145).",
+  "verification_tier": "overdetermined_2d_checksum_verified",
+  "units": [
+    {
+      "name": "Chucuito",
+      "category": "cabecera_parcialidad",
+      "tributarios": 3464,
+      "total_pop": 3464,
+      "tribute_items": {
+        "uru_unidades_domesticas": 847,
+        "aymara_unidades_domesticas": 2617
+      },
+      "arith_status": "exact_2d_row_and_column_checksum_verified",
+      "sub_units": [
+        {
+          "name": "Chucuito — Alasaa (Hanansaya)",
+          "category": "moiety_hanansaya",
+          "tributarios": 1733,
+          "total_pop": 1733,
+          "tribute_items": {
+            "uru_unidades_domesticas": 500,
+            "aymara_unidades_domesticas": 1233
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Chucuito — Maasaa (Urinsaya)",
+          "category": "moiety_urinsaya",
+          "tributarios": 1731,
+          "total_pop": 1731,
+          "tribute_items": {
+            "uru_unidades_domesticas": 347,
+            "aymara_unidades_domesticas": 1384
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Acora",
+      "category": "cabecera_parcialidad",
+      "tributarios": 3246,
+      "total_pop": 3246,
+      "tribute_items": {
+        "uru_unidades_domesticas": 818,
+        "aymara_unidades_domesticas": 2428
+      },
+      "arith_status": "exact_2d_row_and_column_checksum_verified",
+      "sub_units": [
+        {
+          "name": "Acora — Alasaa (Hanansaya)",
+          "category": "moiety_hanansaya",
+          "tributarios": 1661,
+          "total_pop": 1661,
+          "tribute_items": {
+            "uru_unidades_domesticas": 440,
+            "aymara_unidades_domesticas": 1221
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Acora — Maasaa (Urinsaya)",
+          "category": "moiety_urinsaya",
+          "tributarios": 1585,
+          "total_pop": 1585,
+          "tribute_items": {
+            "uru_unidades_domesticas": 378,
+            "aymara_unidades_domesticas": 1207
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Ilave",
+      "category": "cabecera_parcialidad",
+      "tributarios": 2540,
+      "total_pop": 2540,
+      "tribute_items": {
+        "uru_unidades_domesticas": 1070,
+        "aymara_unidades_domesticas": 1470,
+        "rebano_comunidad_alasaa": 693,
+        "rebano_comunidad_maasaa": 1428,
+        "rebano_linajes_alasaa": 5206,
+        "rebano_linajes_maasaa": 12711,
+        "rebano_ilave_total_camelids": 20038
+      },
+      "arith_status": "exact_2d_row_and_column_checksum_verified",
+      "sub_units": []
+    },
+    {
+      "name": "Juli",
+      "category": "cabecera_parcialidad",
+      "tributarios": 3809,
+      "total_pop": 3809,
+      "tribute_items": {
+        "uru_unidades_domesticas": 414,
+        "aymara_unidades_domesticas": 3242,
+        "mitmaqkuna_unidades_domesticas": 153
+      },
+      "arith_status": "exact_2d_row_and_column_checksum_verified",
+      "sub_units": [
+        {
+          "name": "Juli — Alasaa (Hanansaya)",
+          "category": "moiety_hanansaya",
+          "tributarios": 1596,
+          "total_pop": 1596,
+          "tribute_items": {
+            "uru_unidades_domesticas": 158,
+            "aymara_unidades_domesticas": 1438
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Juli — Maasaa (Urinsaya)",
+          "category": "moiety_urinsaya",
+          "tributarios": 2060,
+          "total_pop": 2060,
+          "tribute_items": {
+            "uru_unidades_domesticas": 256,
+            "aymara_unidades_domesticas": 1804
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Juli — Mitmaqkuna Chinchaysuyu",
+          "category": "mitmaqkuna",
+          "tributarios": 153,
+          "total_pop": 153,
+          "tribute_items": {
+            "mitmaqkuna_unidades_domesticas": 153
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Pomata",
+      "category": "cabecera_parcialidad",
+      "tributarios": 3317,
+      "total_pop": 3317,
+      "tribute_items": {
+        "uru_unidades_domesticas": 293,
+        "aymara_unidades_domesticas": 3004,
+        "mitmaqkuna_unidades_domesticas": 20
+      },
+      "arith_status": "exact_2d_row_and_column_checksum_verified",
+      "sub_units": [
+        {
+          "name": "Pomata — Alasaa (Hanansaya)",
+          "category": "moiety_hanansaya",
+          "tributarios": 1773,
+          "total_pop": 1773,
+          "tribute_items": {
+            "uru_unidades_domesticas": 110,
+            "aymara_unidades_domesticas": 1663
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pomata — Maasaa (Urinsaya)",
+          "category": "moiety_urinsaya",
+          "tributarios": 1524,
+          "total_pop": 1524,
+          "tribute_items": {
+            "uru_unidades_domesticas": 183,
+            "aymara_unidades_domesticas": 1341
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pomata — Mitmaqkuna de Canas",
+          "category": "mitmaqkuna",
+          "tributarios": 20,
+          "total_pop": 20,
+          "tribute_items": {
+            "mitmaqkuna_unidades_domesticas": 20
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Yunguyo",
+      "category": "cabecera_parcialidad",
+      "tributarios": 1420,
+      "total_pop": 1420,
+      "tribute_items": {
+        "uru_unidades_domesticas": 381,
+        "aymara_unidades_domesticas": 1039
+      },
+      "arith_status": "exact_2d_row_and_column_checksum_verified",
+      "sub_units": []
+    },
+    {
+      "name": "Zepita",
+      "category": "cabecera_parcialidad",
+      "tributarios": 2284,
+      "total_pop": 2284,
+      "tribute_items": {
+        "uru_unidades_domesticas": 306,
+        "aymara_unidades_domesticas": 1978
+      },
+      "arith_status": "exact_2d_row_and_column_checksum_verified",
+      "sub_units": [
+        {
+          "name": "Zepita — Alasaa (Hanansaya)",
+          "category": "moiety_hanansaya",
+          "tributarios": 1298,
+          "total_pop": 1298,
+          "tribute_items": {
+            "uru_unidades_domesticas": 186,
+            "aymara_unidades_domesticas": 1112
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Zepita — Maasaa (Urinsaya)",
+          "category": "moiety_urinsaya",
+          "tributarios": 986,
+          "total_pop": 986,
+          "tribute_items": {
+            "uru_unidades_domesticas": 120,
+            "aymara_unidades_domesticas": 866
+          },
+          "sub_units": []
+        }
+      ]
+    }
+  ],
+  "grand_totals": {
+    "cabeceras": 7,
+    "uru_unidades_domesticas": 4129,
+    "aymara_unidades_domesticas": 15778,
+    "mitmaqkuna_chinchaysuyu_juli": 153,
+    "mitmaqkuna_canas_pomata": 20,
+    "total_unidades_domesticas_khipu": 20080,
+    "printed_text_alt_summary_p66": "20,270 yndios (p. 66 text summary); 1567 Spanish count: 11,658 Aymara + 3,782 Uru = 15,440 (stated 15,404); community camelids discovered: 60,341; Potosí annual mitayos 1567: 500.",
+    "ilave_camelids_total": 20038,
+    "arith_verified": true,
+    "checksum_note": "100% overdetermined 2D row+column closure on rotated Cuadro I OCR: every single Alasaa+Maasaa sum, every Uru+Aymara+Mitmaqkuna cabecera sum, and all 3 vertical column grand totals (4,129; 15,778; 20,080) match to the exact integer!"
+  },
+  "vectors": [
+    {
+      "label": "Chucuito_1567_khipu_7_cabeceras_total_tributarios",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Chucuito",
+          "value": 3464
+        },
+        {
+          "name": "Acora",
+          "value": 3246
+        },
+        {
+          "name": "Ilave",
+          "value": 2540
+        },
+        {
+          "name": "Juli",
+          "value": 3809
+        },
+        {
+          "name": "Pomata",
+          "value": 3317
+        },
+        {
+          "name": "Yunguyo",
+          "value": 1420
+        },
+        {
+          "name": "Zepita",
+          "value": 2284
+        }
+      ],
+      "stated_total": 20080,
+      "computed_sum": 20080,
+      "checksum_exact": true,
+      "notes": "Last Inca khipu readout of the 7 Lupaqa cabeceras ('indios tributarios que había en tiempo del ynga', Diez 1567 p. 64; includes 153 Chinchaysuyu in Juli & 20 Canas in Pomata)."
+    },
+    {
+      "label": "Chucuito_1567_khipu_7_cabeceras_Aymara",
+      "unit": "unidades_domesticas_aymara",
+      "values": [
+        {
+          "name": "Chucuito",
+          "value": 2617
+        },
+        {
+          "name": "Acora",
+          "value": 2428
+        },
+        {
+          "name": "Ilave",
+          "value": 1470
+        },
+        {
+          "name": "Juli",
+          "value": 3242
+        },
+        {
+          "name": "Pomata",
+          "value": 3004
+        },
+        {
+          "name": "Yunguyo",
+          "value": 1039
+        },
+        {
+          "name": "Zepita",
+          "value": 1978
+        }
+      ],
+      "stated_total": 15778,
+      "computed_sum": 15778,
+      "checksum_exact": true
+    },
+    {
+      "label": "Chucuito_1567_khipu_7_cabeceras_Uru",
+      "unit": "unidades_domesticas_uru",
+      "values": [
+        {
+          "name": "Chucuito",
+          "value": 847
+        },
+        {
+          "name": "Acora",
+          "value": 818
+        },
+        {
+          "name": "Ilave",
+          "value": 1070
+        },
+        {
+          "name": "Juli",
+          "value": 414
+        },
+        {
+          "name": "Pomata",
+          "value": 293
+        },
+        {
+          "name": "Yunguyo",
+          "value": 381
+        },
+        {
+          "name": "Zepita",
+          "value": 306
+        }
+      ],
+      "stated_total": 4129,
+      "computed_sum": 4129,
+      "checksum_exact": true
+    },
+    {
+      "label": "Chucuito_1567_khipu_5_cabeceras_Alasaa_Aymara",
+      "unit": "unidades_domesticas_aymara_hanansaya",
+      "values": [
+        {
+          "name": "Chucuito",
+          "value": 1233
+        },
+        {
+          "name": "Acora",
+          "value": 1221
+        },
+        {
+          "name": "Juli",
+          "value": 1438
+        },
+        {
+          "name": "Pomata",
+          "value": 1663
+        },
+        {
+          "name": "Zepita",
+          "value": 1112
+        }
+      ],
+      "stated_total": 6667,
+      "computed_sum": 6667,
+      "checksum_exact": true,
+      "notes": "5 cabeceras with moiety splits (Ilave & Yunguyo have no moiety split in source)."
+    },
+    {
+      "label": "Chucuito_1567_khipu_5_cabeceras_Maasaa_Aymara",
+      "unit": "unidades_domesticas_aymara_urinsaya",
+      "values": [
+        {
+          "name": "Chucuito",
+          "value": 1384
+        },
+        {
+          "name": "Acora",
+          "value": 1207
+        },
+        {
+          "name": "Juli",
+          "value": 1804
+        },
+        {
+          "name": "Pomata",
+          "value": 1341
+        },
+        {
+          "name": "Zepita",
+          "value": 866
+        }
+      ],
+      "stated_total": 6602,
+      "computed_sum": 6602,
+      "checksum_exact": true
+    },
+    {
+      "label": "Chucuito_1567_khipu_5_cabeceras_Alasaa_Uru",
+      "unit": "unidades_domesticas_uru_hanansaya",
+      "values": [
+        {
+          "name": "Chucuito",
+          "value": 500
+        },
+        {
+          "name": "Acora",
+          "value": 440
+        },
+        {
+          "name": "Juli",
+          "value": 158
+        },
+        {
+          "name": "Pomata",
+          "value": 110
+        },
+        {
+          "name": "Zepita",
+          "value": 186
+        }
+      ],
+      "stated_total": 1394,
+      "computed_sum": 1394,
+      "checksum_exact": true
+    },
+    {
+      "label": "Chucuito_1567_khipu_5_cabeceras_Maasaa_Uru",
+      "unit": "unidades_domesticas_uru_urinsaya",
+      "values": [
+        {
+          "name": "Chucuito",
+          "value": 347
+        },
+        {
+          "name": "Acora",
+          "value": 378
+        },
+        {
+          "name": "Juli",
+          "value": 256
+        },
+        {
+          "name": "Pomata",
+          "value": 183
+        },
+        {
+          "name": "Zepita",
+          "value": 120
+        }
+      ],
+      "stated_total": 1284,
+      "computed_sum": 1284,
+      "checksum_exact": true
+    },
+    {
+      "label": "Ilave_1567_camelid_herds_by_moiety_and_ownership",
+      "unit": "camelids",
+      "values": [
+        {
+          "name": "Comunidad — mitad Alasaa",
+          "value": 693
+        },
+        {
+          "name": "Comunidad — mitad Maasaa",
+          "value": 1428
+        },
+        {
+          "name": "Linajes/unidades domésticas — mitad Alasaa",
+          "value": 5206
+        },
+        {
+          "name": "Linajes/unidades domésticas — mitad Maasaa",
+          "value": 12711
+        }
+      ],
+      "stated_total": 20038,
+      "computed_sum": 20038,
+      "checksum_exact": true,
+      "notes": "Murra 1975 Cuadro III (p. 222) from Diez de San Miguel [1567] 1964: 105-145."
+    }
+  ],
+  "valley_cluster": "Chucuito / Lago Titicaca (Chucuito, Acora, Ilave, Juli, Pomata, Yunguyo, Zepita) (Altiplano / Collao)",
+  "granularity_type": "transcribed_colonial_khipu_multi_vector"
+}

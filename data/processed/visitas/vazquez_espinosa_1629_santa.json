@@ -1,0 +1,171 @@
+{
+  "visita_id": "ve_1629_santa",
+  "title": "Corregimiento de la Villa de Santa (9 repartimientos — Vázquez de Espinosa §1847)",
+  "year": "c. 1591-1614 (compiled c. 1629)",
+  "region": "North Coast",
+  "valley": "Santa / Casma / Nepeña / Huarmey",
+  "repartimiento": "Corregimiento de la Villa de Santa (9 repartimientos — Vázquez de Espinosa §1847)",
+  "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+  "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1847, PDF p.670)",
+  "units": [
+    {
+      "name": "Moyo (Moro y Quizquiz)",
+      "category": "repartimiento",
+      "tributarios": 229,
+      "viejos": 78,
+      "muchachos": 235,
+      "mujeres": 578,
+      "total_pop": 1120,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 858.75,
+        "tributo_con_costas_raw": "858-6",
+        "tributo_sin_costas_pesos": 342.375,
+        "tributo_sin_costas_raw": "342-3"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Guarmei (Huarmey)",
+      "category": "repartimiento",
+      "tributarios": 135,
+      "viejos": 39,
+      "muchachos": 120,
+      "mujeres": 258,
+      "total_pop": 552,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 652.5938,
+        "tributo_con_costas_raw": "652-4-9",
+        "tributo_sin_costas_pesos": 100.3542,
+        "tributo_sin_costas_raw": "100-2-10"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Guambacho",
+      "category": "repartimiento",
+      "tributarios": 8,
+      "viejos": 6,
+      "muchachos": 68,
+      "mujeres": 149,
+      "total_pop": 231,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 254.8125,
+        "tributo_con_costas_raw": "254-6-6",
+        "tributo_sin_costas_pesos": 39.4062,
+        "tributo_sin_costas_raw": "39-3-3"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Casma Alta",
+      "category": "repartimiento",
+      "tributarios": 39,
+      "viejos": 7,
+      "muchachos": 43,
+      "mujeres": 101,
+      "total_pop": 190,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 140.6771,
+        "tributo_con_costas_raw": "140-5-5",
+        "tributo_sin_costas_pesos": 102.75,
+        "tributo_sin_costas_raw": "102-6"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Moche",
+      "category": "repartimiento",
+      "tributarios": 45,
+      "viejos": 12,
+      "muchachos": 12,
+      "mujeres": 121,
+      "total_pop": 190,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 168.75,
+        "tributo_con_costas_raw": "168-6",
+        "tributo_sin_costas_pesos": 106.0833,
+        "tributo_sin_costas_raw": "106-8"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Guananpechao (Guañape y Chao)",
+      "category": "repartimiento",
+      "tributarios": 162,
+      "viejos": 12,
+      "muchachos": 172,
+      "mujeres": 257,
+      "total_pop": 603,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 607.2917,
+        "tributo_con_costas_raw": "607-2-4",
+        "tributo_sin_costas_pesos": 42.8333,
+        "tributo_sin_costas_raw": "42-6-8"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Casma Vaja (Casma Baja)",
+      "category": "repartimiento",
+      "tributarios": 36,
+      "viejos": 6,
+      "muchachos": 30,
+      "mujeres": 34,
+      "total_pop": 106,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 135.0,
+        "tributo_con_costas_raw": "135"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Tancayán",
+      "category": "repartimiento",
+      "tributarios": 9,
+      "viejos": 2,
+      "muchachos": 9,
+      "mujeres": 19,
+      "total_pop": 39,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 33.6875,
+        "tributo_con_costas_raw": "33-5-6"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Enepena (Nepeña)",
+      "category": "repartimiento",
+      "tributarios": 20,
+      "viejos": 1,
+      "muchachos": 17,
+      "mujeres": 34,
+      "total_pop": 72,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 52.5417,
+        "tributo_con_costas_raw": "52-4-4",
+        "tributo_sin_costas_pesos": 24.5417,
+        "tributo_sin_costas_raw": "24-4-4"
+      },
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "repartimientos": 9,
+    "tributarios_row_sum": 683,
+    "viejos_row_sum": 163,
+    "muchachos_row_sum": 706,
+    "mujeres_row_sum": 1551,
+    "total_pop_complete_rows_sum": 3103,
+    "printed_totals": {
+      "tributarios": 753,
+      "viejos": 163,
+      "muchachos": 700,
+      "mujeres": 1551,
+      "tributo_con_costas": "2,904 ps. 15 gr.",
+      "tributo_sin_costas": "763 ps. 7 t. 2 gr.",
+      "note": "Row sums: tribs=683 (printed 753; diff 70), viejos=163 (exact), muchachos=706 (printed 700), mujeres=1551 (exact)."
+    },
+    "tribute_rate_note": "3 pesos 6 tomines ensayados per tributario + 1 tomín hospital",
+    "verified_from": "vazquez_espinosa_1629.pdf p.670 (Smithsonian 1948 §1847)"
+  }
+}

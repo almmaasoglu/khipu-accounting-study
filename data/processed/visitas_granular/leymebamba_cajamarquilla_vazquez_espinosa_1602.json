@@ -1,0 +1,276 @@
+{
+  "visita_id": "leymebamba_cajamarquilla_vazquez_espinosa_1602",
+  "title": "Corregimiento de Cajamarquilla del Collay (Chilchos, Caxamarquilla, Collay, Buldibuyo-Pias, Leymebamba) & Mitimas Chilcos y Leymebamba — Vázquez de Espinosa §§1848, 1850",
+  "year": 1602,
+  "valley_cluster": "Leymebamba / Cochabamba / Chilcho / Chachapoyas",
+  "repartimiento": "Corregimiento de Cajamarquilla del Collay (5 repartimientos, incl. Leymebamba & Chilchos)",
+  "source_url": "https://archive.org/details/compendioydescri00vzb",
+  "source_citation": "Vázquez de Espinosa, Antonio (1948 [c. 1629]). Compendio y descripción de las Indias Occidentales, transcrito del manuscrito original por Charles Upson Clark. Smithsonian Miscellaneous Collections, Vol. 108. Washington: Smithsonian Institution. (Tables §§1832-1864 reflect official c. 1575-1610 Toledo/post-Toledo AGI census registers.) Section §1848 (p. 650) & §1850 (p. 652), visually verified from PDF pp. 670, 672; trajectory cross-referenced with Puente Brunke (1992) p. 481.",
+  "granularity_type": "repartimiento_multi_category_census_and_tribute",
+  "vectors": [
+    {
+      "label": "tributarios_by_repartimiento",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Chilchos",
+          "value": 100,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Caxamarquilla",
+          "value": 306,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Collay",
+          "value": 451,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Buldibuchioprax (Buldibuyo y Pias)",
+          "value": 109,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Leymebamba",
+          "value": 421,
+          "notes": "§1848 p.650"
+        }
+      ],
+      "stated_total": 1387
+    },
+    {
+      "label": "viejos_by_repartimiento",
+      "unit": "viejos",
+      "values": [
+        {
+          "name": "Chilchos",
+          "value": 58,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Caxamarquilla",
+          "value": 183,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Collay",
+          "value": 117,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Buldibuchioprax (Buldibuyo y Pias)",
+          "value": 59,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Leymebamba",
+          "value": 119,
+          "notes": "§1848 p.650"
+        }
+      ],
+      "stated_total": 536
+    },
+    {
+      "label": "mozos_by_repartimiento",
+      "unit": "muchachos",
+      "values": [
+        {
+          "name": "Chilchos",
+          "value": 86,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Caxamarquilla",
+          "value": 383,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Collay",
+          "value": 373,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Buldibuchioprax (Buldibuyo y Pias)",
+          "value": 129,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Leymebamba",
+          "value": 368,
+          "notes": "§1848 p.650"
+        }
+      ],
+      "stated_total": 1339
+    },
+    {
+      "label": "mujeres_by_repartimiento",
+      "unit": "mujeres",
+      "values": [
+        {
+          "name": "Chilchos",
+          "value": 113,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Caxamarquilla",
+          "value": 1160,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Collay",
+          "value": 977,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Buldibuchioprax (Buldibuyo y Pias)",
+          "value": 246,
+          "notes": "§1848 p.650"
+        },
+        {
+          "name": "Leymebamba",
+          "value": 695,
+          "notes": "§1848 p.650"
+        }
+      ],
+      "stated_total": 3191
+    },
+    {
+      "label": "tributo_con_costas_pesos_ensayados",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Chilchos",
+          "value": 299,
+          "notes": "printed '299'"
+        },
+        {
+          "name": "Caxamarquilla",
+          "value": 1071,
+          "notes": "printed '1,071'"
+        },
+        {
+          "name": "Collay",
+          "value": 1577,
+          "notes": "printed '1,577-2-9'"
+        },
+        {
+          "name": "Buldibuchioprax (Buldibuyo y Pias)",
+          "value": 394,
+          "notes": "printed '394-3-8'"
+        },
+        {
+          "name": "Leymebamba",
+          "value": 1472,
+          "notes": "printed '1,472-7-1'"
+        }
+      ],
+      "stated_total": 4815
+    },
+    {
+      "label": "tributo_sin_costas_pesos_ensayados",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Chilchos",
+          "value": 71,
+          "notes": "printed '71-1-8'"
+        },
+        {
+          "name": "Caxamarquilla",
+          "value": 443,
+          "notes": "printed '443-4'"
+        },
+        {
+          "name": "Collay",
+          "value": 829,
+          "notes": "printed '829-0-3'"
+        },
+        {
+          "name": "Buldibuchioprax (Buldibuyo y Pias)",
+          "value": 164,
+          "notes": "printed '164-3-6'"
+        },
+        {
+          "name": "Leymebamba",
+          "value": 513,
+          "notes": "printed '513-0-1'"
+        }
+      ],
+      "stated_total": 2021
+    },
+    {
+      "label": "leymebamba_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 421,
+          "notes": "Leymebamba row, §1848 p.650 (encomienda de Guevara)"
+        },
+        {
+          "name": "viejos",
+          "value": 119,
+          "notes": "Leymebamba row, §1848 p.650 (encomienda de Guevara)"
+        },
+        {
+          "name": "muchachos",
+          "value": 368,
+          "notes": "Leymebamba row, §1848 p.650 (encomienda de Guevara)"
+        },
+        {
+          "name": "mujeres",
+          "value": 695,
+          "notes": "Leymebamba row, §1848 p.650 (encomienda de Guevara)"
+        }
+      ],
+      "stated_total": 1603
+    },
+    {
+      "label": "chilchos_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 100,
+          "notes": "Chilchos row, §1848 p.650"
+        },
+        {
+          "name": "viejos",
+          "value": 58,
+          "notes": "Chilchos row, §1848 p.650"
+        },
+        {
+          "name": "muchachos",
+          "value": 86,
+          "notes": "Chilchos row, §1848 p.650"
+        },
+        {
+          "name": "mujeres",
+          "value": 113,
+          "notes": "Chilchos row, §1848 p.650"
+        }
+      ],
+      "stated_total": 357
+    },
+    {
+      "label": "cajamarca_mitimas_chachapoyas_leymebamba_tributarios",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Mitimas Chilcos y Leymebamba (in Cajamarca)",
+          "value": 40,
+          "notes": "§1850 p.652; tribute 160-5 con costas, 49-7 sin costas"
+        },
+        {
+          "name": "Mitimas Chachapoyas y Bracamoros (in Cajamarca)",
+          "value": 24,
+          "notes": "§1850 p.652; tribute 75-1-6 con costas, 46-6 sin costas"
+        }
+      ],
+      "stated_total": 64
+    }
+  ],
+  "raw_notes": "Visually verified directly from scanned Smithsonian 1948 pp. 650 & 652. ALL FOUR demographic columns of §1848 sum EXACTLY to printed totals: Tributarios=1387, Viejos=536, Mozos=1339, Mujeres=3191 (grand total=6453 persons). Each tributario paid 3 pesos 4 tomines ensayados + 1 tomin hospital. Note: Laguna de los Cóndores (19 rich OKR khipus) sits directly in the Leymebamba/Chilchos zone!"
+}

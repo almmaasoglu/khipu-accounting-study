@@ -1,0 +1,323 @@
+{
+  "visita_id": "chachapoyas_1549_cook_c44",
+  "title": "Relación de los Repartimientos de Chachapoyas (c. 1549, Cook 2010 Cuadro 44)",
+  "year": 1549,
+  "region": "Northeast (Chachapoyas)",
+  "valley": "Chachapoyas / Leymebamba / Bagua / Pacllas",
+  "repartimiento": "Provincia de Chachapoyas (34 curacazgos/repartimientos)",
+  "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+  "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620. Lima: Fondo Editorial PUCP (extracted directly from born-digital PDF tables). Cuadro 44, p. 254 (PDF p. 255).",
+  "units": [
+    {
+      "name": "Quinjo (serrano)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Mariscal Alonso de Alvarado",
+      "tributarios": 1500,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Ancimga-Chilcho",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Mariscal Alonso de Alvarado",
+      "tributarios": 1000,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Don Gomez (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Capitán Gómez de Alvarado",
+      "tributarios": 700,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Don Miguel (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Capitán Gómez de Alvarado",
+      "tributarios": 300,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Nita (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Alonso de Chaves",
+      "tributarios": 500,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Chupate (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Alonso de Chaves",
+      "tributarios": 250,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Panarguara Serrano",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Juan López Montero",
+      "tributarios": 500,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Guacaleba Serrano",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Francisco de Fuentes",
+      "tributarios": 650,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Chumpa (serrano)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "García Rodríguez de Heredia",
+      "tributarios": 300,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "2 principales Animigas",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "García Rodríguez de Heredia",
+      "tributarios": 350,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Quilo y Baboco",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Rodrigo Bustillo",
+      "tributarios": 600,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Colcol Serrano",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Alonso Rodríguez Mercado",
+      "tributarios": 550,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Sopla y Boboco (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Martín de Santiago",
+      "tributarios": 600,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Chanipe y Zanza",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Luis Valera",
+      "tributarios": 650,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Jumbilla y Lonzo y Tomailtre (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Pedro Ximénez",
+      "tributarios": 650,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Azallan y Guamacocota y Miamaieque (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Alonso Calderón",
+      "tributarios": 600,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Chuquivala (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Hernando de Mori",
+      "tributarios": 550,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Alconamba (mitima) y Serrano natural",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Melchor Ruiz",
+      "tributarios": 300,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Nita y Quipor y Candor (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Pedro de Soramia",
+      "tributarios": 550,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Telaco y Chebar (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Alonso Camacho",
+      "tributarios": 550,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Zobenil",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Nuestra Señora de la Merced",
+      "tributarios": 450,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Nosquilpe y Collari (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Pedro Gómez",
+      "tributarios": 550,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Infite y Cimia (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Martín de Salazar",
+      "tributarios": 500,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Ponchique y Chabal (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Gonzalo Muñoz",
+      "tributarios": 550,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Obilos (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Juan Díaz",
+      "tributarios": 250,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Gelo (valle de Bagua)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Juan Díaz",
+      "tributarios": 150,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Mulos y Comeni (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Antón de Sant Pedro",
+      "tributarios": 550,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Pulgar y Sicud (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Juan Alexandro",
+      "tributarios": 500,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Longuin Cocota (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Onorato Estevan",
+      "tributarios": 550,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Tibar y Macaro (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Alexo de Medina",
+      "tributarios": 300,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Loma del Viento y Aparijo (en Pocolcha)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Alexo de Medina",
+      "tributarios": 600,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Jomanga (serrano)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Juan de Rojas",
+      "tributarios": 150,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Jotafe (imigas en valle de Bagua)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Juan de Rojas",
+      "tributarios": 150,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Llanarz y Yapa (serranos)",
+      "category": "repartimiento_curacazgo",
+      "encomendero": "Bernardino de Anaia (vacante)",
+      "tributarios": 650,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "repartimientos": 34,
+    "tributarios": 17550,
+    "arith_verified": true
+  }
+}

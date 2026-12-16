@@ -1,0 +1,39 @@
+{
+  "visita_id": "angaraes_1550_tasa",
+  "title": "Tasa de la Encomienda de los Angaraes (10 de marzo de 1550 — El Quipu Colonial Cuadro 1)",
+  "year": 1550,
+  "region": "Central Sierra",
+  "valley": "Angaraes / Huancavelica / Huamanga",
+  "repartimiento": "Encomienda de los Angaraes",
+  "source_url": "https://archive.org/details/aa.-vv.-el-quipu-colonial.-estudios-y-materiales-2013",
+  "source_citation": "Medelius, Mónica (2013), in Curatola & de la Puente Luna (eds.), El quipu colonial: Estudios y materiales (Lima: PUCP), Cuadro 1, p. 248.",
+  "units": [
+    {
+      "name": "Encomienda de los Angaraes (1550 Tasa)",
+      "category": "repartimiento",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "plata_pesos_semiannual": 200,
+        "coca_costales": 50,
+        "ropa_cumbi_vestidos": 50,
+        "ropa_abasca_vestidos": 50,
+        "vestidos_hechura_con_lana": 60,
+        "linpe_zurroncillos": 300,
+        "maiz_fanegas": 400,
+        "trigo_fanegas": 100,
+        "papas_fanegas": 100,
+        "quinua_fanegas": 3,
+        "ovejas_machos": 50,
+        "sebo_arrobas": 1,
+        "aves": 300,
+        "perdices": 25,
+        "huevos": 30
+      },
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "tribute_item_categories": 15
+  }
+}

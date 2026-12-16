@@ -1,0 +1,218 @@
+{
+  "visita_id": "ve_1629_chicama_trujillo",
+  "title": "Corregimiento de Chicama y Trujillo (12 repartimientos — Vázquez de Espinosa §1846)",
+  "year": "c. 1591-1614 (compiled c. 1629)",
+  "region": "North Coast",
+  "valley": "Chicama / Moche / Jequetepeque / Lambayeque",
+  "repartimiento": "Corregimiento de Chicama y Trujillo (12 repartimientos — Vázquez de Espinosa §1846)",
+  "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+  "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1846, PDF p.670)",
+  "units": [
+    {
+      "name": "Chicama",
+      "category": "repartimiento",
+      "tributarios": 447,
+      "viejos": 175,
+      "muchachos": 618,
+      "mujeres": 1232,
+      "total_pop": 2472,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1549.7812,
+        "tributo_con_costas_raw": "1,549-6-3",
+        "tributo_sin_costas_pesos": 580.9688,
+        "tributo_sin_costas_raw": "580-7-9"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chimoguanchaco",
+      "category": "repartimiento",
+      "tributarios": 246,
+      "viejos": 113,
+      "muchachos": 306,
+      "mujeres": 657,
+      "total_pop": 1322,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 861.0,
+        "tributo_con_costas_raw": "861",
+        "tributo_sin_costas_pesos": 366.9375,
+        "tributo_sin_costas_raw": "366-7-6"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Payjan",
+      "category": "repartimiento",
+      "tributarios": 110,
+      "viejos": 40,
+      "muchachos": 22,
+      "mujeres": 236,
+      "total_pop": 408,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 412.5,
+        "tributo_con_costas_raw": "412-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Xequetepeque",
+      "category": "repartimiento",
+      "tributarios": 546,
+      "viejos": 225,
+      "muchachos": 634,
+      "mujeres": 1363,
+      "total_pop": 2768,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1911.0,
+        "tributo_con_costas_raw": "1,911",
+        "tributo_sin_costas_pesos": 1069.3125,
+        "tributo_sin_costas_raw": "1,069-2-6"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chepen",
+      "category": "repartimiento",
+      "tributarios": 52,
+      "viejos": 12,
+      "muchachos": 46,
+      "mujeres": 118,
+      "total_pop": 228,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 208.75,
+        "tributo_con_costas_raw": "208-6",
+        "tributo_sin_costas_pesos": 43.375,
+        "tributo_sin_costas_raw": "43-3"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Moro",
+      "category": "repartimiento",
+      "tributarios": 32,
+      "viejos": 4,
+      "muchachos": 22,
+      "mujeres": 51,
+      "total_pop": 109,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 111.8438,
+        "tributo_con_costas_raw": "111-6-9",
+        "tributo_sin_costas_pesos": 9.4583,
+        "tributo_sin_costas_raw": "9-3-8"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Mocupe",
+      "category": "repartimiento",
+      "tributarios": 155,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": null,
+      "total_pop": null,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 542.5,
+        "tributo_con_costas_raw": "542-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Cherrepe",
+      "category": "repartimiento",
+      "tributarios": 92,
+      "viejos": 24,
+      "muchachos": 51,
+      "mujeres": 161,
+      "total_pop": 328,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 333.0,
+        "tributo_con_costas_raw": "333",
+        "tributo_sin_costas_pesos": 87.625,
+        "tributo_sin_costas_raw": "87-5"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Reque",
+      "category": "repartimiento",
+      "tributarios": 404,
+      "viejos": 248,
+      "muchachos": 380,
+      "mujeres": 817,
+      "total_pop": 1849,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1397.1667,
+        "tributo_con_costas_raw": "1,397-1-4",
+        "tributo_sin_costas_pesos": 799.2188,
+        "tributo_sin_costas_raw": "799-1-9"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Callanca",
+      "category": "repartimiento",
+      "tributarios": 302,
+      "viejos": 105,
+      "muchachos": 303,
+      "mujeres": 622,
+      "total_pop": 1332,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1129.3542,
+        "tributo_con_costas_raw": "1,129-2-10",
+        "tributo_sin_costas_pesos": 393.5104,
+        "tributo_sin_costas_raw": "393-4-1"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Cinto y Chiclayo",
+      "category": "repartimiento",
+      "tributarios": 348,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": null,
+      "total_pop": null,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1206.6042,
+        "tributo_con_costas_raw": "1,206-4-10",
+        "tributo_sin_costas_pesos": 555.6875,
+        "tributo_sin_costas_raw": "555-5-6"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Collique",
+      "category": "repartimiento",
+      "tributarios": 381,
+      "viejos": 136,
+      "muchachos": 356,
+      "mujeres": 991,
+      "total_pop": 1864,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1338.75,
+        "tributo_con_costas_raw": "1,338-6",
+        "tributo_sin_costas_pesos": 754.1458,
+        "tributo_sin_costas_raw": "754-1-2"
+      },
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "repartimientos": 12,
+    "tributarios_row_sum": 3115,
+    "viejos_row_sum": 1082,
+    "muchachos_row_sum": 2738,
+    "mujeres_row_sum": 6248,
+    "total_pop_complete_rows_sum": 12680,
+    "printed_totals": {
+      "tributarios": 3115,
+      "viejos": 1082,
+      "muchachos": 2738,
+      "mujeres": 6248,
+      "tributo_con_costas": "11,001 ps. 7 t. 4 gr.",
+      "tributo_sin_costas": "4,660 ps. 3 t. 11 gr."
+    },
+    "tribute_rate_note": "Printed totals match all 4 demographic column sums exactly!",
+    "verified_from": "vazquez_espinosa_1629.pdf p.670 (Smithsonian 1948 §1846)"
+  }
+}

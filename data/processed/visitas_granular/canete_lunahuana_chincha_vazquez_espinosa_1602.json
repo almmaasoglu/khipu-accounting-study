@@ -1,0 +1,288 @@
+{
+  "visita_id": "canete_lunahuana_chincha_vazquez_espinosa_1602",
+  "title": "Corregimiento de la Villa de Cañete (Lunahuaná, Chincha, Chilca y Mala, Coayllo y Calango, Guarco) — Vázquez de Espinosa §1836",
+  "year": 1602,
+  "valley_cluster": "Incahuasi / Cañete / Guarco / Lunahuaná / Coayllo / Mala / Chilca / Chincha",
+  "repartimiento": "Corregimiento y distrito de la Villa de Cañete (5 repartimientos)",
+  "source_url": "https://archive.org/details/compendioydescri00vzb",
+  "source_citation": "Vázquez de Espinosa, Antonio (1948 [c. 1629]). Compendio y descripción de las Indias Occidentales, transcrito del manuscrito original por Charles Upson Clark. Smithsonian Miscellaneous Collections, Vol. 108. Washington: Smithsonian Institution. (Tables §§1832-1864 reflect official c. 1575-1610 Toledo/post-Toledo AGI census registers.) Section §1836, p. 645 (visually verified from Smithsonian 1948 printed scan, PDF p. 665).",
+  "granularity_type": "repartimiento_multi_category_census_and_tribute",
+  "vectors": [
+    {
+      "label": "tributarios_by_repartimiento",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Lunaguanâ (Lunahuaná)",
+          "value": 320,
+          "notes": "§1836 p.645"
+        },
+        {
+          "name": "Chincha",
+          "value": 316,
+          "notes": "§1836 p.645"
+        },
+        {
+          "name": "Chilcaymara (Chilca y Mala)",
+          "value": 142,
+          "notes": "§1836 p.645"
+        },
+        {
+          "name": "Coayllocalango (Coayllo y Calango)",
+          "value": 250,
+          "notes": "§1836 p.645"
+        },
+        {
+          "name": "Guarco (Cañete)",
+          "value": 5,
+          "notes": "§1836 p.645"
+        }
+      ],
+      "stated_total": 1033
+    },
+    {
+      "label": "viejos_by_repartimiento",
+      "unit": "viejos",
+      "values": [
+        {
+          "name": "Lunaguanâ (Lunahuaná)",
+          "value": 62,
+          "notes": "§1836 p.645"
+        },
+        {
+          "name": "Chincha",
+          "value": 72,
+          "notes": "§1836 p.645"
+        },
+        {
+          "name": "Chilcaymara (Chilca y Mala)",
+          "value": 32,
+          "notes": "§1836 p.645"
+        },
+        {
+          "name": "Coayllocalango (Coayllo y Calango)",
+          "value": 91,
+          "notes": "§1836 p.645"
+        }
+      ],
+      "stated_total": 257
+    },
+    {
+      "label": "mozos_by_repartimiento",
+      "unit": "muchachos",
+      "values": [
+        {
+          "name": "Lunaguanâ (Lunahuaná)",
+          "value": 169,
+          "notes": "§1836 p.645"
+        },
+        {
+          "name": "Chincha",
+          "value": 251,
+          "notes": "§1836 p.645"
+        },
+        {
+          "name": "Chilcaymara (Chilca y Mala)",
+          "value": 123,
+          "notes": "§1836 p.645"
+        },
+        {
+          "name": "Coayllocalango (Coayllo y Calango)",
+          "value": 267,
+          "notes": "§1836 p.645"
+        }
+      ],
+      "stated_total": 810
+    },
+    {
+      "label": "mujeres_by_repartimiento",
+      "unit": "mujeres",
+      "values": [
+        {
+          "name": "Lunaguanâ (Lunahuaná)",
+          "value": 498,
+          "notes": "§1836 p.645"
+        },
+        {
+          "name": "Chincha",
+          "value": 571,
+          "notes": "§1836 p.645"
+        },
+        {
+          "name": "Chilcaymara (Chilca y Mala)",
+          "value": 232,
+          "notes": "§1836 p.645"
+        },
+        {
+          "name": "Coayllocalango (Coayllo y Calango)",
+          "value": 583,
+          "notes": "§1836 p.645"
+        }
+      ],
+      "stated_total": 1884
+    },
+    {
+      "label": "tributo_con_costas_pesos_ensayados",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Lunaguanâ (Lunahuaná)",
+          "value": 1590,
+          "notes": "printed '1,590-2'"
+        },
+        {
+          "name": "Chincha",
+          "value": 1382,
+          "notes": "printed '1,382-4'"
+        },
+        {
+          "name": "Chilcaymara (Chilca y Mala)",
+          "value": 686,
+          "notes": "printed '686-3-6'"
+        },
+        {
+          "name": "Coayllocalango (Coayllo y Calango)",
+          "value": 1156,
+          "notes": "printed '1,156-1'"
+        }
+      ],
+      "stated_total": 4815
+    },
+    {
+      "label": "tributo_sin_costas_pesos_ensayados",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Lunaguanâ (Lunahuaná)",
+          "value": 584,
+          "notes": "printed '584-4'"
+        },
+        {
+          "name": "Chincha",
+          "value": 596,
+          "notes": "printed '596-1-9'"
+        },
+        {
+          "name": "Chilcaymara (Chilca y Mala)",
+          "value": 360,
+          "notes": "printed '360-6-4'"
+        },
+        {
+          "name": "Coayllocalango (Coayllo y Calango)",
+          "value": 595,
+          "notes": "printed '595-2'"
+        }
+      ],
+      "stated_total": 2136
+    },
+    {
+      "label": "lunahuana_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 320,
+          "notes": "Lunaguanâ row, §1836 p.645 (directly adjacent to Incahuasi)"
+        },
+        {
+          "name": "viejos",
+          "value": 62,
+          "notes": "Lunaguanâ row, §1836 p.645 (directly adjacent to Incahuasi)"
+        },
+        {
+          "name": "muchachos",
+          "value": 169,
+          "notes": "Lunaguanâ row, §1836 p.645 (directly adjacent to Incahuasi)"
+        },
+        {
+          "name": "mujeres",
+          "value": 498,
+          "notes": "Lunaguanâ row, §1836 p.645 (directly adjacent to Incahuasi)"
+        }
+      ],
+      "stated_total": 1049
+    },
+    {
+      "label": "chincha_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 316,
+          "notes": "Chincha row, §1836 p.645"
+        },
+        {
+          "name": "viejos",
+          "value": 72,
+          "notes": "Chincha row, §1836 p.645"
+        },
+        {
+          "name": "muchachos",
+          "value": 251,
+          "notes": "Chincha row, §1836 p.645"
+        },
+        {
+          "name": "mujeres",
+          "value": 571,
+          "notes": "Chincha row, §1836 p.645"
+        }
+      ],
+      "stated_total": 1210
+    },
+    {
+      "label": "chilca_mala_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 142,
+          "notes": "Chilcaymara row, §1836 p.645"
+        },
+        {
+          "name": "viejos",
+          "value": 32,
+          "notes": "Chilcaymara row, §1836 p.645"
+        },
+        {
+          "name": "muchachos",
+          "value": 123,
+          "notes": "Chilcaymara row, §1836 p.645"
+        },
+        {
+          "name": "mujeres",
+          "value": 232,
+          "notes": "Chilcaymara row, §1836 p.645"
+        }
+      ],
+      "stated_total": 529
+    },
+    {
+      "label": "coayllo_calango_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 250,
+          "notes": "Coayllocalango row, §1836 p.645"
+        },
+        {
+          "name": "viejos",
+          "value": 91,
+          "notes": "Coayllocalango row, §1836 p.645"
+        },
+        {
+          "name": "muchachos",
+          "value": 267,
+          "notes": "Coayllocalango row, §1836 p.645"
+        },
+        {
+          "name": "mujeres",
+          "value": 583,
+          "notes": "Coayllocalango row, §1836 p.645"
+        }
+      ],
+      "stated_total": 1191
+    }
+  ],
+  "raw_notes": "Visually verified directly from scanned Smithsonian 1948 p. 645. ALL FOUR demographic columns sum EXACTLY to printed totals: Tributarios=1033, Viejos=257, Mozos=810, Mujeres=1884 (grand total=3984 persons). Incahuasi is situated directly in the Lunahuaná (middle Cañete) valley; Puente Brunke p. 441 notes Lunahuaná had 740 tributarios in 1577, 474 in 1591, 320 in 1602."
+}

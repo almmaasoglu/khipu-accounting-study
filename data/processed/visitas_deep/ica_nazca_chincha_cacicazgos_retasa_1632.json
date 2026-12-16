@@ -1,0 +1,392 @@
+{
+  "visita_id": "ica_nazca_cacicazgos_retasa_1632",
+  "title": "Los Cacicazgos de Ica, Nazca y Chincha: Retasa de Nazca (16 Feb 1632), Guaranga Structure & Hanan-Ica Land Inventory (1618)",
+  "year": "1548-1632",
+  "region": "South Coast",
+  "valley": "Ica / Nazca / Chincha / Pisco",
+  "repartimiento": "Encomienda de Nazca & Repartimientos de Lurin-Ica, Hanan-Ica, Chincha",
+  "source_file": "data/raw/visitas/cacicazgos_de_ica_rh/cacicazgos_de_ica_rh.pdf",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5402",
+  "source_citation": "Zevallos Quiñones, Jorge. 'Los cacicazgos de Ica [Incluye apéndice documental]', Revista Histórica Tomo XXXVIII, pp. 143-176 (visually verified PDF pp. 5, 15, 18, 21, 25 = printed pp. 147, 157, 160, 163, 167; AGN Jud. Civil leg. 108 for Nazca 1632 Retasa).",
+  "verification_tier": "pdf_image_visually_verified",
+  "units": [
+    {
+      "name": "Encomienda de Nazca — Retasa Semestral (16 de febrero de 1632)",
+      "category": "repartimiento_retasa",
+      "year": 1632,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "tributo_dinero_semestral_pesos": 471.125,
+        "tributo_dinero_anual_pesos": 942.25,
+        "hospital_indios_semestral_pesos": 19.5,
+        "fabrica_catedral_lima_semestral_pesos": 24.5,
+        "ropa_algodon_piezas_semestral": 74.5,
+        "ropa_algodon_piezas_anual": 149,
+        "trigo_fanegas_semestral": 25,
+        "trigo_fanegas_anual": 50,
+        "maiz_fanegas_semestral": 144,
+        "maiz_fanegas_anual": 288,
+        "aves_castilla_semestral": 167.5,
+        "aves_castilla_anual": 335
+      },
+      "pdf_page": 25,
+      "source_page": "p. 167 (AGN Jud. Civil leg. 108)",
+      "sub_units": [
+        {
+          "name": "Parcialidad Nazca (ayllus: Amoto, Caroaya, Copara, Porona, Utucabra)",
+          "category": "parcialidad",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "named_ayllus": 5
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Parcialidad Collao",
+          "category": "parcialidad",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Parcialidad Palpa",
+          "category": "parcialidad",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Repartimiento de Hanan-Ica — Inventario de Tierras de Don Juan Julca Changalla (30 Nov 1618)",
+      "category": "cacique_land_inventory",
+      "year": 1618,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "total_fanegadas_sum": 108,
+        "lujaraja_vina_mosto_arrobas": 500,
+        "guarangas_count": 5
+      },
+      "pdf_page": 18,
+      "source_page": "pp. 157, 160 fn. 41",
+      "sub_units": [
+        {
+          "name": "Valle de Huamani",
+          "category": "pago_tierras",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "fanegadas": 10
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Xicuento (Valle de Chacama)",
+          "category": "pago_tierras",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "fanegadas": 2
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Lindantes Comunidad de Lurin-Ica (Tinguiña)",
+          "category": "pago_tierras",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "fanegadas": 5
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pago de Characa (Guacanchari Tinguiña)",
+          "category": "pago_tierras",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "fanegadas": 30
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pago de San Juan el Viejo",
+          "category": "pago_tierras",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "fanegadas": 10
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Tierras calmas Camino Real de Pisco y la Macacona",
+          "category": "pago_tierras",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "fanegadas": 10
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pago de Moquimpa",
+          "category": "pago_tierras",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "fanegadas": 10
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pago de Chulpaca",
+          "category": "pago_tierras",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "fanegadas": 2
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pago de Villa Llana",
+          "category": "pago_tierras",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "fanegadas": 4
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Valle del Guambo (Iglesia Vieja a cerro grande)",
+          "category": "pago_tierras",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "fanegadas": 10
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pago de Lujaraja (viña nueva)",
+          "category": "pago_tierras",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "fanegadas": 10,
+            "mosto_arrobas": 500
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Comatrana (Hanan-Ica, pago de los Mochicas)",
+          "category": "pago_tierras",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "fanegadas": 5
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Repartimiento de Lurin-Ica (6 Guarangas) & Chincha (1548)",
+      "category": "region_structure",
+      "year": 1585,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "lurin_ica_guarangas_traditional": 6,
+        "lurin_ica_guarangas_1585": 6,
+        "lurin_ica_guarangas_1586": 4,
+        "hanan_ica_guarangas": 5,
+        "lurin_ica_gobernador_sueldo_1708_pesos": 50,
+        "chincha_cieza_1548_tributarios": 5000
+      },
+      "pdf_page": 5,
+      "source_page": "pp. 147, 157, 169",
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "nazca_1632_semestral_pesos": 471.125,
+    "nazca_1632_anual_pesos": 942.25,
+    "hanan_ica_1618_fanegadas_sum": 108,
+    "lurin_ica_6_guarangas": [
+      "Collana",
+      "Tallana (Tallama)",
+      "Toma",
+      "Pallana",
+      "Achira",
+      "Luca"
+    ],
+    "lurin_ica_1585_guarangas": [
+      "Tamaguaranga",
+      "Lucaguaranga",
+      "Collanaguaranga",
+      "Cocollemaguaranga",
+      "Guamrrapachaca",
+      "Achiraguaranga"
+    ],
+    "hanan_ica_5_guarangas": [
+      "Pallanaca",
+      "Cahuanxia",
+      "Marquezca",
+      "Huamani",
+      "Llamalla"
+    ],
+    "nazca_5_ayllus": [
+      "Amoto",
+      "Caroaya",
+      "Copara",
+      "Porona",
+      "Utucabra"
+    ],
+    "arith_verified": true
+  },
+  "vectors": [
+    {
+      "label": "Nazca_1632_retasa_semestral_species",
+      "unit": "mixed_species_semestral",
+      "values": [
+        {
+          "name": "Ropa de algodón (piezas)",
+          "value": 74.5
+        },
+        {
+          "name": "Trigo (fanegas)",
+          "value": 25
+        },
+        {
+          "name": "Maíz (fanegas)",
+          "value": 144
+        },
+        {
+          "name": "Aves de Castilla",
+          "value": 167.5
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 411,
+      "checksum_exact": null,
+      "notes": "Visually verified from p. 167 (PDF p. 25), AGN Jud. Civil leg. 108. Annual doubled equivalents: 149 ropa, 50 trigo, 288 maíz, 335 aves."
+    },
+    {
+      "label": "Nazca_1632_retasa_anual_species",
+      "unit": "mixed_species_anual",
+      "values": [
+        {
+          "name": "Ropa de algodón (piezas/año)",
+          "value": 149
+        },
+        {
+          "name": "Trigo (fanegas/año)",
+          "value": 50
+        },
+        {
+          "name": "Maíz (fanegas/año)",
+          "value": 288
+        },
+        {
+          "name": "Aves de Castilla (/año)",
+          "value": 335
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 822,
+      "checksum_exact": null,
+      "notes": "2x semestral (tercio) Retasa of 16 Feb 1632; exact integers!"
+    },
+    {
+      "label": "Nazca_1632_retasa_semestral_pesos",
+      "unit": "pesos_de_a_ocho",
+      "values": [
+        {
+          "name": "Tributo total dinero (471 pesos 1 real)",
+          "value": 471.125
+        },
+        {
+          "name": "Hospital de Indios (19 patacones 4 reales)",
+          "value": 19.5
+        },
+        {
+          "name": "Fábrica Catedral de Lima (24 pesos 4 reales)",
+          "value": 24.5
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 515.125,
+      "checksum_exact": null,
+      "notes": "Hospital (19.5) and Fábrica (24.5) are deducted from the gross 471.125 pesos semestral tribute."
+    },
+    {
+      "label": "Hanan_Ica_1618_Julca_Changalla_tierras",
+      "unit": "fanegadas",
+      "values": [
+        {
+          "name": "Valle de Huamani",
+          "value": 10
+        },
+        {
+          "name": "Xicuento (Chacama)",
+          "value": 2
+        },
+        {
+          "name": "Lindantes Lurin-Ica (Tinguiña)",
+          "value": 5
+        },
+        {
+          "name": "Characa (Guacanchari Tinguiña)",
+          "value": 30
+        },
+        {
+          "name": "San Juan el Viejo",
+          "value": 10
+        },
+        {
+          "name": "Camino Real de Pisco y la Macacona",
+          "value": 10
+        },
+        {
+          "name": "Moquimpa",
+          "value": 10
+        },
+        {
+          "name": "Chulpaca",
+          "value": 2
+        },
+        {
+          "name": "Villa Llana",
+          "value": 4
+        },
+        {
+          "name": "Valle del Guambo",
+          "value": 10
+        },
+        {
+          "name": "Lujaraja",
+          "value": 10
+        },
+        {
+          "name": "Comatrana (Mochicas)",
+          "value": 5
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 108,
+      "checksum_exact": null,
+      "notes": "Visually verified from p. 160 fn. 41 (PDF p. 18), Testamento 30 Nov 1618."
+    }
+  ],
+  "valley_cluster": "Ica / Nazca / Chincha / Pisco (South Coast)",
+  "granularity_type": "itemized_tasa_and_demography"
+}

@@ -1,0 +1,335 @@
+{
+  "visita_id": "ica_pisco_nazca_vazquez_espinosa_1602",
+  "title": "Corregimiento del Valle de Ica (Hanan Ica, Lurin Ica, Humay, La Nasca, Pisco y Condor) — Vázquez de Espinosa §1833",
+  "year": 1602,
+  "valley_cluster": "Ica / Ocucaje / Callango / Pisco / Nazca / Paracas",
+  "repartimiento": "Corregimiento del Valle de Ica (5 repartimientos)",
+  "source_url": "https://archive.org/details/compendioydescri00vzb",
+  "source_citation": "Vázquez de Espinosa, Antonio (1948 [c. 1629]). Compendio y descripción de las Indias Occidentales, transcrito del manuscrito original por Charles Upson Clark. Smithsonian Miscellaneous Collections, Vol. 108. Washington: Smithsonian Institution. (Tables §§1832-1864 reflect official c. 1575-1610 Toledo/post-Toledo AGI census registers.) Section §1833, pp. 644-645 (visually verified from Smithsonian 1948 printed scan, PDF p. 664).",
+  "granularity_type": "repartimiento_multi_category_census_and_tribute",
+  "vectors": [
+    {
+      "label": "tributarios_by_repartimiento",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Hananica (Hanan Ica)",
+          "value": 371,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "Lurinica (Hurin / Luren Ica)",
+          "value": 374,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "Vmay (Humay)",
+          "value": 31,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "La Nasca (Nazca)",
+          "value": 328,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "Pisco y Condor",
+          "value": 185,
+          "notes": "§1833 p.644"
+        }
+      ],
+      "stated_total": 1289
+    },
+    {
+      "label": "viejos_by_repartimiento",
+      "unit": "viejos",
+      "values": [
+        {
+          "name": "Hananica (Hanan Ica)",
+          "value": 50,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "Lurinica (Hurin / Luren Ica)",
+          "value": 90,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "Vmay (Humay)",
+          "value": 9,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "La Nasca (Nazca)",
+          "value": 48,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "Pisco y Condor",
+          "value": 51,
+          "notes": "§1833 p.644"
+        }
+      ],
+      "stated_total": 248
+    },
+    {
+      "label": "mozos_by_repartimiento",
+      "unit": "muchachos",
+      "values": [
+        {
+          "name": "Hananica (Hanan Ica)",
+          "value": 398,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "Lurinica (Hurin / Luren Ica)",
+          "value": 237,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "Vmay (Humay)",
+          "value": 12,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "La Nasca (Nazca)",
+          "value": 163,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "Pisco y Condor",
+          "value": 114,
+          "notes": "§1833 p.644"
+        }
+      ],
+      "stated_total": 924
+    },
+    {
+      "label": "mujeres_by_repartimiento",
+      "unit": "mujeres",
+      "values": [
+        {
+          "name": "Hananica (Hanan Ica)",
+          "value": 403,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "Lurinica (Hurin / Luren Ica)",
+          "value": 607,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "Vmay (Humay)",
+          "value": 26,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "La Nasca (Nazca)",
+          "value": 384,
+          "notes": "§1833 p.644"
+        },
+        {
+          "name": "Pisco y Condor",
+          "value": 341,
+          "notes": "§1833 p.644"
+        }
+      ],
+      "stated_total": 1761
+    },
+    {
+      "label": "tributo_con_costas_pesos_ensayados",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Hananica (Hanan Ica)",
+          "value": 1723,
+          "notes": "printed '1,723-2t-5'"
+        },
+        {
+          "name": "Lurinica (Hurin / Luren Ica)",
+          "value": 1761,
+          "notes": "printed '1,761-1-11'"
+        },
+        {
+          "name": "Vmay (Humay)",
+          "value": 132,
+          "notes": "printed '132-5-10'"
+        },
+        {
+          "name": "La Nasca (Nazca)",
+          "value": 1491,
+          "notes": "printed '1,491-2-6'"
+        },
+        {
+          "name": "Pisco y Condor",
+          "value": 901,
+          "notes": "printed '901-7'"
+        }
+      ],
+      "stated_total": 6010
+    },
+    {
+      "label": "tributo_sin_costas_pesos_ensayados",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Hananica (Hanan Ica)",
+          "value": 938,
+          "notes": "printed '938-1t-3'"
+        },
+        {
+          "name": "Lurinica (Hurin / Luren Ica)",
+          "value": 1086,
+          "notes": "printed '1,086-7'"
+        },
+        {
+          "name": "La Nasca (Nazca)",
+          "value": 792,
+          "notes": "printed '792-7-5'"
+        },
+        {
+          "name": "Pisco y Condor",
+          "value": 556,
+          "notes": "printed '556-7'"
+        }
+      ],
+      "stated_total": 3374
+    },
+    {
+      "label": "hanan_ica_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 371,
+          "notes": "Hananica row, §1833 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 50,
+          "notes": "Hananica row, §1833 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 398,
+          "notes": "Hananica row, §1833 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 403,
+          "notes": "Hananica row, §1833 p.644"
+        }
+      ],
+      "stated_total": 1222
+    },
+    {
+      "label": "lurin_ica_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 374,
+          "notes": "Lurinica row, §1833 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 90,
+          "notes": "Lurinica row, §1833 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 237,
+          "notes": "Lurinica row, §1833 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 607,
+          "notes": "Lurinica row, §1833 p.644"
+        }
+      ],
+      "stated_total": 1308
+    },
+    {
+      "label": "la_nasca_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 328,
+          "notes": "La Nasca row, §1833 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 48,
+          "notes": "La Nasca row, §1833 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 163,
+          "notes": "La Nasca row, §1833 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 384,
+          "notes": "La Nasca row, §1833 p.644"
+        }
+      ],
+      "stated_total": 923
+    },
+    {
+      "label": "pisco_condor_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 185,
+          "notes": "Pisco y Condor row, §1833 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 51,
+          "notes": "Pisco y Condor row, §1833 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 114,
+          "notes": "Pisco y Condor row, §1833 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 341,
+          "notes": "Pisco y Condor row, §1833 p.644"
+        }
+      ],
+      "stated_total": 691
+    },
+    {
+      "label": "humay_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 31,
+          "notes": "Vmay row, §1833 p.644"
+        },
+        {
+          "name": "viejos",
+          "value": 9,
+          "notes": "Vmay row, §1833 p.644"
+        },
+        {
+          "name": "muchachos",
+          "value": 12,
+          "notes": "Vmay row, §1833 p.644"
+        },
+        {
+          "name": "mujeres",
+          "value": 26,
+          "notes": "Vmay row, §1833 p.644"
+        }
+      ],
+      "stated_total": 78
+    }
+  ],
+  "raw_notes": "Visually verified directly from scanned Smithsonian 1948 p. 644. ALL FOUR demographic columns sum EXACTLY to printed totals: Tributarios=1289, Viejos=248, Mozos=924, Mujeres=1761 (grand total=4222 persons). Each tributario paid 4 pesos 7 tomines ensayados + 1 tomin hospital. Exact con costas sum = 6,010 ps 3 ts 8 gr; sin costas = 3,374 ps 6 ts 8 gr."
+}

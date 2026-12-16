@@ -1,0 +1,227 @@
+{
+  "visita_id": "ilabaya_tacna_tasa_la_gasca_1549",
+  "title": "Tasa de La Gasca (~1549) del Repartimiento de Ilabaya (parcialidades Cinto, Margarata, Curibaya, Candarave — Hernán Rodríguez de San Juan / Huelva)",
+  "year": 1549,
+  "valley_cluster": "Lluta / Arica / Tacna / Ilabaya (South Coast)",
+  "repartimiento": "Valles de Ilabaya (Cinto, Margarata, Curibaya, Candarave; encomienda de Hernán Rodríguez de San Juan)",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/6883",
+  "source_citation": "Cúneo-Vidal, Rómulo (1919). 'Noticia histórica del pueblo de Ilabaya'. Revista Histórica, Tomo VI, pp. 148-152 (transcribing original cédula in Archivo de la ciudad de Arica).",
+  "granularity_type": "itemized_tribute_and_doctrina_quota",
+  "vectors": [
+    {
+      "label": "la_gasca_1549_ilabaya_itemized_tribute_27_items",
+      "unit": "mixed_colonial_tribute_units",
+      "values": [
+        {
+          "name": "coca_costales",
+          "value": 20,
+          "notes": "Item 1: 20 costales de coca cada año"
+        },
+        {
+          "name": "vestidos_algodon",
+          "value": 300,
+          "notes": "Item 2: 300 vestidos algodón/año (150 cada 6 meses)"
+        },
+        {
+          "name": "vestidos_lana",
+          "value": 50,
+          "notes": "Item 2: 50 vestidos lana/año (25 cada 6 meses)"
+        },
+        {
+          "name": "cama_algodon_panos",
+          "value": 5,
+          "notes": "Item 3: 1 cama de algodón de 5 paños pintados"
+        },
+        {
+          "name": "colchones_lana_y_algodon",
+          "value": 2,
+          "notes": "Item 3: 2 colchones (1 lana, 1 algodón)"
+        },
+        {
+          "name": "ojonas_unidades",
+          "value": 6,
+          "notes": "Item 3: 6 ojonas"
+        },
+        {
+          "name": "toldos_medianos",
+          "value": 2,
+          "notes": "Item 3: 1 toldo cada 6 meses = 2/año"
+        },
+        {
+          "name": "maiz_fanegas",
+          "value": 300,
+          "notes": "Item 4: 300 hanegas maíz (siembran 10-12 hanegas)"
+        },
+        {
+          "name": "trigo_fanegas",
+          "value": 500,
+          "notes": "Item 4: 500 hanegas trigo (siembran 15 hanegas; parte entregada en puerto de Arica)"
+        },
+        {
+          "name": "ovejas_unidades",
+          "value": 50,
+          "notes": "Item 5: 50 ovejas"
+        },
+        {
+          "name": "corderos_unidades",
+          "value": 50,
+          "notes": "Item 5: 50 corderos (total 100, 25 cada 3 meses)"
+        },
+        {
+          "name": "puercos_unidades",
+          "value": 15,
+          "notes": "Item 6: 15 puercos después del primer año"
+        },
+        {
+          "name": "carneros_con_costales",
+          "value": 50,
+          "notes": "Item 7: 50 carneros con costales y guascas (25 cada 6 meses)"
+        },
+        {
+          "name": "aves_unidades",
+          "value": 150,
+          "notes": "Item 8: 150 aves, mitad hembras"
+        },
+        {
+          "name": "huevos_por_dia_pescado_tambo",
+          "value": 15,
+          "notes": "Item 9: 15 huevos cada dia de pescado y cuaresma"
+        },
+        {
+          "name": "pescado_seco_arrobas",
+          "value": 50,
+          "notes": "Item 10: 50 arrobas de pescado seco"
+        },
+        {
+          "name": "sebo_arrobas",
+          "value": 2,
+          "notes": "Item 11: 2 arrobas de sebo (1 cada 6 meses)"
+        },
+        {
+          "name": "sal_fanegas",
+          "value": 6,
+          "notes": "Item 12: 3 hanegas cada 6 meses = 6/año"
+        },
+        {
+          "name": "cueros_lobo_marino",
+          "value": 10,
+          "notes": "Item 13: 10 cueros de lobo marino"
+        },
+        {
+          "name": "sillas_de_espaldas",
+          "value": 6,
+          "notes": "Item 14: 6 sillas de espaldas"
+        },
+        {
+          "name": "bateas_medianas",
+          "value": 6,
+          "notes": "Item 14: 6 bateas medianas"
+        },
+        {
+          "name": "platos_de_palo",
+          "value": 10,
+          "notes": "Item 14: 10 platos de palo"
+        },
+        {
+          "name": "escudillas_de_palo",
+          "value": 10,
+          "notes": "Item 14: 10 escudillas"
+        },
+        {
+          "name": "aji_cestos",
+          "value": 100,
+          "notes": "Item 15: 100 cestos de ají"
+        },
+        {
+          "name": "cabullas_con_latigos",
+          "value": 50,
+          "notes": "Item 16: 50 cabullas con látigos"
+        },
+        {
+          "name": "alpargatas_pares",
+          "value": 50,
+          "notes": "Item 16: 50 pares de alpargatas"
+        },
+        {
+          "name": "jaquimas_con_cabestros",
+          "value": 10,
+          "notes": "Item 16: 10 jáquimas con cabestros"
+        },
+        {
+          "name": "bastas_algodon_caballos",
+          "value": 200,
+          "notes": "Item 17: 200 bastas de algodón para caballos"
+        },
+        {
+          "name": "indios_servicio_casa_arequipa",
+          "value": 15,
+          "notes": "Item 18: 15 indios (2 carpinteros)"
+        },
+        {
+          "name": "indios_guarda_ganados",
+          "value": 5,
+          "notes": "Item 18: 5 indios para ganados y huertas"
+        },
+        {
+          "name": "sementera_maiz_fanegas",
+          "value": 4,
+          "notes": "Item 19: 4 hanegas maíz"
+        },
+        {
+          "name": "sementera_trigo_fanegas",
+          "value": 6,
+          "notes": "Item 19: 6 hanegas trigo"
+        }
+      ],
+      "stated_total": null
+    },
+    {
+      "label": "doctrina_sustento_clergyman_quotas",
+      "unit": "mixed_colonial_units",
+      "values": [
+        {
+          "name": "maiz_anual_fanegas",
+          "value": 25,
+          "notes": "25 hanegas de maíz/año"
+        },
+        {
+          "name": "trigo_anual_fanegas",
+          "value": 12,
+          "notes": "12 hanegas de trigo/año"
+        },
+        {
+          "name": "ovejas_mensual",
+          "value": 1,
+          "notes": "1 oveja/mes (12/año)"
+        },
+        {
+          "name": "aves_semanal",
+          "value": 5,
+          "notes": "5 aves/semana"
+        },
+        {
+          "name": "puercos_trimestral",
+          "value": 1,
+          "notes": "1 puerco cada 3 meses (4/año)"
+        },
+        {
+          "name": "huevos_diario",
+          "value": 6,
+          "notes": "6 huevos/día"
+        },
+        {
+          "name": "pescado_libras_dia_pescado",
+          "value": 6,
+          "notes": "6 libras los días de pescado"
+        },
+        {
+          "name": "pescados_cuaresma",
+          "value": 100,
+          "notes": "100 pescados en cuaresma"
+        }
+      ],
+      "stated_total": null
+    }
+  ],
+  "raw_notes": "Grain and cotton were delivered in part directly to the port of Arica. Original cédula held in Archivo de Arica; verified verbatim from Revista Histórica VI pp. 149-151."
+}

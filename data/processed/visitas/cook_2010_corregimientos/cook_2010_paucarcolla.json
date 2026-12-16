@@ -1,0 +1,263 @@
+{
+  "visita_id": "cook2010_paucarcolla",
+  "title": "Colonial Demographic Series for Corregimiento of Paucarcolla (1532-1694, Cook 2010 Appendix)",
+  "year": "1570-1620",
+  "region": "Altiplano",
+  "valley": "Paucarcolla / Puno",
+  "repartimiento": "Corregimiento de Paucarcolla (7 repartimientos)",
+  "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+  "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620 (Lima: Fondo Editorial PUCP), Apéndice: Población indígena: datos, pp. 329-368 (originally Demographic Collapse: Indian Peru 1520-1620, Cambridge 1981 / HAHR 62, 1982).",
+  "units": [
+    {
+      "name": "Vilque",
+      "category": "repartimiento",
+      "primary_year": 1573,
+      "tributarios": 325,
+      "viejos": 55,
+      "muchachos": 273,
+      "mujeres": 609,
+      "total_pop": 1262,
+      "tribute_items": {},
+      "archival_source": "",
+      "arith_status": "exact_5col",
+      "sub_units": [
+        {
+          "name": "Vilque (1573)",
+          "category": "census_observation",
+          "year": 1573,
+          "tributarios": 325,
+          "viejos": 55,
+          "muchachos": 273,
+          "mujeres": 609,
+          "total_pop": 1262,
+          "tribute_items": {},
+          "archival_source": "",
+          "arith_status": "exact_5col",
+          "pdf_page": 369,
+          "has_asterisk": false,
+          "note": null,
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Puno",
+      "category": "repartimiento",
+      "primary_year": 1573,
+      "tributarios": 983,
+      "viejos": 225,
+      "muchachos": 1065,
+      "mujeres": 2132,
+      "total_pop": 4405,
+      "tribute_items": {},
+      "archival_source": "",
+      "arith_status": "exact_5col",
+      "sub_units": [
+        {
+          "name": "Puno (1573)",
+          "category": "census_observation",
+          "year": 1573,
+          "tributarios": 983,
+          "viejos": 225,
+          "muchachos": 1065,
+          "mujeres": 2132,
+          "total_pop": 4405,
+          "tribute_items": {},
+          "archival_source": "",
+          "arith_status": "exact_5col",
+          "pdf_page": 369,
+          "has_asterisk": false,
+          "note": null,
+          "sub_units": []
+        },
+        {
+          "name": "Puno (1591)",
+          "category": "census_observation",
+          "year": 1591,
+          "tributarios": 1083,
+          "viejos": null,
+          "muchachos": null,
+          "mujeres": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "archival_source": "",
+          "arith_status": "tribs_only",
+          "pdf_page": 369,
+          "has_asterisk": false,
+          "note": null,
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Paucarcolla",
+      "category": "repartimiento",
+      "primary_year": 1573,
+      "tributarios": 1003,
+      "viejos": 205,
+      "muchachos": 1059,
+      "mujeres": 2319,
+      "total_pop": 4586,
+      "tribute_items": {},
+      "archival_source": "",
+      "arith_status": "exact_5col",
+      "sub_units": [
+        {
+          "name": "Paucarcolla (1573)",
+          "category": "census_observation",
+          "year": 1573,
+          "tributarios": 1003,
+          "viejos": 205,
+          "muchachos": 1059,
+          "mujeres": 2319,
+          "total_pop": 4586,
+          "tribute_items": {},
+          "archival_source": "",
+          "arith_status": "exact_5col",
+          "pdf_page": 369,
+          "has_asterisk": false,
+          "note": null,
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Capachica",
+      "category": "repartimiento",
+      "primary_year": 1573,
+      "tributarios": 1303,
+      "viejos": 245,
+      "muchachos": 1038,
+      "mujeres": 2774,
+      "total_pop": 5360,
+      "tribute_items": {},
+      "archival_source": "",
+      "arith_status": "exact_5col",
+      "sub_units": [
+        {
+          "name": "Capachica (1573)",
+          "category": "census_observation",
+          "year": 1573,
+          "tributarios": 1303,
+          "viejos": 245,
+          "muchachos": 1038,
+          "mujeres": 2774,
+          "total_pop": 5360,
+          "tribute_items": {},
+          "archival_source": "",
+          "arith_status": "exact_5col",
+          "pdf_page": 369,
+          "has_asterisk": false,
+          "note": null,
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Coata",
+      "category": "repartimiento",
+      "primary_year": 1573,
+      "tributarios": 448,
+      "viejos": 27,
+      "muchachos": 297,
+      "mujeres": 734,
+      "total_pop": 1506,
+      "tribute_items": {},
+      "archival_source": "",
+      "arith_status": "exact_5col",
+      "sub_units": [
+        {
+          "name": "Coata (1573)",
+          "category": "census_observation",
+          "year": 1573,
+          "tributarios": 448,
+          "viejos": 27,
+          "muchachos": 297,
+          "mujeres": 734,
+          "total_pop": 1506,
+          "tribute_items": {},
+          "archival_source": "",
+          "arith_status": "exact_5col",
+          "pdf_page": 369,
+          "has_asterisk": false,
+          "note": null,
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Huancané",
+      "category": "repartimiento",
+      "primary_year": 1573,
+      "tributarios": 753,
+      "viejos": 193,
+      "muchachos": 806,
+      "mujeres": 1642,
+      "total_pop": 3394,
+      "tribute_items": {},
+      "archival_source": "",
+      "arith_status": "exact_5col",
+      "sub_units": [
+        {
+          "name": "Huancané (1573)",
+          "category": "census_observation",
+          "year": 1573,
+          "tributarios": 753,
+          "viejos": 193,
+          "muchachos": 806,
+          "mujeres": 1642,
+          "total_pop": 3394,
+          "tribute_items": {},
+          "archival_source": "",
+          "arith_status": "exact_5col",
+          "pdf_page": 369,
+          "has_asterisk": false,
+          "note": null,
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Moho y Conima",
+      "category": "repartimiento",
+      "primary_year": 1573,
+      "tributarios": 585,
+      "viejos": 151,
+      "muchachos": 641,
+      "mujeres": 1383,
+      "total_pop": 2768,
+      "tribute_items": {},
+      "archival_source": "",
+      "arith_status": "source_table_sum_mismatch_2760_vs_2768",
+      "sub_units": [
+        {
+          "name": "Moho y Conima (1573)",
+          "category": "census_observation",
+          "year": 1573,
+          "tributarios": 585,
+          "viejos": 151,
+          "muchachos": 641,
+          "mujeres": 1383,
+          "total_pop": 2768,
+          "tribute_items": {},
+          "archival_source": "",
+          "arith_status": "source_table_sum_mismatch_2760_vs_2768",
+          "pdf_page": 369,
+          "has_asterisk": false,
+          "note": null,
+          "sub_units": []
+        }
+      ]
+    }
+  ],
+  "grand_totals": {
+    "repartimiento_count": 7,
+    "observation_count": 8,
+    "toledo_wave_1570_1578_tributarios_sum": 5400,
+    "toledo_wave_1570_1578_total_pop_sum": 23281,
+    "toledo_wave_repartimientos_reporting": 7,
+    "revisita_wave_1590_1618_tributarios_sum": 1083,
+    "revisita_wave_1590_1618_total_pop_sum": null,
+    "revisita_wave_repartimientos_reporting": 1
+  }
+}

@@ -1,0 +1,2217 @@
+{
+  "visita_id": "tulpo_yamobamba_1625_1631_khipu_livestock",
+  "title": "Hacienda Tulpo y Yamobamba (Huamachuco/Cajamarca): 5 Auditorías Ganaderas por Quipucamayos (1625, 1626, 1631 — Cuadros 3 a 7)",
+  "year": "1625-1631",
+  "region": "North Sierra",
+  "valley": "Huamachuco / Santiago de Chuco / Cajabamba / Usquil / Cajamarca",
+  "repartimiento": "Estancias de Tulpo y Yamobamba (Común de indios de Huamachuco; ayllus/pachacas nombrados)",
+  "source_file": "data/raw/visitas/el_quipu_colonial_2013/el_quipu_colonial_2013_djvu.txt",
+  "source_url": "https://archive.org/details/aa.-vv.-el-quipu-colonial.-estudios-y-materiales-2013",
+  "source_citation": "Castro de Trelles, Lucila (2013). 'Quipus coloniales para el conteo del ganado: el caso de la hacienda Tulpo del común de los indios de Huamachuco en el siglo XVII', in Curatola & de la Puente Luna (eds.), El quipu colonial (Lima: PUCP), Cuadros 3-7, pp. 370-377 (ARC Leg. 14 [1626] ff. 11r-13v, 66r-67r, 87r-89v; ARC Leg. 19 [1631] ff. 49r-56v). Supplements Cuadro 2 (1611) already in visitas/tulpo_yamobamba_1611_khipu_livestock.json.",
+  "verification_tier": "ocr_checksum_verified",
+  "cross_audit_note_1611": "John Topic (2013, Cuadro 2 p. 52) lists 1611 Tulpo cattle as 753 vacas + 318 becerros (+ 95 padres + 42 + 9 = 1,217), whereas Castro de Trelles (2013, Cuadro 2 p. 369) lists 353 vacas + 718 becerros (+ 95 + 42 + 9 = 1,217); both sum identically to 1,217 (digit transposition 753/318 vs 353/718).",
+  "units": [
+    {
+      "name": "Cuadro 3: Conteo Tulpo y Yamobamba ante Juez Jerónimo de Espinosa (Febrero 1625)",
+      "category": "khipu_livestock_audit",
+      "year": 1625,
+      "tributarios": null,
+      "total_pop": 22929,
+      "tribute_items": {
+        "tulpo_ganado_vacuno": 1042,
+        "tulpo_ganado_ovejuno": 11754,
+        "yamobamba_ganado_vacuno": 866,
+        "yamobamba_ganado_ovejuno_lote1_stated": 5410,
+        "yamobamba_ganado_ovejuno_lote1_computed": 4858,
+        "yamobamba_ganado_ovejuno_lote2": 3452,
+        "ganado_equino_stated": 229
+      },
+      "folio": "ARC Leg. 14 [1626], f. 11r-13v",
+      "source_page": "pp. 370-371",
+      "sub_units": [
+        {
+          "name": "Tulpo — Ganado Vacuno (Feb 1625)",
+          "category": "livestock_category",
+          "tributarios": null,
+          "total_pop": 1042,
+          "tribute_items": {
+            "vacas_vientre": 611,
+            "toros_padres": 59,
+            "terneros_1ano_mas": 84,
+            "becerros_machos": 285,
+            "novillos": 3
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Tulpo — Ganado Ovejuno (12 guardianes, Feb 1625)",
+          "category": "livestock_category",
+          "tributarios": null,
+          "total_pop": 11754,
+          "tribute_items": {
+            "cabezas_ovejuno": 11754
+          },
+          "sub_units": [
+            {
+              "name": "Pedro Tanta Mango (Santiago de Chuco — ovejas de vientre)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 547,
+              "tribute_items": {
+                "cabezas": 547,
+                "agregados_carneros_padres": 10
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Martín Tanta Julca (Santiago de Chuco — ovejas vacías)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 920,
+              "tribute_items": {
+                "cabezas": 920,
+                "agregados_carneros": 39
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Chuqui Xulca (Santiago de Chuco — ovejas paridas)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 610,
+              "tribute_items": {
+                "cabezas": 610
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Chuqui Xulca (corderos de 3 a 2 meses)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 605,
+              "tribute_items": {
+                "cabezas": 605
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Joan Pinco (Santiago de Chuco — ovejas madres)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 904,
+              "tribute_items": {
+                "cabezas": 904,
+                "agregados_carneros_padres": 40,
+                "agregados_borregos": 7
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Alonso Guacarmagos (Santiago de Chuco — ovejas)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 890,
+              "tribute_items": {
+                "cabezas": 890,
+                "agregados_carneros": 30
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Agustín Tantajulca (ovejas madres)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 821,
+              "tribute_items": {
+                "cabezas": 821,
+                "agregados_carneros_padres": 29
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Quispenaupa (ovejas de 1 año)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 1071,
+              "tribute_items": {
+                "cabezas": 1071
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Diego Llachimango (ovejas madres)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 619,
+              "tribute_items": {
+                "cabezas": 619,
+                "agregados_carneros_padres": 20
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Diego Llachimango (ovejas del indio de la manada)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 3,
+              "tribute_items": {
+                "cabezas": 3
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Diego Llachimango (corderos y corderas de 6 meses)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 591,
+              "tribute_items": {
+                "cabezas": 591
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Diego Guamanquiliche (ovejas madres)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 640,
+              "tribute_items": {
+                "cabezas": 640,
+                "agregados_carneros_padres_raw": 390
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Diego Guamanquiliche (corderos y corderas de 4 a 5 meses)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 593,
+              "tribute_items": {
+                "cabezas": 593
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Agustín (ovejas madres)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 862,
+              "tribute_items": {
+                "cabezas": 862,
+                "agregados_carneros_padres": 40,
+                "agregados_borregos": 7
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Pedro Llacsacóndor (ovejas preñadas)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 316,
+              "tribute_items": {
+                "cabezas": 316
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Pedro Llacsacóndor (ovejas paridas)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 128,
+              "tribute_items": {
+                "cabezas": 128
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Pedro Llacsacóndor (corderos de 10 días)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 128,
+              "tribute_items": {
+                "cabezas": 128
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Pedro Llacsacóndor (ovejas madres)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 194,
+              "tribute_items": {
+                "cabezas": 194
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Pedro Llacsacóndor (corderos recién nacidos)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 186,
+              "tribute_items": {
+                "cabezas": 186
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Yallicondor (carneros de año más o menos)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 1126,
+              "tribute_items": {
+                "cabezas": 1126
+              },
+              "sub_units": []
+            }
+          ]
+        },
+        {
+          "name": "Yamobamba — Ganado Vacuno (Feb 1625)",
+          "category": "livestock_category",
+          "tributarios": null,
+          "total_pop": 866,
+          "tribute_items": {
+            "vacas_madres": 528,
+            "toros_padres": 77,
+            "terneros_2anos_menos": 261
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Yamobamba — Ganado Ovejuno Lote 2 (21 Feb 1625, 4 guardianes)",
+          "category": "livestock_category",
+          "tributarios": null,
+          "total_pop": 3452,
+          "tribute_items": {
+            "cabezas_ovejuno": 3452
+          },
+          "sub_units": [
+            {
+              "name": "Juan Baptista (ovejas)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 844,
+              "tribute_items": {
+                "cabezas": 844
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Baptista (borregos y borregas 1 año)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 528,
+              "tribute_items": {
+                "cabezas": 528
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Baptista (cordero recién nacido)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 1,
+              "tribute_items": {
+                "cabezas": 1
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Pedro Julcaraico (ovejas)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 685,
+              "tribute_items": {
+                "cabezas": 685
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Martín Pisanvigil (ovejas preñadas)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 580,
+              "tribute_items": {
+                "cabezas": 580
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Martín Pisanvigil (madres paridas)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 64,
+              "tribute_items": {
+                "cabezas": 64
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Martín Pisanvigil (corderos recién nacidos)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 76,
+              "tribute_items": {
+                "cabezas": 76
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Agustín Francisco (ovejas madres)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 342,
+              "tribute_items": {
+                "cabezas": 342
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Agustín Francisco (corderas y corderos recién nacidos)",
+              "category": "manada",
+              "tributarios": null,
+              "total_pop": 332,
+              "tribute_items": {
+                "cabezas": 332
+              },
+              "sub_units": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cuadro 4: Entrega de Tulpo a Diego Casolín de Arratia (11-12 Mayo 1626)",
+      "category": "khipu_livestock_audit",
+      "year": 1626,
+      "tributarios": null,
+      "total_pop": 14598,
+      "tribute_items": {
+        "ganado_ovejuno": 13190,
+        "ganado_vacuno_computed": 1048,
+        "ganado_vacuno_stated": 1042,
+        "ganado_equino": 360
+      },
+      "folio": "ARC Leg. 14 [1626], f. 87r-89v",
+      "source_page": "pp. 372-373",
+      "sub_units": [
+        {
+          "name": "Tulpo — Ganado Ovejuno (4 lotes, 14 guardianes, Mayo 1626)",
+          "category": "livestock_category",
+          "tributarios": null,
+          "total_pop": 13190,
+          "tribute_items": {
+            "lote1": 4194,
+            "lote2": 3107,
+            "lote3": 3976,
+            "lote4": 1913
+          },
+          "sub_units": [
+            {
+              "name": "Lote 1 (subtotal 4,194)",
+              "category": "manada_batch",
+              "tributarios": null,
+              "total_pop": 4194,
+              "tribute_items": {
+                "cabezas": 4194
+              },
+              "sub_units": [
+                {
+                  "name": "Juan Tantayalla (Santiago de Chuco — ovejas madres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 610,
+                  "tribute_items": {
+                    "cabezas": 610
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Juan Tantayalla (corderos 11-20 días)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 601,
+                  "tribute_items": {
+                    "cabezas": 601
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Diego Guamanquilich (Santiago de Chuco — ovejas madres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 573,
+                  "tribute_items": {
+                    "cabezas": 573
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Diego Guamanquilich (carneros padres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 34,
+                  "tribute_items": {
+                    "cabezas": 34
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Diego Guamanquilich (borregas 1.5 años)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 250,
+                  "tribute_items": {
+                    "cabezas": 250
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Juan Paganimango (Santiago de Chuco — ovejas madres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 620,
+                  "tribute_items": {
+                    "cabezas": 620
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Juan Paganimango (corderos 1-3 meses)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 620,
+                  "tribute_items": {
+                    "cabezas": 620
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Agustín Tanta Julca (Santiago de Chuco — ovejas madres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 836,
+                  "tribute_items": {
+                    "cabezas": 836
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Agustín Tanta Julca (carneros padres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 50,
+                  "tribute_items": {
+                    "cabezas": 50
+                  },
+                  "sub_units": []
+                }
+              ]
+            },
+            {
+              "name": "Lote 2 (subtotal 3,107)",
+              "category": "manada_batch",
+              "tributarios": null,
+              "total_pop": 3107,
+              "tribute_items": {
+                "cabezas": 3107
+              },
+              "sub_units": [
+                {
+                  "name": "Pedro de Salvador (Huamachuco — ovejas madres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 276,
+                  "tribute_items": {
+                    "cabezas": 276
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Pedro de Salvador (carneros padres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 35,
+                  "tribute_items": {
+                    "cabezas": 35
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Pedro de Salvador (borregas 1.5 años)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 300,
+                  "tribute_items": {
+                    "cabezas": 300
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Alonso Guacar Guago (Santiago de Chuco — ovejas madres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 826,
+                  "tribute_items": {
+                    "cabezas": 826
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Alonso Guacar Guago (carneros padres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 34,
+                  "tribute_items": {
+                    "cabezas": 34
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Diego Lachimango (Santiago de Chuco — ovejas madres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 374,
+                  "tribute_items": {
+                    "cabezas": 374
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Diego Lachimango (carneros padres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 30,
+                  "tribute_items": {
+                    "cabezas": 30
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Diego Lachimango (corderos 6-9 meses)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 596,
+                  "tribute_items": {
+                    "cabezas": 596
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Martín Tanta Julca (Santiago de Chuco — ovejas madres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 594,
+                  "tribute_items": {
+                    "cabezas": 594
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Martín Tanta Julca (carneros padres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 42,
+                  "tribute_items": {
+                    "cabezas": 42
+                  },
+                  "sub_units": []
+                }
+              ]
+            },
+            {
+              "name": "Lote 3 (subtotal 3,976)",
+              "category": "manada_batch",
+              "tributarios": null,
+              "total_pop": 3976,
+              "tribute_items": {
+                "cabezas": 3976
+              },
+              "sub_units": [
+                {
+                  "name": "Pedro Tantamango (Huamachuco — ovejas madres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 587,
+                  "tribute_items": {
+                    "cabezas": 587
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Pedro Tantamango (carneros padres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 30,
+                  "tribute_items": {
+                    "cabezas": 30
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Pedro Tantamango (corderos 3.5-5 meses)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 588,
+                  "tribute_items": {
+                    "cabezas": 588
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Joan Quispe (Santiago de Chuco — ovejas madres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 535,
+                  "tribute_items": {
+                    "cabezas": 535
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Joan Quispe (carneros padres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 30,
+                  "tribute_items": {
+                    "cabezas": 30
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Joan Quispe (corderos 8-10 meses)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 525,
+                  "tribute_items": {
+                    "cabezas": 525
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Pedro Llaxa Cóndor (Santiago de Chuco — carneros 11-13.5m)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 888,
+                  "tribute_items": {
+                    "cabezas": 888
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Pedro Ayacmango (Santiago de Chuco — ovejas madres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 345,
+                  "tribute_items": {
+                    "cabezas": 345
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Pedro Ayacmango (carneros padres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 48,
+                  "tribute_items": {
+                    "cabezas": 48
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Pedro Ayacmango (borregas 1.5 años para madres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 400,
+                  "tribute_items": {
+                    "cabezas": 400
+                  },
+                  "sub_units": []
+                }
+              ]
+            },
+            {
+              "name": "Lote 4 (subtotal 1,913)",
+              "category": "manada_batch",
+              "tributarios": null,
+              "total_pop": 1913,
+              "tribute_items": {
+                "cabezas": 1913
+              },
+              "sub_units": [
+                {
+                  "name": "Joan Guamanchata (Santiago de Chuco — borregas total: 241+250+503)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 994,
+                  "tribute_items": {
+                    "cabezas": 994
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Joan Quispeñaupa preñadero (Santiago de Chuco — ovejas madres)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 500,
+                  "tribute_items": {
+                    "cabezas": 500
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Joan Quispeñaupa (ovejas paridas)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 211,
+                  "tribute_items": {
+                    "cabezas": 211
+                  },
+                  "sub_units": []
+                },
+                {
+                  "name": "Joan Quispeñaupa (corderitos 13 días)",
+                  "category": "manada",
+                  "tributarios": null,
+                  "total_pop": 208,
+                  "tribute_items": {
+                    "cabezas": 208
+                  },
+                  "sub_units": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tulpo — Ganado Vacuno (Mayo 1626)",
+          "category": "livestock_category",
+          "tributarios": null,
+          "total_pop": 1048,
+          "tribute_items": {
+            "vacas_vientre": 611,
+            "toros_padres": 59,
+            "terneros_1ano_mas": 84,
+            "becerros_machos": 285,
+            "novillos": 9,
+            "stated_total_note": 1042
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Tulpo — Ganado Equino (Mayo 1626)",
+          "category": "livestock_category",
+          "tributarios": null,
+          "total_pop": 360,
+          "tribute_items": {
+            "yeguas_madres": 175,
+            "caballos_padres": 22,
+            "potros_2anos": 43,
+            "potros_1ano_recien_nacidos": 120
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Cuadro 5: Recibo del Ganado del Aijadero de Yamobamba (4 Mayo 1626)",
+      "category": "khipu_livestock_audit",
+      "year": 1626,
+      "tributarios": null,
+      "total_pop": 8934,
+      "tribute_items": {
+        "ganado_ovejuno": 8934
+      },
+      "folio": "ARC Leg. 14 [1626], f. 66r-67r",
+      "source_page": "p. 374",
+      "sub_units": [
+        {
+          "name": "Agustín Condor Quilich (Huamachuco — ovejas madres)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 580,
+          "tribute_items": {
+            "cabezas": 580
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Condor Quilich (carneros padres)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 50,
+          "tribute_items": {
+            "cabezas": 50
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Joan Condor (Huamachuco — ovejas madres)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 671,
+          "tribute_items": {
+            "cabezas": 671
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Joan Condor (carneros padres)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 48,
+          "tribute_items": {
+            "cabezas": 48
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Guagoxmango (Huamachuco — ovejas madres)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 631,
+          "tribute_items": {
+            "cabezas": 631
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Guagoxmango (carneros padres)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 43,
+          "tribute_items": {
+            "cabezas": 43
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Pomaquilich 1 (Huamachuco — ovejas madres)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 600,
+          "tribute_items": {
+            "cabezas": 600
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Pomaquilich 1 (corderos 3-7 meses)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 588,
+          "tribute_items": {
+            "cabezas": 588
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Pomaquilich 2 (Huamachuco — ovejas madres)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 600,
+          "tribute_items": {
+            "cabezas": 600
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Pomaquilich 2 (corderos 2-3 meses)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 583,
+          "tribute_items": {
+            "cabezas": 583
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pedro Julca Jayco (Huamachuco — ovejas madres)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 591,
+          "tribute_items": {
+            "cabezas": 591
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pedro Julca Jayco (carneros padres)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 19,
+          "tribute_items": {
+            "cabezas": 19
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pedro Julca Jayco (corderos 8-10 meses)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 458,
+          "tribute_items": {
+            "cabezas": 458
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Domingo Guacchapoma (Huamachuco — carneros 1 año 2m)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 600,
+          "tribute_items": {
+            "cabezas": 600
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Joan Tumbamango (Huamachuco — ovejas madres)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 539,
+          "tribute_items": {
+            "cabezas": 539
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Joan Tumbamango (corderos recién nacidos a 2m)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 519,
+          "tribute_items": {
+            "cabezas": 519
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pedro Cañicares (Santiago de Chuco — ovejas madres)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 141,
+          "tribute_items": {
+            "cabezas": 141
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pedro Cañicares (corderos recién nacidos)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 9,
+          "tribute_items": {
+            "cabezas": 9
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pedro Cañicares (ovejas madres extra)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 10,
+          "tribute_items": {
+            "cabezas": 10
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Diego Pisanquilich (Santiago de Chuco, pachaca de Guaso — borregas 13-15m)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 800,
+          "tribute_items": {
+            "cabezas": 800
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Diego Casolina de Arratia (cabezas)",
+          "category": "manada",
+          "tributarios": null,
+          "total_pop": 854,
+          "tribute_items": {
+            "cabezas": 854
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Cuadro 6: Entrega de Yamobamba a Diego Melgarejo (28 Noviembre 1631 — con Ayllus y Pachacas)",
+      "category": "khipu_livestock_audit",
+      "year": 1631,
+      "tributarios": null,
+      "total_pop": 9936,
+      "tribute_items": {
+        "ganado_ovejuno_computed_and_bracketed": 9936,
+        "ganado_ovejuno_original_stated": 9309,
+        "ganado_vacuno_stated": 745,
+        "ganado_vacuno_bracketed": 1045,
+        "vacas": 504,
+        "toros": null,
+        "toros_uncertain_raw": ">",
+        "novillos": 3,
+        "terneros_2anos": 86,
+        "becerras_mayo_oct": 56,
+        "becerros_oct_nov": 41
+      },
+      "folio": "ARC Leg. 19 [1631], f. 49r-52r",
+      "source_page": "pp. 373-375",
+      "sub_units": [
+        {
+          "name": "Pedro Guachas (Usquil, pachaca de Icho — ovejas madres, incl. 38 padres)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 240,
+          "tribute_items": {
+            "cabezas": 240
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Juan Xulcapoma (Cajabamba, ayllu Collana — ovejas madres, incl. 71 padres)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 65,
+          "tribute_items": {
+            "cabezas": 65
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Juan Xulcapoma (corderos 2 días)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 64,
+          "tribute_items": {
+            "cabezas": 64
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Juan Francisco (Huamachuco, pachaca de Cuyur — ovejas paridas)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 122,
+          "tribute_items": {
+            "cabezas": 122
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Juan Francisco (corderos 8 días)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 118,
+          "tribute_items": {
+            "cabezas": 118
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Melchor Pérez (Usquil, pachaca de Pachin — borregas; +30 padres en agregados)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 795,
+          "tribute_items": {
+            "cabezas": 795
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Xulcapoma (Huamachuco, ayllu de Cuyur — carneros)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 575,
+          "tribute_items": {
+            "cabezas": 575
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Juan Pacheco (Huamachuco, ayllu Guambuchal — ovejas madres)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 969,
+          "tribute_items": {
+            "cabezas": 969
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Nicolás Chuquisaqui (Cajabamba, ayllu Luicho — ovejas madres; +29 padres)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 622,
+          "tribute_items": {
+            "cabezas": 622
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Nicolás Chuquisaqui (corderos 6-7 meses)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 587,
+          "tribute_items": {
+            "cabezas": 587
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Francisco (Huamachuco, ayllu Malcashugo — ovejas madres)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 601,
+          "tribute_items": {
+            "cabezas": 601
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Francisco (corderos 7 meses; +29 padres)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 563,
+          "tribute_items": {
+            "cabezas": 563
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Xulca Rimac (Huamachuco, ayllu Guacapongo — borregas 9-10m)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 656,
+          "tribute_items": {
+            "cabezas": 656
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Pariaquilich (Huamachuco, ayllu Guacapongo — borregas 9-10m)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 646,
+          "tribute_items": {
+            "cabezas": 646
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Guaguamanco (Huamachuco, ayllu Guacapongo — ovejas madres; +40 padres)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 979,
+          "tribute_items": {
+            "cabezas": 979
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pedro Xulcapoma (Huamachuco, ayllu Chiay — ovejas madres)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 582,
+          "tribute_items": {
+            "cabezas": 582
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pedro Xulcapoma (corderos 3-4 meses; +29 carneros)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 552,
+          "tribute_items": {
+            "cabezas": 552
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Juan Bautista (Huamachuco, ayllu Guambuchal — ovejas madres)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 600,
+          "tribute_items": {
+            "cabezas": 600
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Juan Bautista (corderos 2 meses)",
+          "category": "manada_ayllu",
+          "tributarios": null,
+          "total_pop": 600,
+          "tribute_items": {
+            "cabezas": 600
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Cuadro 7: Entrega de Tulpo a Diego Melgarejo (1-4 Diciembre 1631 — con Ayllus)",
+      "category": "khipu_livestock_audit",
+      "year": 1631,
+      "tributarios": null,
+      "total_pop": 7208,
+      "tribute_items": {
+        "ganado_ovejuno": 5756,
+        "ganado_vacuno": 1043,
+        "ganado_caballar": 409
+      },
+      "folio": "ARC Leg. 19 [1631], f. 53r-56v",
+      "source_page": "pp. 376-377",
+      "sub_units": [
+        {
+          "name": "Tulpo — Ganado Ovejuno (7 guardianes con ayllus, Dic 1631)",
+          "category": "livestock_category",
+          "tributarios": null,
+          "total_pop": 5756,
+          "tribute_items": {
+            "cabezas_ovejuno": 5756
+          },
+          "sub_units": [
+            {
+              "name": "Juan Xulcaquilich (Santiago de Chuco, ayllu Guacapongo — ovejas madres, incl. 38 padres)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 853,
+              "tribute_items": {
+                "cabezas": 853
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Quispiñaupa (Santiago de Chuco, ayllu Canchas — ovejas madres, incl. 71 padres)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 724,
+              "tribute_items": {
+                "cabezas": 724
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Diego Lachimango (Santiago de Chuco, ayllu de Paria — carneros 1.5 años)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 1162,
+              "tribute_items": {
+                "cabezas": 1162
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Pedro Yayacmango (Santiago de Chuco, ayllu Guacapongo — ovejas madres)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 613,
+              "tribute_items": {
+                "cabezas": 613
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Pedro Yayacmango (corderos 6-7 meses)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 615,
+              "tribute_items": {
+                "cabezas": 615
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Pedro Yayacmango (corderos padres)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 35,
+              "tribute_items": {
+                "cabezas": 35
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Guamanchata (Santiago de Chuco — ovejas preñadas)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 117,
+              "tribute_items": {
+                "cabezas": 117
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Xulcacondor (Santiago de Chuco, ayllu Guallies — ovejas madres)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 171,
+              "tribute_items": {
+                "cabezas": 171
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Xulcacondor (corderos 4-5 días)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 161,
+              "tribute_items": {
+                "cabezas": 161
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Xulcacondor (carneros padres)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 30,
+              "tribute_items": {
+                "cabezas": 30
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Guamanchagua (Usquil, ayllu Ychuc — ovejas madres)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 579,
+              "tribute_items": {
+                "cabezas": 579
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Guamanchagua (corderos 7-8 meses)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 583,
+              "tribute_items": {
+                "cabezas": 583
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Guamanchagua (corderos)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 74,
+              "tribute_items": {
+                "cabezas": 74
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Juan Guamanchagua (carneros padres)",
+              "category": "manada_ayllu",
+              "tributarios": null,
+              "total_pop": 39,
+              "tribute_items": {
+                "cabezas": 39
+              },
+              "sub_units": []
+            }
+          ]
+        },
+        {
+          "name": "Tulpo — Ganado Vacuno (Dic 1631)",
+          "category": "livestock_category",
+          "tributarios": null,
+          "total_pop": 1043,
+          "tribute_items": {
+            "vacas_madres": 493,
+            "toros": 54,
+            "novillos": 2,
+            "terneros_1a2anos": 164,
+            "terneros_hasta_1ano": 290,
+            "subtotal_inicial": 1003,
+            "becerros_mayo_sep": 26,
+            "becerros_sep_dic": 14
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Tulpo — Ganado Caballar (Dic 1631)",
+          "category": "livestock_category",
+          "tributarios": null,
+          "total_pop": 409,
+          "tribute_items": {
+            "yeguas_vientre": 175,
+            "caballos_padres": 20,
+            "potros_2anos_potrancas": 43,
+            "potros_1ano": 144,
+            "potrillos_7m_recien_nacidos": 27,
+            "original_stated_note": 369
+          },
+          "sub_units": []
+        }
+      ]
+    }
+  ],
+  "grand_totals": {
+    "audits_extracted": 5,
+    "exact_checksum_tables": 11,
+    "cuadro3_tulpo_sheep_exact": 11754,
+    "cuadro3_tulpo_cattle_exact": 1042,
+    "cuadro3_yam_cattle_exact": 866,
+    "cuadro3_yam_sheep_batch2_exact": 3452,
+    "cuadro4_tulpo_sheep_exact": 13190,
+    "cuadro4_tulpo_horses_exact": 360,
+    "cuadro5_yam_sheep_exact": 8934,
+    "cuadro6_yam_sheep_bracketed_exact": 9936,
+    "cuadro7_tulpo_sheep_exact": 5756,
+    "cuadro7_tulpo_cattle_exact": 1043,
+    "cuadro7_tulpo_horses_bracketed_exact": 409,
+    "arith_verified": true
+  },
+  "vectors": [
+    {
+      "label": "Cuadro3_1625_Tulpo_cattle",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Vacas vientre",
+          "value": 611
+        },
+        {
+          "name": "Toros padres",
+          "value": 59
+        },
+        {
+          "name": "Terneros 1+ año",
+          "value": 84
+        },
+        {
+          "name": "Becerros machos",
+          "value": 285
+        },
+        {
+          "name": "Novillos",
+          "value": 3
+        }
+      ],
+      "stated_total": 1042,
+      "computed_sum": 1042,
+      "checksum_exact": true
+    },
+    {
+      "label": "Cuadro3_1625_Tulpo_sheep_20_entries",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Pedro Tanta Mango (Santiago de Chuco — ovejas de vientre)",
+          "value": 547
+        },
+        {
+          "name": "Martín Tanta Julca (Santiago de Chuco — ovejas vacías)",
+          "value": 920
+        },
+        {
+          "name": "Juan Chuqui Xulca (Santiago de Chuco — ovejas paridas)",
+          "value": 610
+        },
+        {
+          "name": "Juan Chuqui Xulca (corderos de 3 a 2 meses)",
+          "value": 605
+        },
+        {
+          "name": "Joan Pinco (Santiago de Chuco — ovejas madres)",
+          "value": 904
+        },
+        {
+          "name": "Alonso Guacarmagos (Santiago de Chuco — ovejas)",
+          "value": 890
+        },
+        {
+          "name": "Agustín Tantajulca (ovejas madres)",
+          "value": 821
+        },
+        {
+          "name": "Juan Quispenaupa (ovejas de 1 año)",
+          "value": 1071
+        },
+        {
+          "name": "Diego Llachimango (ovejas madres)",
+          "value": 619
+        },
+        {
+          "name": "Diego Llachimango (ovejas del indio de la manada)",
+          "value": 3
+        },
+        {
+          "name": "Diego Llachimango (corderos y corderas de 6 meses)",
+          "value": 591
+        },
+        {
+          "name": "Diego Guamanquiliche (ovejas madres)",
+          "value": 640
+        },
+        {
+          "name": "Diego Guamanquiliche (corderos y corderas de 4 a 5 meses)",
+          "value": 593
+        },
+        {
+          "name": "Agustín (ovejas madres)",
+          "value": 862
+        },
+        {
+          "name": "Pedro Llacsacóndor (ovejas preñadas)",
+          "value": 316
+        },
+        {
+          "name": "Pedro Llacsacóndor (ovejas paridas)",
+          "value": 128
+        },
+        {
+          "name": "Pedro Llacsacóndor (corderos de 10 días)",
+          "value": 128
+        },
+        {
+          "name": "Pedro Llacsacóndor (ovejas madres)",
+          "value": 194
+        },
+        {
+          "name": "Pedro Llacsacóndor (corderos recién nacidos)",
+          "value": 186
+        },
+        {
+          "name": "Juan Yallicondor (carneros de año más o menos)",
+          "value": 1126
+        }
+      ],
+      "stated_total": 11754,
+      "computed_sum": 11754,
+      "checksum_exact": true
+    },
+    {
+      "label": "Cuadro3_1625_Yamobamba_cattle",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Vacas madres",
+          "value": 528
+        },
+        {
+          "name": "Toros padres",
+          "value": 77
+        },
+        {
+          "name": "Terneros <=2 años",
+          "value": 261
+        }
+      ],
+      "stated_total": 866,
+      "computed_sum": 866,
+      "checksum_exact": true
+    },
+    {
+      "label": "Cuadro3_1625_Yamobamba_sheep_batch2",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Juan Baptista (ovejas)",
+          "value": 844
+        },
+        {
+          "name": "Juan Baptista (borregos y borregas 1 año)",
+          "value": 528
+        },
+        {
+          "name": "Juan Baptista (cordero recién nacido)",
+          "value": 1
+        },
+        {
+          "name": "Pedro Julcaraico (ovejas)",
+          "value": 685
+        },
+        {
+          "name": "Martín Pisanvigil (ovejas preñadas)",
+          "value": 580
+        },
+        {
+          "name": "Martín Pisanvigil (madres paridas)",
+          "value": 64
+        },
+        {
+          "name": "Martín Pisanvigil (corderos recién nacidos)",
+          "value": 76
+        },
+        {
+          "name": "Agustín Francisco (ovejas madres)",
+          "value": 342
+        },
+        {
+          "name": "Agustín Francisco (corderas y corderos recién nacidos)",
+          "value": 332
+        }
+      ],
+      "stated_total": 3452,
+      "computed_sum": 3452,
+      "checksum_exact": true
+    },
+    {
+      "label": "Cuadro4_1626_Tulpo_sheep_4_subtotals",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Lote 1 (subtotal 4,194)",
+          "value": 4194
+        },
+        {
+          "name": "Lote 2 (subtotal 3,107)",
+          "value": 3107
+        },
+        {
+          "name": "Lote 3 (subtotal 3,976)",
+          "value": 3976
+        },
+        {
+          "name": "Lote 4 (subtotal 1,913)",
+          "value": 1913
+        }
+      ],
+      "stated_total": 13190,
+      "computed_sum": 13190,
+      "checksum_exact": true
+    },
+    {
+      "label": "Cuadro4_1626_Tulpo_sheep_all_33_entries",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Juan Tantayalla (Santiago de Chuco — ovejas madres)",
+          "value": 610
+        },
+        {
+          "name": "Juan Tantayalla (corderos 11-20 días)",
+          "value": 601
+        },
+        {
+          "name": "Diego Guamanquilich (Santiago de Chuco — ovejas madres)",
+          "value": 573
+        },
+        {
+          "name": "Diego Guamanquilich (carneros padres)",
+          "value": 34
+        },
+        {
+          "name": "Diego Guamanquilich (borregas 1.5 años)",
+          "value": 250
+        },
+        {
+          "name": "Juan Paganimango (Santiago de Chuco — ovejas madres)",
+          "value": 620
+        },
+        {
+          "name": "Juan Paganimango (corderos 1-3 meses)",
+          "value": 620
+        },
+        {
+          "name": "Agustín Tanta Julca (Santiago de Chuco — ovejas madres)",
+          "value": 836
+        },
+        {
+          "name": "Agustín Tanta Julca (carneros padres)",
+          "value": 50
+        },
+        {
+          "name": "Pedro de Salvador (Huamachuco — ovejas madres)",
+          "value": 276
+        },
+        {
+          "name": "Pedro de Salvador (carneros padres)",
+          "value": 35
+        },
+        {
+          "name": "Pedro de Salvador (borregas 1.5 años)",
+          "value": 300
+        },
+        {
+          "name": "Alonso Guacar Guago (Santiago de Chuco — ovejas madres)",
+          "value": 826
+        },
+        {
+          "name": "Alonso Guacar Guago (carneros padres)",
+          "value": 34
+        },
+        {
+          "name": "Diego Lachimango (Santiago de Chuco — ovejas madres)",
+          "value": 374
+        },
+        {
+          "name": "Diego Lachimango (carneros padres)",
+          "value": 30
+        },
+        {
+          "name": "Diego Lachimango (corderos 6-9 meses)",
+          "value": 596
+        },
+        {
+          "name": "Martín Tanta Julca (Santiago de Chuco — ovejas madres)",
+          "value": 594
+        },
+        {
+          "name": "Martín Tanta Julca (carneros padres)",
+          "value": 42
+        },
+        {
+          "name": "Pedro Tantamango (Huamachuco — ovejas madres)",
+          "value": 587
+        },
+        {
+          "name": "Pedro Tantamango (carneros padres)",
+          "value": 30
+        },
+        {
+          "name": "Pedro Tantamango (corderos 3.5-5 meses)",
+          "value": 588
+        },
+        {
+          "name": "Joan Quispe (Santiago de Chuco — ovejas madres)",
+          "value": 535
+        },
+        {
+          "name": "Joan Quispe (carneros padres)",
+          "value": 30
+        },
+        {
+          "name": "Joan Quispe (corderos 8-10 meses)",
+          "value": 525
+        },
+        {
+          "name": "Pedro Llaxa Cóndor (Santiago de Chuco — carneros 11-13.5m)",
+          "value": 888
+        },
+        {
+          "name": "Pedro Ayacmango (Santiago de Chuco — ovejas madres)",
+          "value": 345
+        },
+        {
+          "name": "Pedro Ayacmango (carneros padres)",
+          "value": 48
+        },
+        {
+          "name": "Pedro Ayacmango (borregas 1.5 años para madres)",
+          "value": 400
+        },
+        {
+          "name": "Joan Guamanchata (Santiago de Chuco — borregas total: 241+250+503)",
+          "value": 994
+        },
+        {
+          "name": "Joan Quispeñaupa preñadero (Santiago de Chuco — ovejas madres)",
+          "value": 500
+        },
+        {
+          "name": "Joan Quispeñaupa (ovejas paridas)",
+          "value": 211
+        },
+        {
+          "name": "Joan Quispeñaupa (corderitos 13 días)",
+          "value": 208
+        }
+      ],
+      "stated_total": 13190,
+      "computed_sum": 13190,
+      "checksum_exact": true
+    },
+    {
+      "label": "Cuadro4_1626_Tulpo_Joan_Guamanchata_borregas",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Hasta 6 meses",
+          "value": 241
+        },
+        {
+          "name": "13.5 meses",
+          "value": 250
+        },
+        {
+          "name": "11 meses",
+          "value": 503
+        }
+      ],
+      "stated_total": 994,
+      "computed_sum": 994,
+      "checksum_exact": true
+    },
+    {
+      "label": "Cuadro4_1626_Tulpo_horses",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Yeguas madres",
+          "value": 175
+        },
+        {
+          "name": "Caballos padres",
+          "value": 22
+        },
+        {
+          "name": "Potros 2 años",
+          "value": 43
+        },
+        {
+          "name": "Potros <=1 año",
+          "value": 120
+        }
+      ],
+      "stated_total": 360,
+      "computed_sum": 360,
+      "checksum_exact": true
+    },
+    {
+      "label": "Cuadro5_1626_Yamobamba_sheep_21_entries",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Agustín Condor Quilich (Huamachuco — ovejas madres)",
+          "value": 580
+        },
+        {
+          "name": "Agustín Condor Quilich (carneros padres)",
+          "value": 50
+        },
+        {
+          "name": "Joan Condor (Huamachuco — ovejas madres)",
+          "value": 671
+        },
+        {
+          "name": "Joan Condor (carneros padres)",
+          "value": 48
+        },
+        {
+          "name": "Agustín Guagoxmango (Huamachuco — ovejas madres)",
+          "value": 631
+        },
+        {
+          "name": "Agustín Guagoxmango (carneros padres)",
+          "value": 43
+        },
+        {
+          "name": "Agustín Pomaquilich 1 (Huamachuco — ovejas madres)",
+          "value": 600
+        },
+        {
+          "name": "Agustín Pomaquilich 1 (corderos 3-7 meses)",
+          "value": 588
+        },
+        {
+          "name": "Agustín Pomaquilich 2 (Huamachuco — ovejas madres)",
+          "value": 600
+        },
+        {
+          "name": "Agustín Pomaquilich 2 (corderos 2-3 meses)",
+          "value": 583
+        },
+        {
+          "name": "Pedro Julca Jayco (Huamachuco — ovejas madres)",
+          "value": 591
+        },
+        {
+          "name": "Pedro Julca Jayco (carneros padres)",
+          "value": 19
+        },
+        {
+          "name": "Pedro Julca Jayco (corderos 8-10 meses)",
+          "value": 458
+        },
+        {
+          "name": "Domingo Guacchapoma (Huamachuco — carneros 1 año 2m)",
+          "value": 600
+        },
+        {
+          "name": "Joan Tumbamango (Huamachuco — ovejas madres)",
+          "value": 539
+        },
+        {
+          "name": "Joan Tumbamango (corderos recién nacidos a 2m)",
+          "value": 519
+        },
+        {
+          "name": "Pedro Cañicares (Santiago de Chuco — ovejas madres)",
+          "value": 141
+        },
+        {
+          "name": "Pedro Cañicares (corderos recién nacidos)",
+          "value": 9
+        },
+        {
+          "name": "Pedro Cañicares (ovejas madres extra)",
+          "value": 10
+        },
+        {
+          "name": "Diego Pisanquilich (Santiago de Chuco, pachaca de Guaso — borregas 13-15m)",
+          "value": 800
+        },
+        {
+          "name": "Diego Casolina de Arratia (cabezas)",
+          "value": 854
+        }
+      ],
+      "stated_total": 8934,
+      "computed_sum": 8934,
+      "checksum_exact": true
+    },
+    {
+      "label": "Cuadro6_1631_Yamobamba_sheep_19_ayllu_entries",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Pedro Guachas (Usquil, pachaca de Icho — ovejas madres, incl. 38 padres)",
+          "value": 240
+        },
+        {
+          "name": "Juan Xulcapoma (Cajabamba, ayllu Collana — ovejas madres, incl. 71 padres)",
+          "value": 65
+        },
+        {
+          "name": "Juan Xulcapoma (corderos 2 días)",
+          "value": 64
+        },
+        {
+          "name": "Juan Francisco (Huamachuco, pachaca de Cuyur — ovejas paridas)",
+          "value": 122
+        },
+        {
+          "name": "Juan Francisco (corderos 8 días)",
+          "value": 118
+        },
+        {
+          "name": "Melchor Pérez (Usquil, pachaca de Pachin — borregas; +30 padres en agregados)",
+          "value": 795
+        },
+        {
+          "name": "Agustín Xulcapoma (Huamachuco, ayllu de Cuyur — carneros)",
+          "value": 575
+        },
+        {
+          "name": "Juan Pacheco (Huamachuco, ayllu Guambuchal — ovejas madres)",
+          "value": 969
+        },
+        {
+          "name": "Nicolás Chuquisaqui (Cajabamba, ayllu Luicho — ovejas madres; +29 padres)",
+          "value": 622
+        },
+        {
+          "name": "Nicolás Chuquisaqui (corderos 6-7 meses)",
+          "value": 587
+        },
+        {
+          "name": "Agustín Francisco (Huamachuco, ayllu Malcashugo — ovejas madres)",
+          "value": 601
+        },
+        {
+          "name": "Agustín Francisco (corderos 7 meses; +29 padres)",
+          "value": 563
+        },
+        {
+          "name": "Agustín Xulca Rimac (Huamachuco, ayllu Guacapongo — borregas 9-10m)",
+          "value": 656
+        },
+        {
+          "name": "Agustín Pariaquilich (Huamachuco, ayllu Guacapongo — borregas 9-10m)",
+          "value": 646
+        },
+        {
+          "name": "Agustín Guaguamanco (Huamachuco, ayllu Guacapongo — ovejas madres; +40 padres)",
+          "value": 979
+        },
+        {
+          "name": "Pedro Xulcapoma (Huamachuco, ayllu Chiay — ovejas madres)",
+          "value": 582
+        },
+        {
+          "name": "Pedro Xulcapoma (corderos 3-4 meses; +29 carneros)",
+          "value": 552
+        },
+        {
+          "name": "Juan Bautista (Huamachuco, ayllu Guambuchal — ovejas madres)",
+          "value": 600
+        },
+        {
+          "name": "Juan Bautista (corderos 2 meses)",
+          "value": 600
+        }
+      ],
+      "stated_total": 9936,
+      "computed_sum": 9936,
+      "checksum_exact": true,
+      "notes": "Matches editorial bracketed total [9936]; manuscript printed 9,309."
+    },
+    {
+      "label": "Cuadro6_1631_Yamobamba_cattle_with_uncertain_toros",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Vacas (incl. 104 viejas)",
+          "value": 504
+        },
+        {
+          "name": "Toros",
+          "value": null,
+          "uncertain_raw": ">",
+          "inferred_note": "745 - 690 = 55 if stated total 745 is exact; left null per zero-hallucination rule"
+        },
+        {
+          "name": "Novillos",
+          "value": 3
+        },
+        {
+          "name": "Terneros 2 años",
+          "value": 86
+        },
+        {
+          "name": "Becerras Mayo-Oct",
+          "value": 56
+        },
+        {
+          "name": "Becerros Oct-Nov",
+          "value": 41
+        }
+      ],
+      "stated_total": 745,
+      "computed_sum": 690,
+      "checksum_exact": null,
+      "contains_uncertain_null": true,
+      "notes": "OCR artifact '>' in toros cell cannot be verified without PDF image; tagged null with uncertain_raw."
+    },
+    {
+      "label": "Cuadro7_1631_Tulpo_sheep_14_ayllu_entries",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Juan Xulcaquilich (Santiago de Chuco, ayllu Guacapongo — ovejas madres, incl. 38 padres)",
+          "value": 853
+        },
+        {
+          "name": "Juan Quispiñaupa (Santiago de Chuco, ayllu Canchas — ovejas madres, incl. 71 padres)",
+          "value": 724
+        },
+        {
+          "name": "Diego Lachimango (Santiago de Chuco, ayllu de Paria — carneros 1.5 años)",
+          "value": 1162
+        },
+        {
+          "name": "Pedro Yayacmango (Santiago de Chuco, ayllu Guacapongo — ovejas madres)",
+          "value": 613
+        },
+        {
+          "name": "Pedro Yayacmango (corderos 6-7 meses)",
+          "value": 615
+        },
+        {
+          "name": "Pedro Yayacmango (corderos padres)",
+          "value": 35
+        },
+        {
+          "name": "Juan Guamanchata (Santiago de Chuco — ovejas preñadas)",
+          "value": 117
+        },
+        {
+          "name": "Juan Xulcacondor (Santiago de Chuco, ayllu Guallies — ovejas madres)",
+          "value": 171
+        },
+        {
+          "name": "Juan Xulcacondor (corderos 4-5 días)",
+          "value": 161
+        },
+        {
+          "name": "Juan Xulcacondor (carneros padres)",
+          "value": 30
+        },
+        {
+          "name": "Juan Guamanchagua (Usquil, ayllu Ychuc — ovejas madres)",
+          "value": 579
+        },
+        {
+          "name": "Juan Guamanchagua (corderos 7-8 meses)",
+          "value": 583
+        },
+        {
+          "name": "Juan Guamanchagua (corderos)",
+          "value": 74
+        },
+        {
+          "name": "Juan Guamanchagua (carneros padres)",
+          "value": 39
+        }
+      ],
+      "stated_total": 5756,
+      "computed_sum": 5756,
+      "checksum_exact": true
+    },
+    {
+      "label": "Cuadro7_1631_Tulpo_cattle_7_entries",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Vacas madres",
+          "value": 493
+        },
+        {
+          "name": "Toros",
+          "value": 54
+        },
+        {
+          "name": "Novillos",
+          "value": 2
+        },
+        {
+          "name": "Terneros 1-2 años",
+          "value": 164
+        },
+        {
+          "name": "Terneros <=1 año",
+          "value": 290
+        },
+        {
+          "name": "Becerros Mayo-Sep",
+          "value": 26
+        },
+        {
+          "name": "Becerros Sep-Dic",
+          "value": 14
+        }
+      ],
+      "stated_total": 1043,
+      "computed_sum": 1043,
+      "checksum_exact": true
+    },
+    {
+      "label": "Cuadro7_1631_Tulpo_horses_5_entries",
+      "unit": "cabezas",
+      "values": [
+        {
+          "name": "Yeguas vientre",
+          "value": 175
+        },
+        {
+          "name": "Caballos padres",
+          "value": 20
+        },
+        {
+          "name": "Potros 2 años/potrancas",
+          "value": 43
+        },
+        {
+          "name": "Potros 1 año",
+          "value": 144
+        },
+        {
+          "name": "Potrillos <=7m",
+          "value": 27
+        }
+      ],
+      "stated_total": 409,
+      "computed_sum": 409,
+      "checksum_exact": true,
+      "notes": "Matches editorial bracketed total [409]; original stated 369."
+    }
+  ],
+  "valley_cluster": "Huamachuco / Santiago de Chuco / Cajabamba / Usquil / Cajamarca (North Sierra)",
+  "granularity_type": "transcribed_colonial_khipu_multi_vector"
+}

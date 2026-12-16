@@ -1,0 +1,206 @@
+{
+  "visita_id": "chincha_encomienda_real_1540_1550_and_aviso",
+  "title": "Encomienda Real de Chincha: Tasa de La Gasca (1549/2 Jan 1550), Cuentas de Tributos Reales (1540-1544), y Aviso de Chincha",
+  "year": 1550,
+  "valley_cluster": "Incahuasi / Cañete / Guarco / Lunahuaná / Chincha",
+  "repartimiento": "Repartimiento de Chincha (Real Corona / Cabeza de su Majestad)",
+  "source_url": "https://revistafenix.bnp.gob.pe/index.php/fenix/article/view/326",
+  "source_citation": "1) Rostworowski (1983-84), Revista Histórica XXXIV pp. 85-86 (f. 19v-20r) & Rostworowski (1993) p. 331; 2) Hampe Martínez, Teodoro (1987), 'Notas sobre la encomienda real de Chincha en el S. XVI (Administración y tributos)', Fénix (BNP) 32-33, pp. 6-15 (citing AGI, Contaduría 1679, 1680, 1681, 1824); 3) Rostworowski (1970), 'Mercaderes del valle de Chincha', Revista Española de Antropología Americana 5, pp. 135-177 (Aviso de Chincha).",
+  "granularity_type": "itemized_tribute_and_occupational_breakdown",
+  "vectors": [
+    {
+      "label": "la_gasca_1549_1550_official_tasa_chincha",
+      "unit": "mixed_colonial_tribute_units",
+      "values": [
+        {
+          "name": "indios_visitados_tributarios_1549",
+          "value": 2543,
+          "notes": "dos mil e quinientos e quarenta e tres yndios (Rostworowski 1993 p.331)"
+        },
+        {
+          "name": "plata_oro_pesos_ley_perfecta",
+          "value": 2500,
+          "notes": "2,500 pesos oro o plata (AGI Contaduría 1681 & RH XXXIV p.86)"
+        },
+        {
+          "name": "vestidos_algodon",
+          "value": 200,
+          "notes": "dozientos bestidos de algodon"
+        },
+        {
+          "name": "toldos_algodon",
+          "value": 2,
+          "notes": "dos toldos de algodon"
+        },
+        {
+          "name": "colchones_algodon",
+          "value": 4,
+          "notes": "quatro colchones de algodon"
+        },
+        {
+          "name": "tablas_manteles_algodon",
+          "value": 6,
+          "notes": "seis tablas de manteles"
+        },
+        {
+          "name": "panizuelos_algodon",
+          "value": 60,
+          "notes": "sesenta panizuelos de algodon"
+        },
+        {
+          "name": "costales_algodon",
+          "value": 30,
+          "notes": "treynta costales de algodon"
+        },
+        {
+          "name": "mantas_gordas_caballos",
+          "value": 10,
+          "notes": "diez mantas gordas para cavallos"
+        },
+        {
+          "name": "mandiles_algodon",
+          "value": 10,
+          "notes": "diez mandiles de algodon"
+        },
+        {
+          "name": "maiz_fanegas",
+          "value": 800,
+          "notes": "ochocientas fanegas de mayz"
+        },
+        {
+          "name": "trigo_fanegas",
+          "value": 500,
+          "notes": "quinientas fanegas de trigo"
+        },
+        {
+          "name": "frijoles_fanegas",
+          "value": 30,
+          "notes": "treynta fanegas de frisoles"
+        },
+        {
+          "name": "puercos_unidades",
+          "value": 30,
+          "notes": "treynta puercos puestos en Lima"
+        },
+        {
+          "name": "aves_domesticas_unidades",
+          "value": 800,
+          "notes": "ochocientas aves, mitad hembras (600 en Lima)"
+        },
+        {
+          "name": "huevos_anuales",
+          "value": 2400,
+          "notes": "200 huevos cada mes = 2,400 al año"
+        },
+        {
+          "name": "pescado_fresco_arreldes_por_dia",
+          "value": 4,
+          "notes": "quatro arreldes cada viernes y dia de pescado"
+        },
+        {
+          "name": "pescado_seco_arrobas",
+          "value": 200,
+          "notes": "dozientas arrobas de pescado seco en Los Reyes"
+        },
+        {
+          "name": "sal_fanegas",
+          "value": 42,
+          "notes": "quarenta y dos fanegas de sal (30 en Los Reyes; Hampe notes 42 arrobas)"
+        },
+        {
+          "name": "indios_granjeria_chincha_guarco",
+          "value": 25,
+          "notes": "veynte e cinco yndios en sus tierras o valle del Guarco"
+        },
+        {
+          "name": "indios_servicio_lima",
+          "value": 5,
+          "notes": "cinco yndios en Los Reyes"
+        }
+      ],
+      "stated_total": null
+    },
+    {
+      "label": "chincha_crown_tribute_valuation_draft_pesos",
+      "unit": "pesos",
+      "values": [
+        {
+          "name": "oro_30_marcos",
+          "value": 1000,
+          "notes": "Fénix 32-33, p. 11"
+        },
+        {
+          "name": "plata_300_marcos",
+          "value": 1200,
+          "notes": "Fénix 32-33, p. 11"
+        },
+        {
+          "name": "trigo_350_fanegas",
+          "value": 1050,
+          "notes": "Fénix 32-33, p. 11"
+        },
+        {
+          "name": "maiz_350_fanegas",
+          "value": 700,
+          "notes": "Fénix 32-33, p. 11"
+        },
+        {
+          "name": "ropa_300_piezas",
+          "value": 550,
+          "notes": "Fénix 32-33, p. 11"
+        }
+      ],
+      "stated_total": 4500
+    },
+    {
+      "label": "chincha_crown_silver_marcos_1539_1542",
+      "unit": "marcos_plata_baja",
+      "values": [
+        {
+          "name": "1539_plata_baja",
+          "value": 120,
+          "notes": "AGI Contaduría 1679 No. 1 (Fénix p. 6)"
+        },
+        {
+          "name": "1540_plata_baja",
+          "value": 304,
+          "notes": "AGI Contaduría 1679 No. 1"
+        },
+        {
+          "name": "1541_plata_baja",
+          "value": 433,
+          "notes": "AGI Contaduría 1679 No. 1"
+        },
+        {
+          "name": "1542_plata_baja",
+          "value": 390,
+          "notes": "AGI Contaduría 1679 No. 1"
+        }
+      ],
+      "stated_total": 1247
+    },
+    {
+      "label": "aviso_de_chincha_prehispanic_occupational_tributarios",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "labradores",
+          "value": 12000,
+          "notes": "Aviso (Miscelánea de Ayala f. 261-273v); Lizárraga cites 10,000"
+        },
+        {
+          "name": "pescadores",
+          "value": 10000,
+          "notes": "Aviso / Lizárraga"
+        },
+        {
+          "name": "mercaderes",
+          "value": 6000,
+          "notes": "Aviso (6,000); Lizárraga cites 10,000; note 2,000 remainder to 30,000"
+        }
+      ],
+      "stated_total": 30000
+    }
+  ],
+  "raw_notes": "Cross-verified between Rostworowski (1983-84 & 1993) and Hampe (1987, Fénix 32-33, AGI Contaduría 1679 & 1681). Arithmetic checks: draft valuation 1000+1200+1050+700+550=4500 EXACT; 1539-1542 silver marcos 120+304+433+390=1247 EXACT."
+}

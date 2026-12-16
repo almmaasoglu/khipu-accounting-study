@@ -1,0 +1,72 @@
+{
+  "visita_id": "khp04b_mataguaci_ayllus_khipu_1570_agi_justicia_463",
+  "title": "Cuentas con quipus que entregaron los ayllus de Mataguaci (Valle de Jauja) al contador mayor, 13 de mayo de 1570 — Pleito Felipe Guacrapaucar vs. Corregidor Rodrigo Cantos de Andrada",
+  "year": 1570,
+  "valley_cluster": "Valle de Jauja / Mantaro (Central Highlands — Benchmark Ayllu-Level Khipu)",
+  "repartimiento": "Pueblo de Mataguaci (Luringuanca, Valle de Jauja)",
+  "source_url": "https://rio.upo.es/bitstreams/14f75d5e-8ab3-47e0-9def-5ea0a485c392/download",
+  "source_citation": "Dando cuentas: los quipucamayos en las comunidades indígenas y ante la administración colonial (siglo XVI). Doctoral dissertation, Universidad Pablo de Olavide (Sevilla), 2021, 383 pp. Cuadro N° 23, p. 188 (PDF p. 203, visually verified from dc_p203.png), citing AGI, Justicia 463, ff. 238v-240v.",
+  "granularity_type": "ayllu_level_khipu_account",
+  "vectors": [
+    {
+      "label": "mataguaci_ayllus_received_pesos_oro_1570_khipu",
+      "unit": "pesos_de_oro",
+      "values": [
+        {
+          "name": "Ayllu Antonio Avia Picho",
+          "value": 10,
+          "notes": "10 pesos (Cuadro N° 23 p.188)"
+        },
+        {
+          "name": "Ayllu Francisco Auquis Picho (quipucamayo)",
+          "value": 4.25,
+          "notes": "4 pesos y 2 tomines"
+        },
+        {
+          "name": "Ayllu Martín Paitan",
+          "value": 6,
+          "notes": "6 pesos"
+        },
+        {
+          "name": "Ayllu Juan Apanpicho (quipucamayo)",
+          "value": 5,
+          "notes": "5 pesos"
+        }
+      ],
+      "stated_total": 25
+    },
+    {
+      "label": "mataguaci_ayllus_all_assigned_pesos_oro_1570_khipu",
+      "unit": "pesos_de_oro",
+      "values": [
+        {
+          "name": "Ayllu Antonio Avia Picho",
+          "value": 10,
+          "notes": "received"
+        },
+        {
+          "name": "Ayllu Francisco Auquis Picho (quipucamayo)",
+          "value": 4.25,
+          "notes": "4 pesos y 2 tomines, received"
+        },
+        {
+          "name": "Ayllu Martín Paitan",
+          "value": 6,
+          "notes": "received"
+        },
+        {
+          "name": "Ayllu Juan Apanpicho (quipucamayo)",
+          "value": 5,
+          "notes": "received"
+        },
+        {
+          "name": "Ayllu Hernando Quiquinrimaco",
+          "value": 4,
+          "notes": "assigned ('se repartieron'), not received (fn.321 explains total=25 rather than 29)"
+        }
+      ],
+      "stated_total": 29.25
+    }
+  ],
+  "raw_notes": "Visually verified directly from dc_p203.png. Contadores mayores Don Pedro Yaldama and Don Francisco Auquis Picho 'puestos sus quipus' gave exact ayllu-by-ayllu gold peso contributions before corregidor Rodrigo Cantos de Andrada (who later inspected Pachacamac in 1573!). Note exact sum of received weights is 25.25 pesos (25 ps 2 ts) vs stated 25 pesos in table."
+}

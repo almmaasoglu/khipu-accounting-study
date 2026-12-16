@@ -1,0 +1,272 @@
+{
+  "visita_id": "acari_yungas_1549_1575_1593_1602",
+  "title": "Repartimiento de Acarí Yungas (south of Nazca): Tasa de La Gasca (1549), Toledo (1575/1580), Visita de Acarí (1593), and Vázquez de Espinosa (§1862)",
+  "year": 1593,
+  "valley_cluster": "Ica / Nazca / Acarí (South Coast)",
+  "repartimiento": "Hacarí Yungas (Pedro de Mendoza -> Pedro de Melgar)",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5349",
+  "source_citation": "1) Rostworowski (1983-84), Revista Histórica XXXIV pp. 76-77 (f. 12r-12v); 2) Cook (1975), Tasa de Toledo, ff. 46c-47r; 3) Rostworowski (1993), 'Comentarios a la visita de Acarí de 1593', Ensayos de Historia Andina, pp. 419-440 (orig. Histórica VI/2, 1982); 4) Vázquez de Espinosa (1948), §1862, p. 656 (visually verified from vazquez_p676.png).",
+  "granularity_type": "multi_epoch_demographics_ayllus_and_itemized_tribute",
+  "vectors": [
+    {
+      "label": "la_gasca_1549_itemized_tribute_quotas",
+      "unit": "mixed_colonial_tribute_units",
+      "values": [
+        {
+          "name": "indios_visitados_tributarios",
+          "value": 1362,
+          "notes": "un mil y trezientos y sesenta y dos yndios"
+        },
+        {
+          "name": "pesos_ley_perfecta",
+          "value": 1200,
+          "notes": "un mil y dozientos pesos"
+        },
+        {
+          "name": "coca_cestos",
+          "value": 50,
+          "notes": "cinquenta cestos de coca"
+        },
+        {
+          "name": "mantas_algodon",
+          "value": 700,
+          "notes": "setecientas mantas de algodon"
+        },
+        {
+          "name": "vestidos_algodon",
+          "value": 50,
+          "notes": "cinquenta bestidos de algodon"
+        },
+        {
+          "name": "mantas_caballos_algodon",
+          "value": 8,
+          "notes": "ocho mantas para cavallos"
+        },
+        {
+          "name": "mandiles_algodon",
+          "value": 8,
+          "notes": "ocho mandiles de algodon"
+        },
+        {
+          "name": "costales_algodon",
+          "value": 20,
+          "notes": "veynte costales de algodon"
+        },
+        {
+          "name": "toldos_algodon",
+          "value": 8,
+          "notes": "ocho toldos de algodon"
+        },
+        {
+          "name": "ovejas_unidades",
+          "value": 24,
+          "notes": "veynte e quatro ovejas"
+        },
+        {
+          "name": "puercos_unidades",
+          "value": 20,
+          "notes": "veynte puercos"
+        },
+        {
+          "name": "aves_unidades",
+          "value": 500,
+          "notes": "quinientas aves, mitad hembras"
+        },
+        {
+          "name": "huevos_semanal",
+          "value": 50,
+          "notes": "cinquenta huevos cada semana"
+        },
+        {
+          "name": "pescado_fresco_arreldes_por_dia",
+          "value": 3,
+          "notes": "tres arreldes cada dia de pescado"
+        },
+        {
+          "name": "pescado_salado_arrobas",
+          "value": 12,
+          "notes": "doze arrobas de pescado salado"
+        },
+        {
+          "name": "aji_cestos",
+          "value": 50,
+          "notes": "cinquenta cestos de haxi"
+        },
+        {
+          "name": "maiz_fanegas",
+          "value": 200,
+          "notes": "dozientas fanegas de mayz"
+        },
+        {
+          "name": "trigo_fanegas",
+          "value": 500,
+          "notes": "quinientas fanegas de trigo (400 en puerto)"
+        },
+        {
+          "name": "indios_mitimaes",
+          "value": 25,
+          "notes": "veynte e cinco yndios mitimaes (15 casados; 8 servicio casa; 3 guarda ganado)"
+        },
+        {
+          "name": "indios_guarda_ganado_tierras",
+          "value": 8,
+          "notes": "ocho yndios en sus tierras"
+        }
+      ],
+      "stated_total": null
+    },
+    {
+      "label": "toledo_1580_acari_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 625,
+          "notes": "Cook 1975, ff. 46c-46d (exact sum=2404)"
+        },
+        {
+          "name": "viejos",
+          "value": 93,
+          "notes": "Cook 1975, ff. 46c-46d (exact sum=2404)"
+        },
+        {
+          "name": "muchachos",
+          "value": 482,
+          "notes": "Cook 1975, ff. 46c-46d (exact sum=2404)"
+        },
+        {
+          "name": "mujeres",
+          "value": 1204,
+          "notes": "Cook 1975, ff. 46c-46d (exact sum=2404)"
+        }
+      ],
+      "stated_total": 2404
+    },
+    {
+      "label": "toledo_1580_acari_tribute_valuation_pesos",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "plata_ensayada",
+          "value": 2321.25,
+          "notes": "2,321 ps 2 ts (619 net tributarios after 6 caciques exempt)"
+        },
+        {
+          "name": "ropa_algodon_309.5_piezas",
+          "value": 619,
+          "notes": "309.5 piezas a 2 pesos"
+        },
+        {
+          "name": "trigo_309.5_fanegas",
+          "value": 154.75,
+          "notes": "309.5 fanegas a 4 tomines = 154 ps 6 ts"
+        }
+      ],
+      "stated_total": 3095
+    },
+    {
+      "label": "toledo_1580_acari_costas_pesos",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "doctrina",
+          "value": 500,
+          "notes": "480 plata + 20 en trigo"
+        },
+        {
+          "name": "justicias_y_defensores",
+          "value": 385,
+          "notes": "234 aplicados + residuo a comunidad"
+        },
+        {
+          "name": "salarios_caciques",
+          "value": 100,
+          "notes": "100 pesos"
+        }
+      ],
+      "stated_total": 985
+    },
+    {
+      "label": "visita_acari_1593_tributarios_by_stage_and_saya",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Etapa 1 Anansaya (Parcos / valle alto)",
+          "value": 79,
+          "notes": "21 ausentes, 2 huidos, 10 viejos, 19 solteros/viudos"
+        },
+        {
+          "name": "Etapa 1 Urinsaya (Parcos / valle alto)",
+          "value": 21,
+          "notes": "11 ausentes, 1 huido, 7 viejos, 6 solteros/viudos"
+        },
+        {
+          "name": "Etapa 2 Anansaya (Chaviña / litoral)",
+          "value": 53,
+          "notes": "5 ausentes, 14 viejos, 13 solteros/viudos (2 huidos)"
+        },
+        {
+          "name": "Etapa 2 Sin filiacion declarada",
+          "value": 17,
+          "notes": "4 ausentes, 5 viejos, 1 soltero"
+        }
+      ],
+      "stated_total": 170
+    },
+    {
+      "label": "vazquez_1602_acari_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 240,
+          "notes": "Vázquez §1862 p.656 (Hacarí); note same table also lists Mitimas de la Nasca = 58 tributarios"
+        },
+        {
+          "name": "viejos",
+          "value": 47,
+          "notes": "Vázquez §1862 p.656 (Hacarí); note same table also lists Mitimas de la Nasca = 58 tributarios"
+        },
+        {
+          "name": "muchachos",
+          "value": 104,
+          "notes": "Vázquez §1862 p.656 (Hacarí); note same table also lists Mitimas de la Nasca = 58 tributarios"
+        },
+        {
+          "name": "mujeres",
+          "value": 247,
+          "notes": "Vázquez §1862 p.656 (Hacarí); note same table also lists Mitimas de la Nasca = 58 tributarios"
+        }
+      ],
+      "stated_total": 638
+    },
+    {
+      "label": "acari_tributarios_trajectory_1549_1602",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "1549_La_Gasca",
+          "value": 1362,
+          "notes": "f. 12r"
+        },
+        {
+          "name": "1575_1580_Toledo",
+          "value": 625,
+          "notes": "Cook 1975 f. 46c"
+        },
+        {
+          "name": "1593_Visita_Acari_total_varones_tributarios",
+          "value": 334,
+          "notes": "Rostworowski p. 420 (338 incl. 4 curacas, p. 439)"
+        },
+        {
+          "name": "1602_Vazquez_de_Espinosa",
+          "value": 240,
+          "notes": "§1862 p. 656"
+        }
+      ],
+      "stated_total": null
+    }
+  ],
+  "raw_notes": "Acarí/Yauca immediately borders Nazca on the south coast and hosted mitmaq enclaves in Nasca, Ica, Pisco, Chincha, and Lima (1593 Visita ayllus 23-29). Toledo 1580 arithmetic EXACT: 625+93+482+1204=2404; 2321.25+619+154.75=3095; costas 500+385+100=985; net to encomendero 3095-985=2110 (1356.25 plata + 753.75 especies)."
+}

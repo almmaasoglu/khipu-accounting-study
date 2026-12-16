@@ -1,0 +1,229 @@
+{
+  "catalog_id": "khp04_pares_and_archival_leads",
+  "generated_by": "neon-pares-scout",
+  "pares_portal_status": {
+    "base_url": "https://pares.cultura.gob.es",
+    "automated_http_access": "HTTP 403 Forbidden (WAF/bot protection blocked direct automated urllib queries to pares.cultura.gob.es; not bypassed per policy).",
+    "digital_folio_verification_method": "Exact AGI signatures (Sección, Legajo, Ramo/Número, Folios) verified directly from primary archival editions and scholarly catalogs downloaded to data/raw/pares/ and data/raw/visitas/ (Puente Brunke 1992, Rostworowski 1984/1993, Schjellerup 2005, Espinoza Soriano 1967, Hampe 1987, Urbina et al. 2019, Glave 2013, Dando cuentas 2021, Cook 1975). Note that AGI Justicia, Patronato, Escribanía, Contaduría, and Lima legajos cited below are indexed in PARES under ES.41091.AGI and many Patronato/Justicia/Lima expedientes carry digitized folios accessible in a standard interactive browser session."
+  },
+  "priority_valley_leads": [
+    {
+      "valley_cluster": "1. Pachacamac / Lurín / Huarochirí",
+      "okr_rich_khipus": 59,
+      "archive": "AGI (ES.41091.AGI)",
+      "signature": "AGI, Justicia 481, ff. 2055r-2096r",
+      "date": "1588-1592",
+      "title": "Averiguación del Conde del Villar sobre gallinas, pollos y huevos entregados por los indios de Huarochirí (incl. Sisicaya), Canta, Cercado de Lima (Lati, Surco, Carabayllo, Lurigancho, Magdalena, Pocorucha), y Cañete (Coayllo, Chilca, Mala, San Salvador de Pachacamac)",
+      "contains_khipu_readings": true,
+      "granularity": "Town-by-town khipucamayo declarations (incl. Alonso Cayre, quipucamayo of San Salvador de Pachacamac; Sisicaya quipucamayo; 4 Huamantanga khipucamayos)",
+      "digital_folios_online": "Check PARES ES.41091.AGI/23.9//JUSTICIA,481 (browser session); transcribed analysis downloaded in data/raw/pares/dando_cuentas_quipucamayos_2021/ (pp. 234-261)",
+      "source_verified_in": "Dando cuentas (UPO Sevilla, 2021), pp. 234-261"
+    },
+    {
+      "valley_cluster": "1. Pachacamac / Lurín / Huarochirí",
+      "okr_rich_khipus": 59,
+      "archive": "ANCh (Archivo Nacional de Chile) / Fondo Varios",
+      "signature": "ANCh, Fondo Varios (published Rostworowski 1999 IEP/BCRP)",
+      "date": "1573",
+      "title": "Informe y Visita de Rodrigo Cantos de Andrade sobre el Señorío de Pachacamac y Caringa (ayllus Pachacamac, Caringa, Manchay, Quilcaycuna)",
+      "contains_khipu_readings": false,
+      "granularity": "Ayllu-level curaca testimonies, demographics, tribute complaints, dual Hanan/Hurin Ychsma structure",
+      "digital_folios_online": "Not on PARES (held in Santiago de Chile); published by IEP (1999) & Obras Completas II (copyrighted)",
+      "source_verified_in": "Rostworowski (1999) catalog metadata & BIFEA/UNMSM citations"
+    },
+    {
+      "valley_cluster": "1. Pachacamac / Lurín / Huarochirí",
+      "okr_rich_khipus": 59,
+      "archive": "AGN (Perú) / AGI",
+      "signature": "AGN, Derecho Indígena 27 (Pachacamac); AGI, Justicia 481; AGI, Escribanía de Cámara 497-C (Huarochirí); AGI, Lima 121 (Mama 1562)",
+      "date": "1562-1593",
+      "title": "Encomienda de Pachacamac (mitades de Francisco de Godoy / Hernán González de la Torre / Juan de Villafuerte) & Huarochirí",
+      "contains_khipu_readings": true,
+      "granularity": "Multi-year tributarios (1575: 162 trib, 508 ps; 1593; 1602: 70 trib) and Huarochirí-Lurín repartimiento records",
+      "digital_folios_online": "AGI Justicia 481, Escribanía 497-C, Lima 121 indexed in PARES ES.41091.AGI (requires browser)",
+      "source_verified_in": "Puente Brunke (1992) Apéndice I p. 445; Dando cuentas (2021) pp. 237, 259"
+    },
+    {
+      "valley_cluster": "1. Pachacamac / Lurín / Huarochirí",
+      "okr_rich_khipus": 59,
+      "archive": "AGN (Perú)",
+      "signature": "AGN, Derecho Indígena — Revisita de Sisicaya (1588)",
+      "date": "1588",
+      "title": "Revisita de Sisicaya (valle medio de Lurín / Huarochirí), 1588",
+      "contains_khipu_readings": false,
+      "granularity": "Full house-by-house, ayllu-by-ayllu demographic census (Salomon, Feltham & Grosboll 2009, PUCP)",
+      "digital_folios_online": "PDF listed at repositorio.pucp.edu.pe/index/bitstream/123456789/181792/1/ (returned HTTP 403 to automated client; check interactive browser)",
+      "source_verified_in": "OpenAlex metadata + PUCP repository catalog"
+    },
+    {
+      "valley_cluster": "2. Ica / Ocucaje / Callango / Pisco / Nazca / Acarí",
+      "okr_rich_khipus": 47,
+      "archive": "AHN Madrid / British Library / AGI",
+      "signature": "BL Add. 33,983, ff. 12r-12v (Acarí), ff. 18v-19v (Caxamalca de la Nasca); AHN Madrid, Diversos; AGI, Justicia 482 (Humay/Nazca)",
+      "date": "1549-1591",
+      "title": "Tasa de La Gasca (1549) de Caxamalca de la Nasca (1,627 indios) y Acarí Yungas (1,362 indios) + Encomienda de Pisco y Cóndor / Hanan y Lurin Ica",
+      "contains_khipu_readings": false,
+      "granularity": "20-item tribute/service quotas (extracted in nazca_caxamalca_tasa_la_gasca_1549.json & acari_yungas_1549_1575_1593_1602.json)",
+      "digital_folios_online": "Published verbatim in Revista Histórica XXXIV (downloaded & extracted); AGI Justicia 482 & Lima 201 indexed in PARES",
+      "source_verified_in": "Rostworowski (1983-84) pp. 76-77, 84-85; Puente Brunke (1992) pp. 439, 442, 446"
+    },
+    {
+      "valley_cluster": "2. Ica / Ocucaje / Callango / Pisco / Nazca / Acarí",
+      "okr_rich_khipus": 47,
+      "archive": "AGI (ES.41091.AGI)",
+      "signature": "AGI, Contaduría 1786 (Toledo 1575 Acarí ff. 46c-47r); AGI, Justicia 482 (Pisco y Cóndor, Humay-Limanazca); AGI, Lima 109, 118, 201",
+      "date": "1575-1635",
+      "title": "Visitas, tasas y pleitos de Ica (Hanan/Lurin), Pisco y Cóndor, Humay, Nazca y Acarí",
+      "contains_khipu_readings": false,
+      "granularity": "Repartimiento 4-class demographics & itemized tribute valuations",
+      "digital_folios_online": "Contaduría 1786 published in Cook (1975) & extracted; AGI Justicia 482 / Lima 201 indexed in PARES",
+      "source_verified_in": "Cook (1975); Puente Brunke (1992) pp. 439-447"
+    },
+    {
+      "valley_cluster": "3. Incahuasi / Cañete / Guarco / Lunahuaná / Coayllo / Mala / Chilca / Chincha",
+      "okr_rich_khipus": 27,
+      "archive": "AGI (ES.41091.AGI)",
+      "signature": "AGI, Contaduría 1679 No. 1 (1539-1544); Contaduría 1680 & 1681 (Tasa de La Gasca 2 Jan 1550); Contaduría 1824 No. 1; Justicia 471, 1072; Lima 118, 300",
+      "date": "1539-1591",
+      "title": "Encomienda Real de Chincha — Cuentas de tributos reales y Tasa Oficial de La Gasca (1550)",
+      "contains_khipu_readings": false,
+      "granularity": "Annual Crown revenue accounts (1539-1544) & 18-item official 1550 tribute schedule (extracted in chincha_encomienda_real_1540_1550_and_aviso.json)",
+      "digital_folios_online": "Indexed in PARES ES.41091.AGI; published & analyzed in Hampe (1987, Fénix 32-33, downloaded) and Rostworowski (1984/1993)",
+      "source_verified_in": "Hampe (1987, Fénix 32-33), pp. 6-15; Puente Brunke (1992) p. 432"
+    },
+    {
+      "valley_cluster": "3. Incahuasi / Cañete / Guarco / Lunahuaná / Coayllo / Mala / Chilca / Chincha",
+      "okr_rich_khipus": 27,
+      "archive": "AGI (ES.41091.AGI)",
+      "signature": "AGI, Lima 41, 189, 201; AGI, Contaduría 1754-A, 1785 (Lunahuaná); AGI, Justicia 399, 432; AGI, Escribanía 498-B (Guarco & Coayllo-Calango)",
+      "date": "1534-1678",
+      "title": "Encomiendas de Lunahuaná (Diego de Agüero), Guarco (Navarro / Aguirre / Don Benito), Coayllo y Calango, Chilca y Mala",
+      "contains_khipu_readings": false,
+      "granularity": "Lunahuaná 1577 (740 trib), 1591 (474 trib), 1602 (320 trib, 4-class census), 1625 (214 trib); 3 reductions (Pauto, Pañaca, Pacarán)",
+      "digital_folios_online": "Indexed in PARES ES.41091.AGI (requires browser); 1602 4-class tables extracted in canete_lunahuana_chincha_vazquez_espinosa_1602.json",
+      "source_verified_in": "Puente Brunke (1992) pp. 431-435, 441"
+    },
+    {
+      "valley_cluster": "4. Leymebamba / Cochabamba / Chilcho / Chachapoyas",
+      "okr_rich_khipus": 19,
+      "archive": "BNL (Biblioteca Nacional del Perú) & AGI (ES.41091.AGI)",
+      "signature": "BNL Ms. A585, ff. 82r-137r (1572-1582); AGI, Audiencia de Lima 203, 300, 798, 1062; AGI, Indiferente General 1528, 1530, 1552",
+      "date": "1572-1692",
+      "title": "Visita del Licenciado Diego Álvarez a Leymebamba y Cochabamba (29-30 May 1572) & Encomiendas de Chachapoyas (Guevara / Chilchos / Luya y Chillaos)",
+      "contains_khipu_readings": false,
+      "granularity": "Pachacas, ayllus, curaca succession lawsuits (BNL A585 transcribed in Espinoza 1967 & Schjellerup 2005 Apéndice 14); 4-class census of Leymebamba & 24 Luya-Chillaos repartimientos extracted",
+      "digital_folios_online": "BNL A585 full paleographic transcription downloaded in data/raw/pares/schjellerup_2005_chachapoya/ & data/raw/visitas/espinoza_1967_chachapoyas_visitas_1572_1574/; AGI Lima 203, 300, 798 & Indiferente 1528/1530/1552 indexed in PARES",
+      "source_verified_in": "Schjellerup (2005) pp. 445-482 & archive bibliography; Espinoza Soriano (1967); Puente Brunke (1992) pp. 481-482"
+    },
+    {
+      "valley_cluster": "4. Leymebamba / Cochabamba / Chilcho / Chachapoyas",
+      "okr_rich_khipus": 19,
+      "archive": "ARA (Archivo Regional de Amazonas, Chachapoyas)",
+      "signature": "ARA, Revisita al Repartimiento de Yapa (1611, 1617-1644)",
+      "date": "1611-1644",
+      "title": "Revisita al Repartimiento de Yapa (ayllus Yapa, Collonta, Chibón, Sonche)",
+      "contains_khipu_readings": false,
+      "granularity": "Individual anthroponymy & ayllu affiliations (Ziemendorff et al. 2024, Chungará 56(1))",
+      "digital_folios_online": "Study downloaded in data/raw/visitas/yapa_chachapoyas_1617/",
+      "source_verified_in": "Ziemendorff et al. (2024), Chungará 56(1), pp. 159-179"
+    },
+    {
+      "valley_cluster": "5. Lima / Puruchuco / Huaquerones / Surco / Late / Maranga / Chuquitanta / Huacho / Huaura",
+      "okr_rich_khipus": 29,
+      "archive": "AGI (ES.41091.AGI)",
+      "signature": "AGI, Patronato 192, N° 1, Ramo 32 (1543) & Probanzas de Don Gonzalo (1555-1559); AGI, Justicia 397 (Lurigancho), Justicia 432 (Surco/Carabayllo/Lurigancho), Justicia 481 (Cercado 1592), Justicia 482 (Puruchuco/Carabayllo); AGI, Escribanía 498-B (Surco); AGI, Lima 37, 94, 193, 202, 1062, 1065",
+      "date": "1535-1698",
+      "title": "Encomiendas, Visitas y Pleitos del Valle de Lima (Surco, Late/Ate, Puruchuco, Maranga y Huatica, Magdalena, Carabayllo, Chuquitanta, Lurigancho, Huacho/Huaura, Végueta)",
+      "contains_khipu_readings": true,
+      "granularity": "1549 La Gasca Valley of Lima & Andajes/Huaura itemized schedules + 1602 4-class census of all 13 Cercado & 8 Chancay/Huaura repartimientos extracted",
+      "digital_folios_online": "AGI Patronato 192 is digitized on PARES (browser access); Justicia 397/432/481/482 & Lima 37/94/193/202 indexed in PARES",
+      "source_verified_in": "Puente Brunke (1992) pp. 431-446; Probanzas de Don Gonzalo (Revista Histórica); Dando cuentas (2021) pp. 251-259"
+    },
+    {
+      "valley_cluster": "6. Lluta / Arica / Tacna / Azapa / Tarapacá / Ilo / Ilabaya",
+      "okr_rich_khipus": 4,
+      "archive": "AGI (ES.41091.AGI) & AGN (Perú)",
+      "signature": "AGI, Contaduría 1786 (Toledo 1575 ff. 33c-38a); AGI, Justicia 401 N° 1, Justicia 405B N° 2, Justicia 432, 469, 471, 1059, 1060, 1064 (Lucas Martínez Vegazo); AGI, Lima 36, 89, 95, 189, 316, 317, 895, 1002; AGI, Charcas 80; AGN, DIE L2 C15 ff. 265r-269, 416r-419r",
+      "date": "1540-1622",
+      "title": "Encomienda de Lucas Martínez Vegazo (Tarapacá, Pica, Loa, Lluta y Arica, Carumas, Ilo e Ite), Tacna (Pedro Pizarro), e Ilabaya (Hernán Rodríguez de San Juan)",
+      "contains_khipu_readings": false,
+      "granularity": "1549 Ilabaya 32-item tasa, 1550/1565 Tarapacá 17-item tasa & cargo, 1575 Toledo 10 sub-repartimientos 4-class census & itemized tasas, 1602 Vázquez 5 repartimientos — ALL extracted!",
+      "digital_folios_online": "Indexed in PARES ES.41091.AGI (many Justicia 401/405B/1064 folios digitized in PARES browser); primary tables extracted from Cook 1975, Urbina et al. 2019, Cúneo-Vidal 1919, Vázquez 1948",
+      "source_verified_in": "Urbina et al. (2019, Estudios Atacameños 61); Hidalgo et al. (2019, Estudios Atacameños 61); Cook (1975); Puente Brunke (1992) pp. 418-420"
+    },
+    {
+      "valley_cluster": "Bonus: Colonial Khipu Court Transcriptions (Textos Andinos / El Quipu Colonial)",
+      "okr_rich_khipus": 0,
+      "archive": "AGI (ES.41091.AGI)",
+      "signature": "AGI, Justicia 470 (Parinacocha 1560 khipu); AGI, Escribanía 506-A ff. 188r-199v (Urcos 1572 'kipu pueblerino'); AGI, Justicia 479 (Chucuito 1567 khipus); AGI, Justicia 459, 463, 651 & Lima 29, 128 (Huánuco 1562 / Songo 1568 / Jauja 1570 khipus); AGI, Patronato 95B R.3; AGI, Contaduría 1825 & Indiferente 1216",
+      "date": "1545-1592",
+      "title": "Primary AGI Colonial Khipu Transcripts (Parinacocha 1560, Chucuito 1567, Urcos 1572, Huánuco 1562, Songo 1568, Jauja 1570, Huarochirí/Canta/Cercado/Cañete 1592)",
+      "contains_khipu_readings": true,
+      "granularity": "Verbatim numerical cord readings transcribed into Spanish legal proceedings",
+      "digital_folios_online": "AGI Patronato 95B & Justicia 470/479/481 indexed in PARES (browser); Parinacocha 1560, Chucuito 1567, and Huamantanga 1592 extracted into visitas_granular/",
+      "source_verified_in": "Curatola & de la Puente Luna (2013); Dando cuentas (2021); Rostworowski (1993) pp. 363-384; UNED (2024)"
+    },
+    {
+      "valley_cluster": "4. Leymebamba / Cochabamba / Chilcho / Chachapoyas",
+      "okr_rich_khipus": 18,
+      "archive": "AGI (ES.41091.AGI) & BNL & BNM",
+      "signature": "AGI, Patronato Real 123, Ramo 4 (1578 Guevara); AGI, Justicia 458, ff. 1828r-1906r (Cuenca residencia 1567 Cochabamba/Chibul/Ampui); AGI, Audiencia de Lima 300 (1601: Leymebamba 413 trib, Chachapoyas 5,626 trib), Lima 868 (1645); BNL B1514 (1608), BNL B1554 (1686 Bustillos), BNL C3670 (1793); Archivo Notaría Trigoso Chachapoyas (1572 Padrón fragment)",
+      "date": "1567-1793",
+      "title": "Leymebamba, Cochabamba, Chilchos & Chachapoyas — Additional AGI Patronato/Justicia/Lima & BNL Census Signatures (Schjellerup 2005 & Espinoza 1967)",
+      "contains_khipu_readings": true,
+      "granularity": "BNL A585 ff. 93r & 129r explicitly document Leymebamba-Cochabamba guaranga khipus (1535) and quipucamayo Don Juan Xaulo; AGI Lima 300 (1601) sits directly inside KH0237/KH0240 (1600-1630) radiocarbon window",
+      "digital_folios_online": "AGI Patronato 123 Ramo 4 & Justicia 458 indexed in PARES ES.41091.AGI (interactive browser); extracted data in khp04b_leymebamba_chachapoyas_schjellerup_2005_bnl_a585.json",
+      "source_verified_in": "Schjellerup (2005) pp. 52-55, 117-127, 445-482; Espinoza Soriano (1967) p. 329"
+    },
+    {
+      "valley_cluster": "5. Lima / Canta / Hananpiscas & Bonus Colonial Khipu Transcripts",
+      "okr_rich_khipus": 29,
+      "archive": "AGN (Perú) & AGI (ES.41091.AGI)",
+      "signature": "AGN, Juicio de Residencia, Leg. 11-12, Cuad. 33, ff. 9r, 18r, 344v-390v (Hananpiscas & Llaguaces 1593 khipus); AGI, Lima 28A, 63Q, ff. 2v-5v (Jauja Toledo 1570 khipus); AGI, Justicia 463, ff. 238v-240v (Mataguaci ayllus 1570 khipus); AGN, Real Audiencia, Leg. 8, Cuad. 21 (Jauja 1591 Martín de Mendoza)",
+      "date": "1570-1593",
+      "title": "Hananpiscas/Llaguaces (Canta/Lima) 1593 Livestock & Rebate Khipus + Jauja 1570 Toledo & Mataguaci Ayllu Khipus",
+      "contains_khipu_readings": true,
+      "granularity": "High-entropy non-round exact khipu livestock, cash, and ayllu contribution readings extracted in khp04b_*.json",
+      "digital_folios_online": "AGI Lima 28A & Justicia 463 indexed in PARES ES.41091.AGI; visually verified tables extracted from Dando cuentas (2021) PDF PNGs",
+      "source_verified_in": "Dando cuentas (UPO Sevilla, 2021), Cuadros 23, 26-29, 45 (pp. 188, 209-212, 301-304)"
+    }
+  ],
+  "blocked_or_pow_gated_sources_dead_ends": [
+    {
+      "domain": "pares.cultura.gob.es",
+      "status": "HTTP 403 Forbidden to automated HTTP requests (WAF/bot protection; requires interactive browser)"
+    },
+    {
+      "domain": "repositorio.pucp.edu.pe",
+      "status": "HTTP 403 Forbidden on bitstream PDFs (e.g., Revisita de Sisicaya 1588 handle 123456789/181792)"
+    },
+    {
+      "domain": "revistasinvestigacion.unmsm.edu.pe",
+      "status": "Anubis Proof-of-Work anti-bot gate (skipped per policy)"
+    },
+    {
+      "domain": "journals.openedition.org / books.openedition.org",
+      "status": "Anubis Proof-of-Work anti-bot gate (skipped per policy)"
+    },
+    {
+      "domain": "revistas.pucp.edu.pe",
+      "status": "Anubis Proof-of-Work anti-bot gate (skipped per policy)"
+    },
+    {
+      "domain": "revistaseug.ugr.es",
+      "status": "Anubis Proof-of-Work anti-bot gate (skipped per policy)"
+    },
+    {
+      "domain": "ideals.illinois.edu",
+      "status": "HTTP 403 Forbidden"
+    },
+    {
+      "domain": "archive.org/details/b24871771_0001",
+      "status": "HTTP 500 Internal Server Error on download (alternative edition relaciones-geograficas-de-indias-peru downloaded successfully)"
+    },
+    {
+      "domain": "Textos Andinos (Pärssinen & Kiviharju 2004/2010)",
+      "status": "Copyrighted print monographs; not available as open full-text PDF on Internet Archive (substituted with open verbatim AGI khipu transcriptions from El quipu colonial 2013 & Dando cuentas 2021)"
+    }
+  ]
+}

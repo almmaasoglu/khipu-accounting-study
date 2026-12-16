@@ -1,0 +1,397 @@
+{
+  "visita_id": "huarochiri_yauyos_canta_vazquez_espinosa_1602",
+  "title": "Corregimientos de Huarochirí (§1842, upper Lurín), Yauyos (§1844, upper Cañete/Mala), and Canta (§1835, upper Chillón) — Vázquez de Espinosa",
+  "year": 1602,
+  "valley_cluster": "Pachacamac / Lurín (Huarochirí) & Cañete / Yauyos & Lima / Canta",
+  "repartimiento": "Corregimientos de Huarochirí (3), Yauyos (7), y Canta (5)",
+  "source_url": "https://archive.org/details/compendioydescri00vzb",
+  "source_citation": "Vázquez de Espinosa, Antonio (1948 [c. 1629]). Compendio y descripción de las Indias Occidentales, transcrito del manuscrito original por Charles Upson Clark. Smithsonian Miscellaneous Collections, Vol. 108. Washington: Smithsonian Institution. (Tables §§1832-1864 reflect official c. 1575-1610 Toledo/post-Toledo AGI census registers.) Sections §1835 (p. 645), §1842 (p. 648), §1844 (p. 649), visually verified from PDF pp. 665, 668, 669.",
+  "granularity_type": "repartimiento_multi_category_census_and_tribute",
+  "vectors": [
+    {
+      "label": "huarochiri_tributarios",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Chaclla",
+          "value": 854,
+          "notes": "§1842 p.648"
+        },
+        {
+          "name": "Mama",
+          "value": 551,
+          "notes": "§1842 p.648"
+        },
+        {
+          "name": "Guadachiri (Huarochirí incl. Sisicaya)",
+          "value": 1481,
+          "notes": "§1842 p.648"
+        }
+      ],
+      "stated_total": 2886
+    },
+    {
+      "label": "huarochiri_viejos",
+      "unit": "viejos",
+      "values": [
+        {
+          "name": "Chaclla",
+          "value": 203,
+          "notes": "§1842 p.648"
+        },
+        {
+          "name": "Mama",
+          "value": 192,
+          "notes": "§1842 p.648"
+        },
+        {
+          "name": "Guadachiri (Huarochirí incl. Sisicaya)",
+          "value": 474,
+          "notes": "§1842 p.648"
+        }
+      ],
+      "stated_total": 869
+    },
+    {
+      "label": "huarochiri_mozos",
+      "unit": "muchachos",
+      "values": [
+        {
+          "name": "Chaclla",
+          "value": 1105,
+          "notes": "§1842 p.648"
+        },
+        {
+          "name": "Mama",
+          "value": 387,
+          "notes": "§1842 p.648"
+        },
+        {
+          "name": "Guadachiri (Huarochirí incl. Sisicaya)",
+          "value": 2206,
+          "notes": "§1842 p.648"
+        }
+      ],
+      "stated_total": 3698
+    },
+    {
+      "label": "huarochiri_mujeres",
+      "unit": "mujeres",
+      "values": [
+        {
+          "name": "Chaclla",
+          "value": 2399,
+          "notes": "§1842 p.648"
+        },
+        {
+          "name": "Mama",
+          "value": 1047,
+          "notes": "§1842 p.648"
+        },
+        {
+          "name": "Guadachiri (Huarochirí incl. Sisicaya)",
+          "value": 4936,
+          "notes": "§1842 p.648"
+        }
+      ],
+      "stated_total": 8382
+    },
+    {
+      "label": "yauyos_tributarios",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Mangos Laraos",
+          "value": 1027,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Colpaschunga Macas",
+          "value": 1243,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas de Guarochiri",
+          "value": 127,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitima Chaclla",
+          "value": 110,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas Mangos y Laraos",
+          "value": 34,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas de Macma (Mama)",
+          "value": 26,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas Yauyus",
+          "value": 74,
+          "notes": "§1844 p.649"
+        }
+      ],
+      "stated_total": 2631
+    },
+    {
+      "label": "yauyos_viejos",
+      "unit": "viejos",
+      "values": [
+        {
+          "name": "Mangos Laraos",
+          "value": 289,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Colpaschunga Macas",
+          "value": 427,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas de Guarochiri",
+          "value": 46,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitima Chaclla",
+          "value": 32,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas Mangos y Laraos",
+          "value": 10,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas de Macma (Mama)",
+          "value": 5,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas Yauyus",
+          "value": 23,
+          "notes": "§1844 p.649"
+        }
+      ],
+      "stated_total": 832
+    },
+    {
+      "label": "yauyos_mozos",
+      "unit": "muchachos",
+      "values": [
+        {
+          "name": "Mangos Laraos",
+          "value": 1509,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Colpaschunga Macas",
+          "value": 1697,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas de Guarochiri",
+          "value": 150,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitima Chaclla",
+          "value": 166,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas Mangos y Laraos",
+          "value": 57,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas de Macma (Mama)",
+          "value": 32,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas Yauyus",
+          "value": 105,
+          "notes": "§1844 p.649"
+        }
+      ],
+      "stated_total": 3726
+    },
+    {
+      "label": "yauyos_mujeres",
+      "unit": "mujeres",
+      "values": [
+        {
+          "name": "Mangos Laraos",
+          "value": 3523,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Colpaschunga Macas",
+          "value": 3351,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas de Guarochiri",
+          "value": 412,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitima Chaclla",
+          "value": 320,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas Mangos y Laraos",
+          "value": 139,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas de Macma (Mama)",
+          "value": 60,
+          "notes": "§1844 p.649"
+        },
+        {
+          "name": "Mitimas Yauyus",
+          "value": 247,
+          "notes": "§1844 p.649"
+        }
+      ],
+      "stated_total": 8052
+    },
+    {
+      "label": "canta_tributarios",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Guamantanga",
+          "value": 631,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Canta",
+          "value": 782,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Hananpuchas (Hananpiscas)",
+          "value": 425,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Huronpichas (Hurinpiscas)",
+          "value": 244,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Atabillos",
+          "value": 353,
+          "notes": "§1835 p.645"
+        }
+      ],
+      "stated_total": 2435
+    },
+    {
+      "label": "canta_viejos",
+      "unit": "viejos",
+      "values": [
+        {
+          "name": "Guamantanga",
+          "value": 256,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Canta",
+          "value": 284,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Hananpuchas (Hananpiscas)",
+          "value": 150,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Huronpichas (Hurinpiscas)",
+          "value": 108,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Atabillos",
+          "value": 151,
+          "notes": "§1835 p.645"
+        }
+      ],
+      "stated_total": 969
+    },
+    {
+      "label": "canta_mozos",
+      "unit": "muchachos",
+      "values": [
+        {
+          "name": "Guamantanga",
+          "value": 1038,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Canta",
+          "value": 1084,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Hananpuchas (Hananpiscas)",
+          "value": 711,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Huronpichas (Hurinpiscas)",
+          "value": 337,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Atabillos",
+          "value": 580,
+          "notes": "§1835 p.645"
+        }
+      ],
+      "stated_total": 3750
+    },
+    {
+      "label": "canta_mujeres",
+      "unit": "mujeres",
+      "values": [
+        {
+          "name": "Guamantanga",
+          "value": 2311,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Canta",
+          "value": 2785,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Hananpuchas (Hananpiscas)",
+          "value": 1311,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Huronpichas (Hurinpiscas)",
+          "value": 769,
+          "notes": "§1835 p.645"
+        },
+        {
+          "name": "Atabillos",
+          "value": 1188,
+          "notes": "§1835 p.645"
+        }
+      ],
+      "stated_total": 8364
+    }
+  ],
+  "raw_notes": "Upper watersheds feeding Lurín/Pachacamac (Huarochirí), Cañete/Mala (Yauyos), and Chillón/Lima (Canta). Arithmetic audit: Huarochirí all 4 columns EXACT (2886, 869, 3698, 8382). Yauyos Viejos=832, Mujeres=8052 EXACT; Tributarios sum=2641 vs printed 2631 (-10); Mozos sum=3716 vs printed 3726 (+10). Canta Tributarios=2435, Mozos=3750, Mujeres=8364 EXACT; Viejos sum=949 vs printed 969 (+20)."
+}

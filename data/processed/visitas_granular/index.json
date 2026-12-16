@@ -1,0 +1,235 @@
+{
+  "dataset_id": "khp04_and_khp04b_visitas_granular_corpus",
+  "created_by": "neon-pares-scout",
+  "total_visita_files": 25,
+  "total_vectors": 146,
+  "total_numeric_entries": 1005,
+  "pares_catalog_file": "pares_and_archival_leads.json",
+  "files": [
+    {
+      "file": "acari_yungas_1549_1575_1593_1602.json",
+      "visita_id": "acari_yungas_1549_1575_1593_1602",
+      "year": 1593,
+      "valley_cluster": "Ica / Nazca / Acarí (South Coast)",
+      "granularity_type": "multi_epoch_demographics_ayllus_and_itemized_tribute",
+      "vector_count": 7,
+      "total_numeric_entries": 42
+    },
+    {
+      "file": "andajes_huaura_tasa_la_gasca_1549.json",
+      "visita_id": "andajes_huaura_tasa_la_gasca_1549",
+      "year": 1549,
+      "valley_cluster": "Huacho / Huaura / Chancay (Lima North Coast Hinterland)",
+      "granularity_type": "itemized_tribute_and_labor_quota",
+      "vector_count": 2,
+      "total_numeric_entries": 39
+    },
+    {
+      "file": "arica_lluta_tacna_vazquez_espinosa_1602.json",
+      "visita_id": "arica_lluta_tacna_vazquez_espinosa_1602",
+      "year": 1602,
+      "valley_cluster": "Lluta / Arica / Tacna / Azapa / Tarapacá / Ilabaya / Ilo",
+      "granularity_type": "repartimiento_multi_category_census_and_tribute",
+      "vector_count": 11,
+      "total_numeric_entries": 50
+    },
+    {
+      "file": "arica_lluta_tarapaca_toledo_1575_subunits.json",
+      "visita_id": "arica_lluta_tarapaca_toledo_1575_subunits",
+      "year": 1575,
+      "valley_cluster": "Lluta / Arica / Tacna / Azapa / Tarapacá / Ilabaya / Ilo",
+      "granularity_type": "sub_repartimiento_demographics_and_itemized_tribute",
+      "vector_count": 16,
+      "total_numeric_entries": 82
+    },
+    {
+      "file": "canete_lunahuana_chincha_vazquez_espinosa_1602.json",
+      "visita_id": "canete_lunahuana_chincha_vazquez_espinosa_1602",
+      "year": 1602,
+      "valley_cluster": "Incahuasi / Cañete / Guarco / Lunahuaná / Coayllo / Mala / Chilca / Chincha",
+      "granularity_type": "repartimiento_multi_category_census_and_tribute",
+      "vector_count": 10,
+      "total_numeric_entries": 41
+    },
+    {
+      "file": "chachapoyas_luya_chillaos_vazquez_espinosa_1602.json",
+      "visita_id": "chachapoyas_luya_chillaos_vazquez_espinosa_1602",
+      "year": 1602,
+      "valley_cluster": "Leymebamba / Chachapoyas (Luya, Chillaos, Jalca, Levanto, Colcamar)",
+      "granularity_type": "repartimiento_multi_category_census",
+      "vector_count": 6,
+      "total_numeric_entries": 101
+    },
+    {
+      "file": "chancay_huacho_huaura_vazquez_espinosa_1602.json",
+      "visita_id": "chancay_huacho_huaura_vazquez_espinosa_1602",
+      "year": 1602,
+      "valley_cluster": "Huacho / Huaura / Chancay / Végueta (North-Central Lima Coast)",
+      "granularity_type": "repartimiento_multi_category_census_and_tribute",
+      "vector_count": 10,
+      "total_numeric_entries": 61
+    },
+    {
+      "file": "chincha_encomienda_real_1540_1550_and_aviso.json",
+      "visita_id": "chincha_encomienda_real_1540_1550_and_aviso",
+      "year": 1550,
+      "valley_cluster": "Incahuasi / Cañete / Guarco / Lunahuaná / Chincha",
+      "granularity_type": "itemized_tribute_and_occupational_breakdown",
+      "vector_count": 4,
+      "total_numeric_entries": 33
+    },
+    {
+      "file": "chinchaycocha_tasa_la_gasca_1549.json",
+      "visita_id": "chinchaycocha_tasa_la_gasca_1549",
+      "year": 1549,
+      "valley_cluster": "Chinchaycocha / Junín / Central Highlands",
+      "granularity_type": "itemized_tribute_and_doctrina_quota",
+      "vector_count": 1,
+      "total_numeric_entries": 27
+    },
+    {
+      "file": "chucuito_khipu_ropa_ganado_1567.json",
+      "visita_id": "chucuito_khipu_ropa_ganado_1567",
+      "year": 1567,
+      "valley_cluster": "Chucuito / Lupaqa (Lake Titicaca — Benchmark Colonial Khipu Transcript)",
+      "granularity_type": "colonial_khipu_account_transcription",
+      "vector_count": 2,
+      "total_numeric_entries": 21
+    },
+    {
+      "file": "huamantanga_canta_khipu_1592_agi_justicia_481.json",
+      "visita_id": "huamantanga_canta_khipu_1592_agi_justicia_481",
+      "year": 1592,
+      "valley_cluster": "Lima / Canta / Huarochirí (Central Coast Hinterland)",
+      "granularity_type": "colonial_khipu_account_transcription",
+      "vector_count": 3,
+      "total_numeric_entries": 11
+    },
+    {
+      "file": "huarochiri_yauyos_canta_vazquez_espinosa_1602.json",
+      "visita_id": "huarochiri_yauyos_canta_vazquez_espinosa_1602",
+      "year": 1602,
+      "valley_cluster": "Pachacamac / Lurín (Huarochirí) & Cañete / Yauyos & Lima / Canta",
+      "granularity_type": "repartimiento_multi_category_census_and_tribute",
+      "vector_count": 12,
+      "total_numeric_entries": 60
+    },
+    {
+      "file": "ica_pisco_nazca_vazquez_espinosa_1602.json",
+      "visita_id": "ica_pisco_nazca_vazquez_espinosa_1602",
+      "year": 1602,
+      "valley_cluster": "Ica / Ocucaje / Callango / Pisco / Nazca / Paracas",
+      "granularity_type": "repartimiento_multi_category_census_and_tribute",
+      "vector_count": 11,
+      "total_numeric_entries": 49
+    },
+    {
+      "file": "ilabaya_tacna_tasa_la_gasca_1549.json",
+      "visita_id": "ilabaya_tacna_tasa_la_gasca_1549",
+      "year": 1549,
+      "valley_cluster": "Lluta / Arica / Tacna / Ilabaya (South Coast)",
+      "granularity_type": "itemized_tribute_and_doctrina_quota",
+      "vector_count": 2,
+      "total_numeric_entries": 40
+    },
+    {
+      "file": "khp04b_canta_repartimientos_1583_maurtua_dando_cuentas.json",
+      "visita_id": "khp04b_canta_repartimientos_1583_maurtua_dando_cuentas",
+      "year": 1583,
+      "valley_cluster": "Lima / Canta / Chillón (Central Coast Hinterland)",
+      "granularity_type": "repartimiento_demographics",
+      "vector_count": 2,
+      "total_numeric_entries": 10
+    },
+    {
+      "file": "khp04b_hananpiscas_llaguaces_canta_khipu_1593_agn_jr12.json",
+      "visita_id": "khp04b_hananpiscas_llaguaces_canta_khipu_1593_agn_jr12",
+      "year": 1593,
+      "valley_cluster": "Lima / Canta / Hananpiscas (Central Coast Hinterland)",
+      "granularity_type": "verbatim_colonial_khipu_livestock_and_tribute_account",
+      "vector_count": 4,
+      "total_numeric_entries": 21
+    },
+    {
+      "file": "khp04b_jauja_toledo_visita_khipus_1570_agi_lima28a.json",
+      "visita_id": "khp04b_jauja_toledo_visita_khipus_1570_agi_lima28a",
+      "year": 1570,
+      "valley_cluster": "Valle de Jauja / Mantaro (Central Highlands — Benchmark Colonial Khipu Transcript)",
+      "granularity_type": "verbatim_colonial_khipu_expense_and_descargo_account",
+      "vector_count": 5,
+      "total_numeric_entries": 19
+    },
+    {
+      "file": "khp04b_leymebamba_chachapoyas_schjellerup_2005_bnl_a585.json",
+      "visita_id": "khp04b_leymebamba_chachapoyas_schjellerup_2005_bnl_a585",
+      "year": 1572,
+      "valley_cluster": "Leymebamba / Cochabamba / Chilcho / Chachapoyas",
+      "granularity_type": "multi_epoch_demographics_repartimientos_and_ayllu_decimal_structure",
+      "vector_count": 6,
+      "total_numeric_entries": 55
+    },
+    {
+      "file": "khp04b_mataguaci_ayllus_khipu_1570_agi_justicia_463.json",
+      "visita_id": "khp04b_mataguaci_ayllus_khipu_1570_agi_justicia_463",
+      "year": 1570,
+      "valley_cluster": "Valle de Jauja / Mantaro (Central Highlands — Benchmark Ayllu-Level Khipu)",
+      "granularity_type": "ayllu_level_khipu_account",
+      "vector_count": 2,
+      "total_numeric_entries": 9
+    },
+    {
+      "file": "leymebamba_cajamarquilla_vazquez_espinosa_1602.json",
+      "visita_id": "leymebamba_cajamarquilla_vazquez_espinosa_1602",
+      "year": 1602,
+      "valley_cluster": "Leymebamba / Cochabamba / Chilcho / Chachapoyas",
+      "granularity_type": "repartimiento_multi_category_census_and_tribute",
+      "vector_count": 9,
+      "total_numeric_entries": 40
+    },
+    {
+      "file": "lima_cercado_pachacamac_vazquez_espinosa_1602.json",
+      "visita_id": "lima_cercado_pachacamac_vazquez_espinosa_1602",
+      "year": 1602,
+      "valley_cluster": "Pachacamac / Lurín & Lima / Rímac / Puruchuco / Armatambo / Chuquitanta",
+      "granularity_type": "repartimiento_multi_category_census_and_tribute",
+      "vector_count": 15,
+      "total_numeric_entries": 108
+    },
+    {
+      "file": "lima_valle_tasa_la_gasca_1549.json",
+      "visita_id": "lima_valle_tasa_la_gasca_1549",
+      "year": 1549,
+      "valley_cluster": "Lima / Rímac / Puruchuco / Huaquerones / Armatambo",
+      "granularity_type": "itemized_tribute_and_labor_quota",
+      "vector_count": 1,
+      "total_numeric_entries": 12
+    },
+    {
+      "file": "nazca_caxamalca_tasa_la_gasca_1549.json",
+      "visita_id": "nazca_caxamalca_tasa_la_gasca_1549",
+      "year": 1549,
+      "valley_cluster": "Ica / Ocucaje / Callango / Pisco / Nazca / Paracas",
+      "granularity_type": "itemized_tribute_and_labor_quota",
+      "vector_count": 1,
+      "total_numeric_entries": 24
+    },
+    {
+      "file": "parinacocha_khipu_1545_1560_agi_justicia_470.json",
+      "visita_id": "parinacocha_khipu_1545_1560_agi_justicia_470",
+      "year": 1560,
+      "valley_cluster": "Parinacocha (Highland Headwaters directly above Nazca / Acarí)",
+      "granularity_type": "verbatim_colonial_khipu_transcription",
+      "vector_count": 2,
+      "total_numeric_entries": 28
+    },
+    {
+      "file": "tarapaca_arica_vegazo_tasa_1550_1565.json",
+      "visita_id": "tarapaca_arica_vegazo_tasa_1550_1565",
+      "year": 1550,
+      "valley_cluster": "Lluta / Arica / Tacna / Tarapacá / Ilo",
+      "granularity_type": "itemized_tribute_and_cargo_comparison",
+      "vector_count": 2,
+      "total_numeric_entries": 22
+    }
+  ]
+}

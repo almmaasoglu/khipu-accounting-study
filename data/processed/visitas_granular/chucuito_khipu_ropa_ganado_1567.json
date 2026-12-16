@@ -1,0 +1,132 @@
+{
+  "visita_id": "chucuito_khipu_ropa_ganado_1567",
+  "title": "Visita de Chucuito (1567, Garci Diez de San Miguel): Cuentas con quipus de hechura de ropa por cabecera/parcialidad y ganado comunal",
+  "year": 1567,
+  "valley_cluster": "Chucuito / Lupaqa (Lake Titicaca — Benchmark Colonial Khipu Transcript)",
+  "repartimiento": "Provincia de Chucuito (7 cabeceras: Chucuito, Acora, Ilave, Juli, Pomata, Yunguyo, Zepita)",
+  "source_url": "https://rio.upo.es/bitstreams/14f75d5e-8ab3-47e0-9def-5ea0a485c392/download",
+  "source_citation": "Diez de San Miguel, Garci (1964 [1567]), Visita hecha a la provincia de Chucuito (AGI, Justicia 479), as tabulated in Dando cuentas (UPO Sevilla, 2021), Cuadro N° 10 (p. 71) & Cuadro N° 11 (p. 73).",
+  "granularity_type": "colonial_khipu_account_transcription",
+  "vectors": [
+    {
+      "label": "hechura_ropa_don_martin_cari_khipu_1567_all_parcialidades",
+      "unit": "piezas_de_ropa",
+      "values": [
+        {
+          "name": "Chucuito Hanansaya",
+          "value": 83,
+          "notes": "Cuadro N° 10, p. 71"
+        },
+        {
+          "name": "Chucuito Urinsaya",
+          "value": 83,
+          "notes": "Cuadro N° 10, p. 71"
+        },
+        {
+          "name": "Acora Hanansaya",
+          "value": 77,
+          "notes": "confirmed by Acora principales = 77"
+        },
+        {
+          "name": "Acora Urinsaya",
+          "value": 76,
+          "notes": "confirmed by Acora principales = 76"
+        },
+        {
+          "name": "Ilave (both sayas combined)",
+          "value": 93,
+          "notes": "confirmed by Ilave principales = 93"
+        },
+        {
+          "name": "Juli Hanansaya",
+          "value": 92,
+          "notes": "Cuadro N° 10, p. 71"
+        },
+        {
+          "name": "Juli Urinsaya",
+          "value": 114,
+          "notes": "Cuadro N° 10, p. 71"
+        },
+        {
+          "name": "Pomata Hanansaya",
+          "value": 106,
+          "notes": "Cuadro N° 10, p. 71"
+        },
+        {
+          "name": "Pomata Urinsaya",
+          "value": 85,
+          "notes": "Cuadro N° 10, p. 71"
+        },
+        {
+          "name": "Yunguyo (both sayas combined)",
+          "value": 63,
+          "notes": "Cuadro N° 10, p. 71"
+        },
+        {
+          "name": "Zepita Hanansaya",
+          "value": 71,
+          "notes": "Cuadro N° 10, p. 71"
+        },
+        {
+          "name": "Zepita Urinsaya",
+          "value": 54,
+          "notes": "Cuadro N° 10, p. 71"
+        }
+      ],
+      "stated_total": 997
+    },
+    {
+      "label": "ganado_comunal_khipu_declarations_1567",
+      "unit": "cabezas_de_ganado",
+      "values": [
+        {
+          "name": "Chucuito Hanansaya (Martín Cari, 12 Feb)",
+          "value": 400,
+          "notes": "general figure"
+        },
+        {
+          "name": "Chucuito Urinsaya (Martín Cusi, 12 Feb)",
+          "value": 450,
+          "notes": "general figure"
+        },
+        {
+          "name": "Chucuito Hanansaya en Chayanta y Checa (Martín Cari khipu, 23 Feb)",
+          "value": 2000,
+          "notes": "khipu reading"
+        },
+        {
+          "name": "Chucuito Urinsaya (Luis Cutipa, 25 Feb)",
+          "value": 673,
+          "notes": "community herd"
+        },
+        {
+          "name": "Chucuito Urinsaya en Cotahaui (Martín Churi, 27 Feb)",
+          "value": 653,
+          "notes": "Cotahaui herd"
+        },
+        {
+          "name": "Chucuito Hanansaya (khipu, 27 Feb)",
+          "value": 1951,
+          "notes": "khipu reading"
+        },
+        {
+          "name": "Chucuito Urinsaya (khipu, 27 Feb)",
+          "value": 2030,
+          "notes": "khipu reading"
+        },
+        {
+          "name": "Acora Hanansaya (khipu, 27 Feb)",
+          "value": 13530,
+          "notes": "khipu reading"
+        },
+        {
+          "name": "Acora Urinsaya (khipu, 27 Feb)",
+          "value": 6995,
+          "notes": "khipu reading"
+        }
+      ],
+      "stated_total": null
+    }
+  ],
+  "raw_notes": "Classic benchmark Lupaqa colonial khipu transcription showing exact moiety (Hanansaya/Urinsaya) pairing across 7 cabeceras (total 997 piezas of cloth, ~1,000 target!). Verified from Dando cuentas (2021) pp. 71-73."
+}

@@ -1,0 +1,447 @@
+{
+  "catalog_version": "1.0",
+  "task_id": "KHP-03B",
+  "generated_by": "neon-visitas-deep",
+  "generated_at": "2026-12-15",
+  "output_dir": "projects/inca-khipu/data/processed/visitas_deep/",
+  "summary_stats": {
+    "deep_parsed_json_files": 13,
+    "total_explicit_vectors": 58,
+    "vectors_with_stated_total_checked": 38,
+    "vectors_exact_checksum_pass": 36,
+    "known_scribal_slips_documented": 2,
+    "matcher_census_parsed_documents": 58,
+    "matcher_census_extracted_vectors": 58,
+    "matcher_schema_errors": 0
+  },
+  "matcher_integration_note": "All 13 JSON files pass src.matcher.census.load() directly (visitas_deep is already wired into census.files()) with 0 schema errors, populated valley_cluster geo tags, and explicit top-level 'vectors' (with stated_total/computed_sum/checksum_exact) plus canonical 'units'/'grand_totals'.",
+  "parsed_datasets": [
+    {
+      "visita_id": "espinoza_1967_leymebamba_chachapoyas",
+      "file": "espinoza_1967_leymebamba_chachapoyas.json",
+      "title": "Señoríos Étnicos de Chachapoyas: Leymebamba y Cochabamba — Ayllu/Huaranca Structure & Demographic Series (1532-1595)",
+      "year": "1532-1595 (visitas 1572-1574)",
+      "region": "Northeast (Chachapoyas)",
+      "valley": "Leymebamba / Cochabamba / Chachapoyas",
+      "target_okr_valleys": [
+        "Leymebamba / Chachapoyas"
+      ],
+      "verification_tier": "pdf_image_visually_verified",
+      "source_file": "data/raw/visitas/espinoza_1967_chachapoyas_visitas_1572_1574/espinoza_1967_chachapoyas_visitas_1572_1574.pdf",
+      "source_citation": "Espinoza Soriano, Waldemar (1967). 'Los señoríos étnicos de Chachapoyas y la alianza hispano-chacha. Visitas, informaciones y memoriales inéditos de 1572-1574', Revista Histórica Tomo XXX, pp. 224-333 (visually verified PDF pp. 14, 15, 56 = printed pp. 237, 238, 279; BNL Ms. A585).",
+      "top_level_units": 3,
+      "nested_sub_units": 12,
+      "explicit_vectors_count": 3,
+      "checksum_summary": {
+        "vectors_with_stated_total": 1,
+        "exact_matches": 1,
+        "non_exact_or_scribal_slip": [],
+        "vectors_with_uncertain_null": []
+      },
+      "matcher_census_compat": {
+        "parsed_documents": 3,
+        "extracted_vectors": 3,
+        "extracted_rolls": 0,
+        "extracted_trees": 1,
+        "schema_errors": 0
+      }
+    },
+    {
+      "visita_id": "ica_nazca_cacicazgos_retasa_1632",
+      "file": "ica_nazca_chincha_cacicazgos_retasa_1632.json",
+      "title": "Los Cacicazgos de Ica, Nazca y Chincha: Retasa de Nazca (16 Feb 1632), Guaranga Structure & Hanan-Ica Land Inventory (1618)",
+      "year": "1548-1632",
+      "region": "South Coast",
+      "valley": "Ica / Nazca / Chincha / Pisco",
+      "target_okr_valleys": [
+        "Ica / Ocucaje / Callango",
+        "Nazca",
+        "Incahuasi / Cañete / Lunahuaná / Chincha"
+      ],
+      "verification_tier": "pdf_image_visually_verified",
+      "source_file": "data/raw/visitas/cacicazgos_de_ica_rh/cacicazgos_de_ica_rh.pdf",
+      "source_citation": "Zevallos Quiñones, Jorge. 'Los cacicazgos de Ica [Incluye apéndice documental]', Revista Histórica Tomo XXXVIII, pp. 143-176 (visually verified PDF pp. 5, 15, 18, 21, 25 = printed pp. 147, 157, 160, 163, 167; AGN Jud. Civil leg. 108 for Nazca 1632 Retasa).",
+      "top_level_units": 3,
+      "nested_sub_units": 15,
+      "explicit_vectors_count": 4,
+      "checksum_summary": {
+        "vectors_with_stated_total": 0,
+        "exact_matches": 0,
+        "non_exact_or_scribal_slip": [],
+        "vectors_with_uncertain_null": []
+      },
+      "matcher_census_compat": {
+        "parsed_documents": 4,
+        "extracted_vectors": 4,
+        "extracted_rolls": 0,
+        "extracted_trees": 0,
+        "schema_errors": 0
+      }
+    },
+    {
+      "visita_id": "lima_don_gonzalo_probanzas_1555_1559",
+      "file": "lima_don_gonzalo_probanzas_1555_1559.json",
+      "title": "Dos Probanzas de Don Gonzalo, Curaca de Lima (1555-1559): Witness Demographic Estimates for the Rímac Valley",
+      "year": "1555-1559",
+      "region": "Central Coast",
+      "valley": "Lima / Rímac / Pachacamac / Surco",
+      "target_okr_valleys": [
+        "Pachacamac",
+        "Huaquerones / Puruchuco / Rímac",
+        "Armatambo / Surco"
+      ],
+      "verification_tier": "pdf_image_visually_verified",
+      "source_file": "data/raw/visitas/probanzas_don_gonzalo_curaca_lima_1555_1559/probanzas_don_gonzalo_curaca_lima_1555_1559.pdf",
+      "source_citation": "Rostworowski, María. 'Dos probanzas de don Gonzalo, curaca de Lima (1555-1559)', Revista Histórica Tomo XXXIII, pp. 105-173 (AGI Lima 204 [1555] & Lima 205 [1559]; visually verified PDF p. 21 = printed p. 125, f. 1r-1v).",
+      "top_level_units": 4,
+      "nested_sub_units": 0,
+      "explicit_vectors_count": 1,
+      "checksum_summary": {
+        "vectors_with_stated_total": 0,
+        "exact_matches": 0,
+        "non_exact_or_scribal_slip": [],
+        "vectors_with_uncertain_null": []
+      },
+      "matcher_census_compat": {
+        "parsed_documents": 1,
+        "extracted_vectors": 1,
+        "extracted_rolls": 0,
+        "extracted_trees": 0,
+        "schema_errors": 0
+      }
+    },
+    {
+      "visita_id": "ilabaya_tacna_tasa_1549_morales_1591",
+      "file": "ilabaya_tacna_tasa_1549_morales_1591.json",
+      "title": "Encomienda de Ilabaya (Arica/Tacna): Complete 19-Item La Gasca Tasa (24 Sept 1549) & Morales Figueroa Census/Tribute (1591)",
+      "year": "1549-1591",
+      "region": "Far South Coast",
+      "valley": "Ilabaya / Locumba / Tacna / Arica / Lluta",
+      "target_okr_valleys": [
+        "Lluta Valley / Arica / Tacna / Tarapacá"
+      ],
+      "verification_tier": "pdf_image_visually_verified",
+      "source_file": "data/raw/visitas/ilabaya_tacna_encomenderos_indios_rh/ilabaya_tacna_encomenderos_indios_rh.pdf",
+      "source_citation": "Cúneo-Vidal, Rómulo (1911). 'Noticia histórica del pueblo de Ilabaya en el departamento de Tacna (Sus encomenderos, su doctrina, sus indios, sus caciques, 1540 a 1826)', Revista Histórica, pp. 147-161 (visually verified PDF pp. 3-8 = printed pp. 149-154; original 24 Sept 1549 cédula in Archivo de Arica).",
+      "top_level_units": 3,
+      "nested_sub_units": 1,
+      "explicit_vectors_count": 3,
+      "checksum_summary": {
+        "vectors_with_stated_total": 0,
+        "exact_matches": 0,
+        "non_exact_or_scribal_slip": [],
+        "vectors_with_uncertain_null": []
+      },
+      "matcher_census_compat": {
+        "parsed_documents": 3,
+        "extracted_vectors": 3,
+        "extracted_rolls": 0,
+        "extracted_trees": 0,
+        "schema_errors": 0
+      }
+    },
+    {
+      "visita_id": "tacna_cacicazgo_caqui_1578_1588",
+      "file": "tacna_cacicazgo_caqui_1578_1588.json",
+      "title": "El Cacicazgo de Tacna (Arica): Visita de Alonso García Ramón (1578) & Testamento de Don Diego Caqui (18 Abril 1588)",
+      "year": "1535-1588",
+      "region": "Far South Coast",
+      "valley": "Tacna / Arica / Lluta / Pachía",
+      "target_okr_valleys": [
+        "Lluta Valley / Arica / Tacna / Tarapacá"
+      ],
+      "verification_tier": "pdf_image_visually_verified",
+      "source_file": "data/raw/visitas/cacicazgo_de_tacna_ayllus_rh/cacicazgo_de_tacna_ayllus_rh.pdf",
+      "source_citation": "Cúneo-Vidal, Rómulo. 'El cacicazgo de Tacna: Sus indios, sus ayllos, sus caciques', Revista Histórica, pp. 309-324 (visually verified PDF pp. 8-9 = printed pp. 316-317).",
+      "top_level_units": 2,
+      "nested_sub_units": 4,
+      "explicit_vectors_count": 2,
+      "checksum_summary": {
+        "vectors_with_stated_total": 0,
+        "exact_matches": 0,
+        "non_exact_or_scribal_slip": [],
+        "vectors_with_uncertain_null": []
+      },
+      "matcher_census_compat": {
+        "parsed_documents": 2,
+        "extracted_vectors": 2,
+        "extracted_rolls": 0,
+        "extracted_trees": 0,
+        "schema_errors": 0
+      }
+    },
+    {
+      "visita_id": "parinacocha_1545_1550_khipu_and_tasa",
+      "file": "parinacocha_1545_1550_khipu_and_tasa.json",
+      "title": "El Quipu de Parinacocha (1545-1549, declarado al Lic. Polo de Ondegardo en 1560) & Tasa de La Gasca (1550)",
+      "year": "1545-1550",
+      "region": "South Sierra",
+      "valley": "Parinacochas / Ayacucho / Chala",
+      "target_okr_valleys": [],
+      "verification_tier": "verbatim_folio_checksum_verified",
+      "source_file": "data/raw/visitas/el_quipu_colonial_2013/el_quipu_colonial_2013_djvu.txt",
+      "source_citation": "Glave, Luis Miguel (2013). 'El quipu que los indios de Parinacocha presentaron al licenciado Polo', in Curatola & de la Puente Luna (eds.), El quipu colonial: Estudios y materiales (Lima: PUCP), pp. 283-306 (Anexo pp. 302-306: AGI Justicia 470 [1559-1563]).",
+      "top_level_units": 2,
+      "nested_sub_units": 1,
+      "explicit_vectors_count": 3,
+      "checksum_summary": {
+        "vectors_with_stated_total": 0,
+        "exact_matches": 0,
+        "non_exact_or_scribal_slip": [],
+        "vectors_with_uncertain_null": []
+      },
+      "matcher_census_compat": {
+        "parsed_documents": 3,
+        "extracted_vectors": 3,
+        "extracted_rolls": 0,
+        "extracted_trees": 0,
+        "schema_errors": 0
+      }
+    },
+    {
+      "visita_id": "angaraes_huamanga_1571_1572_khipus",
+      "file": "angaraes_huamanga_1571_1572_khipus.json",
+      "title": "Encomienda de los Angaraes (Huamanga): Cuentas de Quipucamayos — Entrega Navidad 1571 & Tercera Parte por Quipos (Enero 1572)",
+      "year": "1571-1572",
+      "region": "Central Sierra",
+      "valley": "Angaraes / Huamanga / Huancavelica / Lircay",
+      "target_okr_valleys": [],
+      "verification_tier": "verbatim_folio_checksum_verified",
+      "source_file": "data/raw/visitas/el_quipu_colonial_2013/el_quipu_colonial_2013_djvu.txt",
+      "source_citation": "Medelius, Mónica (2013). 'El descargo en las cuentas de quipucamayos en un pleito entre encomenderos (Huamanga, 1572)', in Curatola & de la Puente Luna (eds.), El quipu colonial (Lima: PUCP), Cuadros 2 & 3 (pp. 253, 257) cross-verified against verbatim Anexo primary folios ff. 194r-201r (pp. 276-282).",
+      "top_level_units": 2,
+      "nested_sub_units": 0,
+      "explicit_vectors_count": 2,
+      "checksum_summary": {
+        "vectors_with_stated_total": 0,
+        "exact_matches": 0,
+        "non_exact_or_scribal_slip": [],
+        "vectors_with_uncertain_null": []
+      },
+      "matcher_census_compat": {
+        "parsed_documents": 2,
+        "extracted_vectors": 2,
+        "extracted_rolls": 0,
+        "extracted_trees": 0,
+        "schema_errors": 0
+      }
+    },
+    {
+      "visita_id": "lucanas_laramatis_1577_1581_khipu_audit",
+      "file": "lucanas_laramatis_1577_1581_khipu_audit.json",
+      "title": "Repartimiento de Lucanas-Laramatis (Ayacucho): Auditoría por Quipus y Piedritas/Maíz (Juicio de Residencia a Juan Manuel de Anaya, 1577-1581)",
+      "year": "1577-1581",
+      "region": "South-Central Sierra",
+      "valley": "Lucanas / Laramati / Hatun Lucana / Puquio / Aucara",
+      "target_okr_valleys": [],
+      "verification_tier": "verbatim_folio_checksum_verified",
+      "source_file": "data/raw/visitas/el_quipu_colonial_2013/el_quipu_colonial_2013_djvu.txt",
+      "source_citation": "Curatola Petrocchi, Marco & José Carlos de la Puente Luna (2013). 'Contar concertando: quipus, piedritas y escritura en los Andes coloniales', in El quipu colonial (Lima: PUCP), Anexos pp. 233-243 (Juicio de Residencia a Juan Manuel de Anaya, Aucara 1581, ff. 1086r-1097v).",
+      "top_level_units": 3,
+      "nested_sub_units": 6,
+      "explicit_vectors_count": 3,
+      "checksum_summary": {
+        "vectors_with_stated_total": 3,
+        "exact_matches": 3,
+        "non_exact_or_scribal_slip": [],
+        "vectors_with_uncertain_null": []
+      },
+      "matcher_census_compat": {
+        "parsed_documents": 3,
+        "extracted_vectors": 3,
+        "extracted_rolls": 0,
+        "extracted_trees": 3,
+        "schema_errors": 0
+      }
+    },
+    {
+      "visita_id": "cuzco_astuya_maize_1606_1626_and_mita_1644",
+      "file": "cuzco_astuya_maize_1606_1626_and_mita_1644_khipus.json",
+      "title": "Cuzco Colonial Khipus: 8-Year Maize Harvest Account of Quipucamayoc Lorenzo Astuya (1606-1626) & 1644 Mita de Plaza / Firewood Deficit Audit",
+      "year": "1606-1644",
+      "region": "South Sierra",
+      "valley": "Cuzco / Quispicanchis / Calca / Valle Sagrado",
+      "target_okr_valleys": [],
+      "verification_tier": "verbatim_folio_checksum_verified",
+      "source_file": "data/raw/visitas/el_quipu_colonial_2013/el_quipu_colonial_2013_djvu.txt",
+      "source_citation": "Amado Gonzales, Donato (2013). 'Los quipucamayos contadores de hacienda y de los mitayos de plaza y de tambos del Cuzco', in Curatola & de la Puente Luna (eds.), El quipu colonial (Lima: PUCP), pp. 307-336 (ARC Cabildo Justicia Ordinaria c.5 leg.2 [1606-1626] ff.16r-19r; ARC Cabildo c.26 leg.4 [1644]).",
+      "top_level_units": 3,
+      "nested_sub_units": 18,
+      "explicit_vectors_count": 5,
+      "checksum_summary": {
+        "vectors_with_stated_total": 5,
+        "exact_matches": 5,
+        "non_exact_or_scribal_slip": [],
+        "vectors_with_uncertain_null": []
+      },
+      "matcher_census_compat": {
+        "parsed_documents": 5,
+        "extracted_vectors": 5,
+        "extracted_rolls": 0,
+        "extracted_trees": 5,
+        "schema_errors": 0
+      }
+    },
+    {
+      "visita_id": "tulpo_yamobamba_1625_1631_khipu_livestock",
+      "file": "tulpo_yamobamba_1625_1631_khipu_livestock.json",
+      "title": "Hacienda Tulpo y Yamobamba (Huamachuco/Cajamarca): 5 Auditorías Ganaderas por Quipucamayos (1625, 1626, 1631 — Cuadros 3 a 7)",
+      "year": "1625-1631",
+      "region": "North Sierra",
+      "valley": "Huamachuco / Santiago de Chuco / Cajabamba / Usquil / Cajamarca",
+      "target_okr_valleys": [],
+      "verification_tier": "ocr_checksum_verified",
+      "source_file": "data/raw/visitas/el_quipu_colonial_2013/el_quipu_colonial_2013_djvu.txt",
+      "source_citation": "Castro de Trelles, Lucila (2013). 'Quipus coloniales para el conteo del ganado: el caso de la hacienda Tulpo del común de los indios de Huamachuco en el siglo XVII', in Curatola & de la Puente Luna (eds.), El quipu colonial (Lima: PUCP), Cuadros 3-7, pp. 370-377 (ARC Leg. 14 [1626] ff. 11r-13v, 66r-67r, 87r-89v; ARC Leg. 19 [1631] ff. 49r-56v). Supplements Cuadro 2 (1611) already in visitas/tulpo_yamobamba_1611_khipu_livestock.json.",
+      "top_level_units": 5,
+      "nested_sub_units": 130,
+      "explicit_vectors_count": 14,
+      "checksum_summary": {
+        "vectors_with_stated_total": 13,
+        "exact_matches": 13,
+        "non_exact_or_scribal_slip": [],
+        "vectors_with_uncertain_null": [
+          "Cuadro6_1631_Yamobamba_cattle_with_uncertain_toros"
+        ]
+      },
+      "matcher_census_compat": {
+        "parsed_documents": 14,
+        "extracted_vectors": 14,
+        "extracted_rolls": 0,
+        "extracted_trees": 13,
+        "schema_errors": 0
+      }
+    },
+    {
+      "visita_id": "romero_1924_sipesipe_1575_toledo_tasa",
+      "file": "romero_1924_sipesipe_1575_toledo_tasa.json",
+      "title": "Libro de la Visita General de Toledo: Tasa Completa del Repartimiento de Talavera de Sipesipe (1575, Audiencia de Charcas)",
+      "year": 1575,
+      "region": "Charcas / Cochabamba",
+      "valley": "Sipesipe / Cochabamba / La Plata",
+      "target_okr_valleys": [],
+      "verification_tier": "pdf_image_visually_verified",
+      "source_file": "data/raw/visitas/romero_1924_libro_visita_toledo_1570_1575/romero_1924_libro_visita_toledo_1570_1575.pdf",
+      "source_citation": "Romero, Carlos Alberto (1924). 'Libro de la visita general del virrey Don Francisco de Toledo, 1570-1575', Revista Histórica Tomo VII, pp. 204-213 (visually verified PDF pp. 94, 95, 97, 98 = printed pp. 205, 206, 208, 209).",
+      "top_level_units": 1,
+      "nested_sub_units": 0,
+      "explicit_vectors_count": 4,
+      "checksum_summary": {
+        "vectors_with_stated_total": 3,
+        "exact_matches": 2,
+        "non_exact_or_scribal_slip": [
+          {
+            "label": "Sipesipe_1575_demography_4_categories",
+            "computed_sum": 3591,
+            "stated_total": 3691,
+            "notes": "Computed sum = 3,591 vs printed 'tres mill y seiscientos y noventa y una' (3,691; +100 scribal slip visually confirmed on p. 205)."
+          }
+        ],
+        "vectors_with_uncertain_null": []
+      },
+      "matcher_census_compat": {
+        "parsed_documents": 4,
+        "extracted_vectors": 4,
+        "extracted_rolls": 0,
+        "extracted_trees": 3,
+        "schema_errors": 0
+      }
+    },
+    {
+      "visita_id": "toledo_1570_1572_encomiendas_and_acoypalpa",
+      "file": "toledo_1570_1572_encomiendas_situaciones_and_acoypalpa.json",
+      "title": "Documentos del Virrey Toledo (1570-1572): Encomiendas y Situaciones de Renta + Pueblo Faltante de Acoypalpa (Visita Cuzco 1571)",
+      "year": "1570-1572",
+      "region": "Peru (Multi-Region)",
+      "valley": "Cuzco / Piura / Arequipa / Huamanga / Jauja / Lima / Chachapoyas / Charcas",
+      "target_okr_valleys": [
+        "Leymebamba / Chachapoyas",
+        "Pachacamac"
+      ],
+      "verification_tier": "pdf_image_visually_verified",
+      "source_file": "data/raw/visitas/toledo_encomiendas_situaciones/toledo_encomiendas_situaciones.pdf",
+      "source_citation": "Romero, Carlos A. (ed.). 'Documentos del Virrey Toledo: Encomiendas y situaciones que su Excelencia ha hecho y proveído (1570-1572) / Visita General de los indios del Cuzco, año de 1571', Revista Histórica, pp. 314-332 (visually verified PDF pp. 2, 12, 15, 19).",
+      "top_level_units": 2,
+      "nested_sub_units": 33,
+      "explicit_vectors_count": 6,
+      "checksum_summary": {
+        "vectors_with_stated_total": 5,
+        "exact_matches": 4,
+        "non_exact_or_scribal_slip": [
+          {
+            "label": "Acoypalpa_1571_encomienda_tributarios_split",
+            "computed_sum": 301,
+            "stated_total": 481,
+            "notes": "Visually verified PDF p. 19 (p. 332): stated total 481 tributarios; 3 named encomiendas sum to 301 (diff 180 unattributed in text)."
+          }
+        ],
+        "vectors_with_uncertain_null": []
+      },
+      "matcher_census_compat": {
+        "parsed_documents": 6,
+        "extracted_vectors": 6,
+        "extracted_rolls": 1,
+        "extracted_trees": 5,
+        "schema_errors": 0
+      }
+    },
+    {
+      "visita_id": "chucuito_1567_lupaqa_khipu_murra",
+      "file": "chucuito_1567_lupaqa_khipu_murra.json",
+      "title": "Reino Lupaqa de Chucuito (1567): Composición Étnica de las 7 Cabeceras según el Último Khipu Incaico (Cuadro I) & Rebaños de Ilave (Cuadro III)",
+      "year": 1567,
+      "region": "Altiplano / Collao",
+      "valley": "Chucuito / Lago Titicaca (Chucuito, Acora, Ilave, Juli, Pomata, Yunguyo, Zepita)",
+      "target_okr_valleys": [],
+      "verification_tier": "overdetermined_2d_checksum_verified",
+      "source_file": "data/raw/visitas/murra_1975_formaciones/murra_1975_formaciones_djvu.txt",
+      "source_citation": "Murra, John V. (1975). Formaciones económicas y políticas del mundo andino (Lima: IEP), Ch. 7 'Un reino aymara en 1567', Cuadro I (p. 195, from Garci Diez de San Miguel [1567] 1964: 64, 'unos hilos de lana con unos nudos en que dijo ser el quipo y cuenta de los indios tributarios que había en tiempo del ynga') & Cuadro III (p. 222, Ilave herds/revenues, Diez 1964: 105-145).",
+      "top_level_units": 7,
+      "nested_sub_units": 12,
+      "explicit_vectors_count": 8,
+      "checksum_summary": {
+        "vectors_with_stated_total": 8,
+        "exact_matches": 8,
+        "non_exact_or_scribal_slip": [],
+        "vectors_with_uncertain_null": []
+      },
+      "matcher_census_compat": {
+        "parsed_documents": 8,
+        "extracted_vectors": 8,
+        "extracted_rolls": 1,
+        "extracted_trees": 8,
+        "schema_errors": 0
+      }
+    }
+  ],
+  "audited_sources_without_numeric_tables_or_unverified": [
+    {
+      "source_id": "yapa_chachapoyas_1617",
+      "source_file": "data/raw/visitas/yapa_chachapoyas_1617/yapa_chachapoyas_1617_djvu.txt",
+      "citation": "Ziemendorff, M., J. H. Rodríguez Villa, S. Ziemendorff & J. Valqui Culqui (2024). 'La revisita al repartimiento de Yapa en 1617', Chungara 56(1): 159-179.",
+      "audit_result": "onomastic_linguistic_only_no_census_counts",
+      "details": "Article explicitly states 'Las tablas solo mencionan cada apellido una sola vez por no tener fines estadísticos.' Gives structural hierarchy of 7 sub-units (Parcialidad Yapa [ayllus Collonta, Santa Ana, Sonche + parcialidad Quipi] and Parcialidad Coloc [parcialidad Casquilón + ayllu Chibón]) without per-ayllu tributary counts. No numbers fabricated."
+    },
+    {
+      "source_id": "tributarios_sechura_1572_rh",
+      "source_file": "data/raw/visitas/tributarios_sechura_1572_rh/tributarios_sechura_1572_rh.pdf",
+      "citation": "Maticorena Estrada, Miguel & José Flores Chávarri (1982). 'Onomástica Sec de los tributarios de la Capullana de Sechura, 1572', Revista Histórica XXXIII: 337-339.",
+      "audit_result": "onomastic_alphabetical_list_only",
+      "details": "3-page preliminary note publishing an alphabetized list of Sec surnames from the 3 Nov 1572 visita by Bernaldino de Loayza (2 parcialidades: Doña Isabel Capullana & La Mañuela under don Hermengildo Sivar; encomendero Gaspar Troche de Buitrago). Does not publish tributary counts by parcialidad."
+    },
+    {
+      "source_id": "murra_1975_cuadro_iv_wanka_khipu",
+      "source_file": "data/raw/visitas/murra_1975_formaciones/murra_1975_formaciones_djvu.txt",
+      "citation": "Murra, John V. (1975). Formaciones económicas y políticas del mundo andino, Ch. 9 'Las etno-categorías de un khipu estatal', Cuadro IV (fold-out, pp. 246-253).",
+      "audit_result": "excluded_unverifiable_foldout_ocr_without_pdf",
+      "details": "Contains the 1558/1561 Hurin Wanka (Jauja) khipu of Felipe Guacra Paucar across 17 episodes x 43 rotated vertical columns. Because only djvu.txt (no PDF page image) is locally downloaded and rotated column headers are garbled in OCR, Cuadro IV was strictly excluded under the zero-hallucination rule (unlike Chucuito Cuadro I, whose 7x7 numbers closed 100% under overdetermined 2D row+column checksums)."
+    },
+    {
+      "source_id": "el_quipu_colonial_2013_salazar_soler_and_durston",
+      "source_file": "data/raw/visitas/el_quipu_colonial_2013/el_quipu_colonial_2013_djvu.txt",
+      "citation": "Salazar-Soler (Potosí mita, pp. 337-348) & Durston & Urioste (Chuschi 1678-1679 Quechua petitions, pp. 379-424).",
+      "audit_result": "narrative_and_qualitative_petitions",
+      "details": "Salazar-Soler is an analytical essay without a multi-unit mita table; Durston & Urioste publish 9 Quechua legal complaints against a parish priest with scattered fee grievances (e.g., 4 pongos, 60 ovejas + 33 corderos + 7 carneros = 100, 120 costales) rather than a structured census or khipu accounting ledger."
+    }
+  ]
+}

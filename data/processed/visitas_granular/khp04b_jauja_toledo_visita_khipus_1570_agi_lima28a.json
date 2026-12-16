@@ -1,0 +1,143 @@
+{
+  "visita_id": "khp04b_jauja_toledo_visita_khipus_1570_agi_lima28a",
+  "title": "Visita del Virrey Toledo al Valle de Jauja (noviembre de 1570): Declaraciones con quipu y cuenta de Don Carlos Limaylla (Luringuanca), Don Carlos Apoalaya (Ananguanca), y Don Diego Chuquillanqui (Sicaya y Lurica)",
+  "year": 1570,
+  "valley_cluster": "Valle de Jauja / Mantaro (Central Highlands — Benchmark Colonial Khipu Transcript)",
+  "repartimiento": "Luringuanca y Ananguanca (Valle de Jauja)",
+  "source_url": "https://rio.upo.es/bitstreams/14f75d5e-8ab3-47e0-9def-5ea0a485c392/download",
+  "source_citation": "Dando cuentas: los quipucamayos en las comunidades indígenas y ante la administración colonial (siglo XVI). Doctoral dissertation, Universidad Pablo de Olavide (Sevilla), 2021, 383 pp. Anexo 2, Cuadros N° 26-29, pp. 209-212 (PDF pp. 224-227, visually verified from PNGs), citing AGI, Lima 28A, 63Q, ff. 2v-5v.",
+  "granularity_type": "verbatim_colonial_khipu_expense_and_descargo_account",
+  "vectors": [
+    {
+      "label": "luringuanca_carlos_limaylla_khipu_lawsuit_expenses_1570",
+      "unit": "pesos_plata_corriente",
+      "values": [
+        {
+          "name": "Item_1A_Atunjauja_Tunsulla_Capitan_Pena",
+          "value": 1543,
+          "notes": "Cuadro N° 26 p.209 (bienes comunidad: ganado, coca, llamas)"
+        },
+        {
+          "name": "Item_1B_Huamanga_provisiones_recoger_indios",
+          "value": 151.25,
+          "notes": "151 pesos y 2 reales (bienes comunidad)"
+        },
+        {
+          "name": "Item_2_lenguas_escribanos_procuradores_lanzas",
+          "value": 1582.875,
+          "notes": "1582 pesos y 7 reales (bienes comunidad: ganado, comida, coca)"
+        },
+        {
+          "name": "Item_3_comunidad_pleito_tasa_y_tierras",
+          "value": 5822.1875,
+          "notes": "5822 pesos y un tomín y medio (bienes de la comunidad)"
+        },
+        {
+          "name": "Item_3_hacienda_propia_cacique",
+          "value": 978,
+          "notes": "978 pesos de la hacienda propia del cacique"
+        },
+        {
+          "name": "Item_4_principales_perpetuidad_y_viaje_Guacrapaucar",
+          "value": 7070,
+          "notes": "7070 pesos corrientes de principales del repartimiento"
+        }
+      ],
+      "stated_total": 17147.3125
+    },
+    {
+      "label": "luringuanca_item2_principales_subcontributions_1570",
+      "unit": "pesos",
+      "values": [
+        {
+          "name": "Tres_parcialidades_bienes_comunidad",
+          "value": 369,
+          "notes": "Cuadro N° 26 p.209 (pleito en Lima)"
+        },
+        {
+          "name": "Francisco_Cangaguacara_bienes_comunidad",
+          "value": 205,
+          "notes": "Cuadro N° 26 p.209"
+        },
+        {
+          "name": "Don_Antonio_principal",
+          "value": 117,
+          "notes": "Cuadro N° 26 p.209"
+        }
+      ],
+      "stated_total": 691
+    },
+    {
+      "label": "luringuanca_item3_community_vs_private_integer_pesos_1570",
+      "unit": "pesos",
+      "values": [
+        {
+          "name": "bienes_comunidad",
+          "value": 5822,
+          "notes": "integer pesos part of 5822 ps 1.5 ts"
+        },
+        {
+          "name": "hacienda_propia_cacique",
+          "value": 978,
+          "notes": "exact integer sum 5822+978=6800"
+        }
+      ],
+      "stated_total": 6800
+    },
+    {
+      "label": "ananguanca_apoalaya_and_sicaya_khipu_expenses_1570",
+      "unit": "pesos_plata",
+      "values": [
+        {
+          "name": "Cristobal_Apoalaya_padre_hacienda_propia",
+          "value": 7000,
+          "notes": "Cuadro N° 27 p.211 (half of 14,000 ps)"
+        },
+        {
+          "name": "Carlos_Apoalaya_hijo_hacienda_propia",
+          "value": 7000,
+          "notes": "Cuadro N° 27 p.211 (total 14,000 ps)"
+        },
+        {
+          "name": "Diego_Chuquillanqui_Sicaya_hacienda_propia_hermanos",
+          "value": 2000,
+          "notes": "Cuadro N° 28 p.211"
+        },
+        {
+          "name": "Diego_Chuquillanqui_Sicaya_bienes_comunidad",
+          "value": 3000,
+          "notes": "Cuadro N° 28 p.211"
+        }
+      ],
+      "stated_total": 19000
+    },
+    {
+      "label": "lurica_diego_chuquillanqui_descargo_goods_1570",
+      "unit": "mixed_khipu_recorded_items",
+      "values": [
+        {
+          "name": "coca_cestos",
+          "value": 36,
+          "notes": "Cuadro N° 29 p.212 (7 partidas)"
+        },
+        {
+          "name": "ropa_cumbi_y_abasca_piezas",
+          "value": 8,
+          "notes": "Cuadro N° 29 p.212 (8 piezas + 1 cojín, 4 partidas)"
+        },
+        {
+          "name": "cojines",
+          "value": 1,
+          "notes": "Cuadro N° 29 p.212"
+        },
+        {
+          "name": "carneros_de_la_tierra",
+          "value": 84,
+          "notes": "Cuadro N° 29 p.212 (1 partida)"
+        }
+      ],
+      "stated_total": null
+    }
+  ],
+  "raw_notes": "Visually verified directly from PDF pages 224-227 (printed pp. 209-212) of Dando cuentas (2021). Quote from AGI Lima 28A, 63Q, f. 5r: 'don Carlos declaró por su quipo y quenta que de los dichos gastos tiene'. Contains ultra-high-entropy non-round numbers (1543, 151, 1582, 369, 205, 117, 5822, 978, 7070, 36, 84)."
+}

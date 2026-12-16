@@ -1,0 +1,249 @@
+{
+  "visita_id": "espinoza_1967_leymebamba_chachapoyas",
+  "title": "Señoríos Étnicos de Chachapoyas: Leymebamba y Cochabamba — Ayllu/Huaranca Structure & Demographic Series (1532-1595)",
+  "year": "1532-1595 (visitas 1572-1574)",
+  "region": "Northeast (Chachapoyas)",
+  "valley": "Leymebamba / Cochabamba / Chachapoyas",
+  "repartimiento": "Leimebamba y Cochabamba (Huno de Leimebamba y Cochabamba)",
+  "source_file": "data/raw/visitas/espinoza_1967_chachapoyas_visitas_1572_1574/espinoza_1967_chachapoyas_visitas_1572_1574.pdf",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5278",
+  "source_citation": "Espinoza Soriano, Waldemar (1967). 'Los señoríos étnicos de Chachapoyas y la alianza hispano-chacha. Visitas, informaciones y memoriales inéditos de 1572-1574', Revista Histórica Tomo XXX, pp. 224-333 (visually verified PDF pp. 14, 15, 56 = printed pp. 237, 238, 279; BNL Ms. A585).",
+  "verification_tier": "pdf_image_visually_verified",
+  "khipu_historical_context": "Explicitly documents Alonso de Alvarado ordering jatuncuraca Guamán (1537) to census every huaranca, pachaca, ayllu, and inhabitant of Chachapoyas on khipus (p. 271-272), and Juan Xauloch serving as quipucamayoc of don Alonso Quinyopa before becoming governor of Cochabamba/Leimebamba (1560-1565, p. 280). Note: the 1572 Padrón de tributarios is cited by Espinoza in footnotes but is NOT printed as an ayllu-level numeric table in this article.",
+  "units": [
+    {
+      "name": "Huaranca de Cochabamba (Cochapampa)",
+      "category": "huaranca",
+      "tributarios": 200,
+      "total_pop": null,
+      "tribute_items": {
+        "tributarios_huayna_capac_c1525": 600,
+        "tributarios_1555": 200,
+        "ayllus_encomienda_1561_count": 6
+      },
+      "pdf_page": 15,
+      "source_page": "pp. 238, 279",
+      "sub_units": [
+        {
+          "name": "Llama",
+          "category": "ayllu",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Chibul",
+          "category": "ayllu",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Chuquibamba",
+          "category": "ayllu",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Timpui",
+          "category": "ayllu",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Ampui",
+          "category": "ayllu",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Tacac",
+          "category": "ayllu",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Encomienda de Leimebamba (división de Juan Pérez de Guevara, c. 1560-1561)",
+      "category": "repartimiento_division",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "ayllus_encomienda_1561_count": 6
+      },
+      "pdf_page": 56,
+      "source_page": "p. 279",
+      "sub_units": [
+        {
+          "name": "Tulipe",
+          "category": "ayllu",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Manco",
+          "category": "ayllu",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Cuélap",
+          "category": "ayllu",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Pausamarca",
+          "category": "ayllu",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Lucanas",
+          "category": "ayllu",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Zuta",
+          "category": "ayllu",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Provincia de Los Chachapuya — Two Inca Hunos & Pachaca Structural Counts",
+      "category": "provincia_structure",
+      "tributarios": 20000,
+      "total_pop": null,
+      "tribute_items": {
+        "huno_leimebamba_cochabamba_ideal": 10000,
+        "huno_cunturmarca_collay_ideal": 10000,
+        "alvarado_1537_chacha_auxiliaries": 4000,
+        "llacta_yaro_almas_1595": 60,
+        "named_ayllus_north_huno_1574": 11,
+        "named_huarancas_chacha_1572": 8,
+        "ayllus_in_llamachiban_pachaca": 6,
+        "ayllus_in_chuillaxa_pachaca": 3,
+        "ayllus_in_pipos": 2
+      },
+      "pdf_page": 14,
+      "source_page": "pp. 237-239, 271",
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "cochabamba_leimebamba_1561_ayllus_total": 12,
+    "north_huno_1574_named_ayllus_list": [
+      "Tulipe",
+      "Manco",
+      "Cuélap",
+      "Pausamarca",
+      "Lucana",
+      "Hutac",
+      "Llamachibán",
+      "Chibul",
+      "Chuquipampa",
+      "Timpui",
+      "Ampui"
+    ],
+    "chachapoyas_8_huarancas_1572": [
+      "Cajamarquilla",
+      "Cunturmarca",
+      "Pampamarca",
+      "Collay",
+      "Pausamarca",
+      "Hutac",
+      "Cochapampa",
+      "Timpuy"
+    ],
+    "arith_verified": true,
+    "caveat": "Espinoza (1967) documents structural ayllu/pachaca/huaranca groupings and aggregate demographic benchmarks, NOT a numerical per-ayllu tributary table."
+  },
+  "vectors": [
+    {
+      "label": "Cochabamba_huaranca_tributarios_trajectory",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Huayna Capac era (pre-1532)",
+          "value": 600
+        },
+        {
+          "name": "Memoria Juan de Alvarado (1555)",
+          "value": 200
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 800,
+      "checksum_exact": null,
+      "notes": "Visually verified from p. 238 (PDF p. 15); 66.7% drop."
+    },
+    {
+      "label": "Chachapoyas_ayllu_groupings_counts",
+      "unit": "ayllus",
+      "values": [
+        {
+          "name": "Encomienda de Cochabamba (1561)",
+          "value": 6
+        },
+        {
+          "name": "Encomienda de Leimebamba (1561)",
+          "value": 6
+        }
+      ],
+      "stated_total": 12,
+      "computed_sum": 12,
+      "checksum_exact": true,
+      "notes": "Visually verified from p. 279 (PDF p. 56): Cochabamba (Llama, Chibul, Chuquibamba, Timpui, Ampui, Tacac) vs Leimebamba (Tulipe, Manco, Cuélap, Pausamarca, Lucanas, Zuta)."
+    },
+    {
+      "label": "Chachapoyas_pachaca_ayllu_composition",
+      "unit": "ayllus",
+      "values": [
+        {
+          "name": "Pachaca de Llamachibán (Tomallaxa)",
+          "value": 6
+        },
+        {
+          "name": "Pachaca de Apo Chuillaxa (Chibul, Llama, Pausamarca)",
+          "value": 3
+        },
+        {
+          "name": "Pueblo de Pipos",
+          "value": 2
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 11,
+      "checksum_exact": null,
+      "notes": "Visually verified from p. 238 (PDF p. 15) and p. 258 (PDF p. 35)."
+    }
+  ],
+  "valley_cluster": "Leymebamba / Cochabamba / Chachapoyas (Northeast (Chachapoyas))",
+  "granularity_type": "regional_cacicazgo_and_ayllu_structure"
+}

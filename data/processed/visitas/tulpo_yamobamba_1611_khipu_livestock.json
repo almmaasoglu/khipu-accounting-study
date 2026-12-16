@@ -1,0 +1,191 @@
+{
+  "visita_id": "tulpo_yamobamba_1611_khipu",
+  "title": "Cuentas de Ganado por Quipocamayos de Tulpo y Yamobamba (9-30 abril 1611, Cajamarca/Huamachuco)",
+  "year": 1611,
+  "region": "North Sierra",
+  "valley": "Huamachuco / Santiago de Chuco / Cajamarca",
+  "repartimiento": "Estancias de Tulpo y Yamobamba (Quipocamayos Agustín Quinomango y Pedro Sacas)",
+  "source_url": "https://archive.org/details/aa.-vv.-el-quipu-colonial.-estudios-y-materiales-2013",
+  "source_citation": "Castro de Trelles, Lucila (2013), 'Quipus coloniales para el conteo del ganado', in Curatola & de la Puente Luna (eds.), El quipu colonial: Estudios y materiales (Lima: PUCP), Cuadro 2, pp. 368-369 (ARC leg. 4, exp. 56 [1611], ff. 8v-13v).",
+  "units": [
+    {
+      "name": "Ganado ovejuno (10 manadas)",
+      "category": "livestock_category",
+      "tributarios": null,
+      "total_pop": 8331,
+      "tribute_items": {
+        "ovejas_de_vientre": 5601,
+        "carneros_padres": 91,
+        "borregos_y_borregas": 2460,
+        "carneros_para_padres": 179
+      },
+      "sub_units": [
+        {
+          "name": "Juan Pircco",
+          "category": "manada_guardian",
+          "tributarios": null,
+          "total_pop": 918,
+          "tribute_items": {
+            "ovejas_madres": 697,
+            "corderas_21dias": 221
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Juan Chuquiyallic",
+          "category": "manada_guardian",
+          "tributarios": null,
+          "total_pop": 1137,
+          "tribute_items": {
+            "ovejas_madres": 609,
+            "carneros_padres": 20,
+            "borregos_1a3m": 508,
+            "printed_subtotal_note": 1197
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pedro Tantamango",
+          "category": "manada_guardian",
+          "tributarios": null,
+          "total_pop": 932,
+          "tribute_items": {
+            "ovejas_madres": 488,
+            "carneros_padres": 12,
+            "borregas_8a9m": 432
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Juan Pillaumango",
+          "category": "manada_guardian",
+          "tributarios": null,
+          "total_pop": 976,
+          "tribute_items": {
+            "ovejas_madres": 509,
+            "carneros_padres": 11,
+            "borregos_8a9m": 456
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Juan Caruachicni",
+          "category": "manada_guardian",
+          "tributarios": null,
+          "total_pop": 678,
+          "tribute_items": {
+            "ovejas_de_vientre": 667,
+            "carneros_padres": 11
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Pedro Llacxacondor",
+          "category": "manada_guardian",
+          "tributarios": null,
+          "total_pop": 880,
+          "tribute_items": {
+            "ovejas_madres": 870,
+            "carneros_padres": 10
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Diego Guamanquillich",
+          "category": "manada_guardian",
+          "tributarios": null,
+          "total_pop": 1093,
+          "tribute_items": {
+            "ovejas_madres": 555,
+            "carneros_padres": 10,
+            "borregos": 528
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Quispi",
+          "category": "manada_guardian",
+          "tributarios": null,
+          "total_pop": 849,
+          "tribute_items": {
+            "ovejas_madres": 839,
+            "carneros_padres": 10
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Martín Pomacondor",
+          "category": "manada_guardian",
+          "tributarios": null,
+          "total_pop": 689,
+          "tribute_items": {
+            "ovejas_madres": 367,
+            "carneros_padres": 7,
+            "borregos_9a10m": 315
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Agustín Godoy",
+          "category": "manada_guardian",
+          "tributarios": null,
+          "total_pop": 179,
+          "tribute_items": {
+            "carneros_para_padres": 179
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Ganado vacuno",
+      "category": "livestock_category",
+      "tributarios": null,
+      "total_pop": 1217,
+      "tribute_items": {
+        "vacas_de_vientre": 353,
+        "padres": 95,
+        "becerros_2m": 718,
+        "del_ano_a_2_anos": 42,
+        "novillos": 9
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Ganado caballar (yeguas y potros)",
+      "category": "livestock_category",
+      "tributarios": null,
+      "total_pop": 412,
+      "tribute_items": {
+        "yeguas_de_vientre": 206,
+        "padres": 9,
+        "potros_con_hierro": 2,
+        "caballos_mansos": 2,
+        "potros_y_potrancas_dominguez": 93,
+        "potros_y_potrancas_ceron": 100
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Caballos mansos de vaquería y Yamobamba",
+      "category": "livestock_category",
+      "tributarios": null,
+      "total_pop": 32,
+      "tribute_items": {
+        "caballos_mansos_vaqueria": 13,
+        "potros_dominguez": 12,
+        "potros_yamobamba": 6,
+        "caballo_pierna_hinchada": 1
+      },
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "ganado_ovejuno": 8331,
+    "ganado_vacuno": 1217,
+    "ganado_caballar_yeguas_potros": 412,
+    "caballos_mansos_y_potros": 32,
+    "all_livestock_sum": 9992,
+    "arith_verified": true
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "visita_id": "arica_lluta_tacna_vazquez_espinosa_1602",
+  "title": "Corregimiento de Arica y sus anejos (Lluta y Arica, Tarapacá y Pica, Ilo, Tacna, Ilabaya) — Vázquez de Espinosa §1863",
+  "year": 1602,
+  "valley_cluster": "Lluta / Arica / Tacna / Azapa / Tarapacá / Ilabaya / Ilo",
+  "repartimiento": "Corregimiento de Arica y sus anejos (5 repartimientos)",
+  "source_url": "https://archive.org/details/compendioydescri00vzb",
+  "source_citation": "Vázquez de Espinosa, Antonio (1948 [c. 1629]). Compendio y descripción de las Indias Occidentales, transcrito del manuscrito original por Charles Upson Clark. Smithsonian Miscellaneous Collections, Vol. 108. Washington: Smithsonian Institution. (Tables §§1832-1864 reflect official c. 1575-1610 Toledo/post-Toledo AGI census registers.) Section §1863, pp. 656-657 (visually verified from Smithsonian 1948 printed scan, PDF p. 677).",
+  "granularity_type": "repartimiento_multi_category_census_and_tribute",
+  "vectors": [
+    {
+      "label": "tributarios_by_repartimiento",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Lluta y Arica",
+          "value": 65,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Tarapacá y Pica",
+          "value": 950,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Hilo (Ilo)",
+          "value": 50,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Tacama (Tacna)",
+          "value": 525,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Hilabaya (Ilabaya)",
+          "value": 166,
+          "notes": "§1863 p.657"
+        }
+      ],
+      "stated_total": 1758
+    },
+    {
+      "label": "viejos_by_repartimiento",
+      "unit": "viejos",
+      "values": [
+        {
+          "name": "Lluta y Arica",
+          "value": 15,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Tarapacá y Pica",
+          "value": 121,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Hilo (Ilo)",
+          "value": 18,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Tacama (Tacna)",
+          "value": 50,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Hilabaya (Ilabaya)",
+          "value": 19,
+          "notes": "§1863 p.657"
+        }
+      ],
+      "stated_total": 223
+    },
+    {
+      "label": "muchachos_by_repartimiento",
+      "unit": "muchachos",
+      "values": [
+        {
+          "name": "Lluta y Arica",
+          "value": 84,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Tarapacá y Pica",
+          "value": 981,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Hilo (Ilo)",
+          "value": 22,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Tacama (Tacna)",
+          "value": 493,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Hilabaya (Ilabaya)",
+          "value": 100,
+          "notes": "§1863 p.657"
+        }
+      ],
+      "stated_total": 1680
+    },
+    {
+      "label": "mujeres_by_repartimiento",
+      "unit": "mujeres",
+      "values": [
+        {
+          "name": "Lluta y Arica",
+          "value": 92,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Tarapacá y Pica",
+          "value": 2035,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Hilo (Ilo)",
+          "value": 109,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Tacama (Tacna)",
+          "value": 979,
+          "notes": "§1863 p.657"
+        },
+        {
+          "name": "Hilabaya (Ilabaya)",
+          "value": 231,
+          "notes": "§1863 p.657"
+        }
+      ],
+      "stated_total": 3446
+    },
+    {
+      "label": "tributo_con_costas_pesos_ensayados",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Lluta y Arica",
+          "value": 358,
+          "notes": "printed '357-4'"
+        },
+        {
+          "name": "Tarapacá y Pica",
+          "value": 4585,
+          "notes": "printed '4,585'"
+        },
+        {
+          "name": "Hilo (Ilo)",
+          "value": 270,
+          "notes": "printed '269-4'"
+        },
+        {
+          "name": "Tacama (Tacna)",
+          "value": 2552,
+          "notes": "printed '2,551-4-4'"
+        },
+        {
+          "name": "Hilabaya (Ilabaya)",
+          "value": 873,
+          "notes": "printed '873-1'"
+        }
+      ],
+      "stated_total": 8636
+    },
+    {
+      "label": "tributo_sin_costas_pesos_ensayados",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Lluta y Arica",
+          "value": 177,
+          "notes": "printed '177-0-4 gr'"
+        },
+        {
+          "name": "Tarapacá y Pica",
+          "value": 3058,
+          "notes": "printed '3,058-3t'"
+        },
+        {
+          "name": "Hilo (Ilo)",
+          "value": 154,
+          "notes": "printed '153-4t'"
+        },
+        {
+          "name": "Tacama (Tacna)",
+          "value": 1624,
+          "notes": "printed '1,624-2-4'"
+        },
+        {
+          "name": "Hilabaya (Ilabaya)",
+          "value": 222,
+          "notes": "printed '221-7-4'"
+        }
+      ],
+      "stated_total": 5235
+    },
+    {
+      "label": "lluta_y_arica_1602_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 65,
+          "notes": "Lluta y Arica row, §1863 p.657"
+        },
+        {
+          "name": "viejos",
+          "value": 15,
+          "notes": "Lluta y Arica row, §1863 p.657"
+        },
+        {
+          "name": "muchachos",
+          "value": 84,
+          "notes": "Lluta y Arica row, §1863 p.657"
+        },
+        {
+          "name": "mujeres",
+          "value": 92,
+          "notes": "Lluta y Arica row, §1863 p.657"
+        }
+      ],
+      "stated_total": 256
+    },
+    {
+      "label": "tarapaca_pica_1602_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 950,
+          "notes": "Tarapacá y Pica row, §1863 p.657"
+        },
+        {
+          "name": "viejos",
+          "value": 121,
+          "notes": "Tarapacá y Pica row, §1863 p.657"
+        },
+        {
+          "name": "muchachos",
+          "value": 981,
+          "notes": "Tarapacá y Pica row, §1863 p.657"
+        },
+        {
+          "name": "mujeres",
+          "value": 2035,
+          "notes": "Tarapacá y Pica row, §1863 p.657"
+        }
+      ],
+      "stated_total": 4087
+    },
+    {
+      "label": "tacna_1602_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 525,
+          "notes": "Tacama (Tacna) row, §1863 p.657"
+        },
+        {
+          "name": "viejos",
+          "value": 50,
+          "notes": "Tacama (Tacna) row, §1863 p.657"
+        },
+        {
+          "name": "muchachos",
+          "value": 493,
+          "notes": "Tacama (Tacna) row, §1863 p.657"
+        },
+        {
+          "name": "mujeres",
+          "value": 979,
+          "notes": "Tacama (Tacna) row, §1863 p.657"
+        }
+      ],
+      "stated_total": 2047
+    },
+    {
+      "label": "ilabaya_1602_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 166,
+          "notes": "Hilabaya row, §1863 p.657"
+        },
+        {
+          "name": "viejos",
+          "value": 19,
+          "notes": "Hilabaya row, §1863 p.657"
+        },
+        {
+          "name": "muchachos",
+          "value": 100,
+          "notes": "Hilabaya row, §1863 p.657"
+        },
+        {
+          "name": "mujeres",
+          "value": 231,
+          "notes": "Hilabaya row, §1863 p.657"
+        }
+      ],
+      "stated_total": 516
+    },
+    {
+      "label": "ilo_1602_4class_demographics",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "tributarios",
+          "value": 50,
+          "notes": "Hilo row, §1863 p.657"
+        },
+        {
+          "name": "viejos",
+          "value": 18,
+          "notes": "Hilo row, §1863 p.657"
+        },
+        {
+          "name": "muchachos",
+          "value": 22,
+          "notes": "Hilo row, §1863 p.657"
+        },
+        {
+          "name": "mujeres",
+          "value": 109,
+          "notes": "Hilo row, §1863 p.657"
+        }
+      ],
+      "stated_total": 199
+    }
+  ],
+  "raw_notes": "Visually verified directly from scanned Smithsonian 1948 p. 657. Arithmetic audit: Viejos=223 EXACT, Muchachos=1680 EXACT, Mujeres=3446 EXACT; Tributarios exact sum=1756 vs printed 1758 (+2 scribal slip). Tribute con costas exact sum = 8,636 ps 5 ts 4 gr (EXACT!); sin costas exact sum = 5,235 ps 1 t 0 gr vs printed 5,235-1-11."
+}

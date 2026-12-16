@@ -1,0 +1,118 @@
+{
+  "visita_id": "collaguas_1591_urinsaya",
+  "title": "Visita de Yanque Collaguas, Parcialidad Urinsaya (1591, Gaspar de Colmenares — Age/Sex Cohorts, Cook 2010 Cuadro 52)",
+  "year": 1591,
+  "region": "South Sierra",
+  "valley": "Colca Valley / Yanque Collaguas",
+  "repartimiento": "Yanque Collaguas (Urinsaya)",
+  "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+  "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620. Lima: Fondo Editorial PUCP (extracted directly from born-digital PDF tables). Cuadro 52, p. 295 (PDF p. 296).",
+  "units": [
+    {
+      "name": "Cohorte 0-9",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 302,
+      "mujeres": 276,
+      "total_pop": 578,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 10-19",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 130,
+      "mujeres": 126,
+      "total_pop": 256,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 20-29",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 293,
+      "mujeres": 219,
+      "total_pop": 512,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 30-39",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 94,
+      "mujeres": 90,
+      "total_pop": 184,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 40-49",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 204,
+      "mujeres": 181,
+      "total_pop": 385,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 50-59",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 76,
+      "mujeres": 106,
+      "total_pop": 182,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 60-69",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 32,
+      "mujeres": 50,
+      "total_pop": 82,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 70-79",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 27,
+      "mujeres": 21,
+      "total_pop": 48,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 80+",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 7,
+      "mujeres": 1,
+      "total_pop": 8,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte No datos de edad",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 1,
+      "mujeres": 2,
+      "total_pop": 3,
+      "tribute_items": {},
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "hombres_row_sum": 1166,
+    "hombres_printed": 1116,
+    "mujeres": 1072,
+    "total_pop_row_sum": 2238
+  }
+}

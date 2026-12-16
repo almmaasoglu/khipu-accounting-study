@@ -1,0 +1,126 @@
+{
+  "visita_id": "capachica_1575_tasa_detailed",
+  "title": "La Tasa Toledana de Capachica (1575): Dual Aymara / Uru Demographics, Tribute & Curaca Hierarchy",
+  "year": 1575,
+  "region": "Altiplano / Collao",
+  "valley": "Capachica / Lake Titicaca / Amantaní",
+  "repartimiento": "Capachica (Paucarcolla / La Paz)",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5359",
+  "source_citation": "Rostworowski, María (ed.), 'La tasa toledana de Capachica de 1575 [Incluye apéndice documental]', Revista Histórica Tomo XXXV, ff. 267r-274v (Visita by Diego de Barrantes Perero).",
+  "units": [
+    {
+      "name": "Aymaraes de Capachica",
+      "category": "ethnic_group",
+      "tributarios": 788,
+      "viejos": 131,
+      "muchachos": 640,
+      "mujeres": 1799,
+      "total_pop": 3358,
+      "tribute_items": {
+        "caciques_exempt": 6,
+        "paying_tributarios": 782,
+        "plata_pesos": 4105.5,
+        "ropa_abasca_piezas": 300,
+        "ropa_abasca_valor_pesos": 750.0,
+        "hechuras_ropa_abasca_piezas": 300,
+        "hechuras_ropa_valor_pesos": 450.0,
+        "chuno_fanegas": 86,
+        "chuno_valor_pesos": 172.0
+      },
+      "sub_units": [
+        {
+          "name": "Curaca principal de Urinsaya Aymara",
+          "category": "curaca_salary",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "salario_pesos": 80
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Curaca principal de Hanansaya Aymara",
+          "category": "curaca_salary",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "salario_pesos": 50
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Segunda persona de Hanansaya Aymara",
+          "category": "curaca_salary",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "salario_pesos": 40
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Curaca de la isla de Amantaní",
+          "category": "curaca_salary",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "salario_pesos": 30
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Segunda persona de Urinsaya Aymara",
+          "category": "curaca_salary",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "salario_pesos": 25
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Segunda persona de Amantaní",
+          "category": "curaca_salary",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "salario_pesos": 15
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Uros de Capachica",
+      "category": "ethnic_group",
+      "tributarios": 515,
+      "viejos": 114,
+      "muchachos": 398,
+      "mujeres": 975,
+      "total_pop": 2002,
+      "tribute_items": {
+        "caciques_exempt": 2,
+        "paying_tributarios": 513,
+        "plata_pesos": 1275.0,
+        "chuno_fanegas": 30,
+        "curaca_salarios_pesos_each": 20
+      },
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "tributarios": 1303,
+    "viejos": 245,
+    "muchachos": 1038,
+    "mujeres": 2774,
+    "total_pop": 5360,
+    "manuscript_stated_total_pop": 5370,
+    "pre_reduccion_pueblos_count": 70,
+    "tribute_items": {
+      "plata_pesos_total": 5380.5,
+      "ropa_abasca_piezas_total": 600,
+      "chuno_fanegas_total": 116
+    },
+    "arith_verified": true
+  }
+}

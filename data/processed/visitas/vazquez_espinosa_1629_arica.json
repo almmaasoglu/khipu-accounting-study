@@ -1,0 +1,111 @@
+{
+  "visita_id": "ve_1629_arica",
+  "title": "Corregimiento de Arica y sus Anejos (Lluta y Arica, Tarapacá y Pica, Ilo, Tacna, Ilabaya — Vázquez de Espinosa §1863)",
+  "year": "c. 1591-1614 (compiled c. 1629)",
+  "region": "Far South Coast",
+  "valley": "Arica / Lluta / Tacna / Tarapacá / Ilo",
+  "repartimiento": "Corregimiento de Arica y sus Anejos (Lluta y Arica, Tarapacá y Pica, Ilo, Tacna, Ilabaya — Vázquez de Espinosa §1863)",
+  "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+  "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1863, PDF p.677)",
+  "units": [
+    {
+      "name": "Lluta y Arica",
+      "category": "repartimiento",
+      "tributarios": 65,
+      "viejos": 15,
+      "muchachos": 84,
+      "mujeres": 92,
+      "total_pop": 256,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 357.5,
+        "tributo_con_costas_raw": "357-4",
+        "tributo_sin_costas_pesos": 177.0417,
+        "tributo_sin_costas_raw": "177-0-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Tarapacá y Pica",
+      "category": "repartimiento",
+      "tributarios": 950,
+      "viejos": 121,
+      "muchachos": 981,
+      "mujeres": 2035,
+      "total_pop": 4087,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 4585.0,
+        "tributo_con_costas_raw": "4,585",
+        "tributo_sin_costas_pesos": 3058.375,
+        "tributo_sin_costas_raw": "3,058-3t"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Hilo (Ilo)",
+      "category": "repartimiento",
+      "tributarios": 50,
+      "viejos": 18,
+      "muchachos": 22,
+      "mujeres": 109,
+      "total_pop": 199,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 269.5,
+        "tributo_con_costas_raw": "269-4",
+        "tributo_sin_costas_pesos": 153.5,
+        "tributo_sin_costas_raw": "153-4t"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Tacama (Tacna)",
+      "category": "repartimiento",
+      "tributarios": 525,
+      "viejos": 50,
+      "muchachos": 493,
+      "mujeres": 979,
+      "total_pop": 2047,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 2551.5417,
+        "tributo_con_costas_raw": "2,551-4-4",
+        "tributo_sin_costas_pesos": 1624.2917,
+        "tributo_sin_costas_raw": "1,624-2-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Hilabaya (Ilabaya)",
+      "category": "repartimiento",
+      "tributarios": 166,
+      "viejos": 19,
+      "muchachos": 100,
+      "mujeres": 231,
+      "total_pop": 516,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 873.125,
+        "tributo_con_costas_raw": "873-1",
+        "tributo_sin_costas_pesos": 221.9167,
+        "tributo_sin_costas_raw": "221-7-4"
+      },
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "repartimientos": 5,
+    "tributarios_row_sum": 1756,
+    "viejos_row_sum": 223,
+    "muchachos_row_sum": 1680,
+    "mujeres_row_sum": 3446,
+    "total_pop_complete_rows_sum": 7105,
+    "printed_totals": {
+      "tributarios": 1758,
+      "viejos": 223,
+      "muchachos": 1680,
+      "mujeres": 3446,
+      "tributo_con_costas": "8,636 ps. 5 t. 4 gr.",
+      "tributo_sin_costas": "5,235 ps. 1 t. 11 gr.",
+      "note": "Row sums: tribs=1756 (printed 1758), viejos=223 (exact), muchachos=1680 (exact), mujeres=3446 (exact)."
+    },
+    "tribute_rate_note": "5 pesos 2 tomines 2 granos ensayados per tributario + 1 real hospital",
+    "verified_from": "vazquez_espinosa_1629.pdf p.677 (Smithsonian 1948 §1863)"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "visita_id": "ve_1629_valle_ica",
+  "title": "Corregimiento del Valle de Ica (Hanan Ica, Lurin Ica, Humay, Nazca, Pisco y Cóndor — Vázquez de Espinosa §1833)",
+  "year": "c. 1591-1614 (compiled c. 1629)",
+  "region": "South Coast",
+  "valley": "Ica / Pisco / Nazca",
+  "repartimiento": "Corregimiento del Valle de Ica (Hanan Ica, Lurin Ica, Humay, Nazca, Pisco y Cóndor — Vázquez de Espinosa §1833)",
+  "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+  "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1833, PDF p.664)",
+  "units": [
+    {
+      "name": "Hananica (Hanan Ica)",
+      "category": "repartimiento",
+      "tributarios": 371,
+      "viejos": 50,
+      "muchachos": 398,
+      "mujeres": 403,
+      "total_pop": 1222,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1723.3021,
+        "tributo_con_costas_raw": "1,723-2t-5",
+        "tributo_sin_costas_pesos": 938.1562,
+        "tributo_sin_costas_raw": "938-1t-3"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Lurinica (Lurin Ica)",
+      "category": "repartimiento",
+      "tributarios": 374,
+      "viejos": 90,
+      "muchachos": 237,
+      "mujeres": 607,
+      "total_pop": 1308,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1761.2396,
+        "tributo_con_costas_raw": "1,761-1t-11",
+        "tributo_sin_costas_pesos": 1086.875,
+        "tributo_sin_costas_raw": "1,086-7"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Vmay (Humay)",
+      "category": "repartimiento",
+      "tributarios": 31,
+      "viejos": 9,
+      "muchachos": 12,
+      "mujeres": 26,
+      "total_pop": 78,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 132.7292,
+        "tributo_con_costas_raw": "132-5-10"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "La Nasca (Nazca)",
+      "category": "repartimiento",
+      "tributarios": 328,
+      "viejos": 48,
+      "muchachos": 163,
+      "mujeres": 384,
+      "total_pop": 923,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1491.3125,
+        "tributo_con_costas_raw": "1,491-2-6",
+        "tributo_sin_costas_pesos": 792.9271,
+        "tributo_sin_costas_raw": "792-7-5"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Pisco y Condor",
+      "category": "repartimiento",
+      "tributarios": 185,
+      "viejos": 51,
+      "muchachos": 114,
+      "mujeres": 341,
+      "total_pop": 691,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 901.875,
+        "tributo_con_costas_raw": "901-7",
+        "tributo_sin_costas_pesos": 556.875,
+        "tributo_sin_costas_raw": "556-7"
+      },
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "repartimientos": 5,
+    "tributarios_row_sum": 1289,
+    "viejos_row_sum": 248,
+    "muchachos_row_sum": 924,
+    "mujeres_row_sum": 1761,
+    "total_pop_complete_rows_sum": 4222,
+    "printed_totals": {
+      "tributarios": 1289,
+      "viejos": 248,
+      "muchachos": 924,
+      "mujeres": 1761,
+      "total_pop": 4222,
+      "tributo_con_costas": "6,010 ps. 3 t. 8 gr.",
+      "tributo_sin_costas": "3,374 ps. 6 t. 8 gr."
+    },
+    "tribute_rate_note": "4 pesos ensayados 7 tomines per tributario + 1 tomín hospital, paid in silver and fruits of the land",
+    "verified_from": "vazquez_espinosa_1629.pdf p.664 (Smithsonian 1948 §1833)"
+  }
+}

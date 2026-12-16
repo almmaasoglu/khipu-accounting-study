@@ -1,0 +1,118 @@
+{
+  "visita_id": "acari_1593_cook_c38",
+  "title": "Visita de Acarí (1593 — Age/Sex Cohort Census, Cook 2010 Cuadro 38)",
+  "year": 1593,
+  "region": "South Coast",
+  "valley": "Acarí Valley",
+  "repartimiento": "Acarí",
+  "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+  "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620. Lima: Fondo Editorial PUCP (extracted directly from born-digital PDF tables). Cuadro 38, p. 226.",
+  "units": [
+    {
+      "name": "Cohorte 0-9",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 156,
+      "mujeres": 132,
+      "total_pop": 288,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 10-19",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 87,
+      "mujeres": 77,
+      "total_pop": 164,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 20-29",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 70,
+      "mujeres": 83,
+      "total_pop": 153,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 30-39",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 77,
+      "mujeres": 116,
+      "total_pop": 193,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 40-49",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 66,
+      "mujeres": 93,
+      "total_pop": 159,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 50-59",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 60,
+      "mujeres": 48,
+      "total_pop": 108,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 60-69",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 9,
+      "mujeres": 9,
+      "total_pop": 18,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 70-79",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 1,
+      "mujeres": 1,
+      "total_pop": 2,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte 80+",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 1,
+      "mujeres": 1,
+      "total_pop": 2,
+      "tribute_items": {},
+      "sub_units": []
+    },
+    {
+      "name": "Cohorte Sin datos",
+      "category": "age_cohort",
+      "tributarios": null,
+      "hombres": 0,
+      "mujeres": 11,
+      "total_pop": 11,
+      "tribute_items": {},
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "hombres": 527,
+    "mujeres": 571,
+    "total_pop": 1098,
+    "arith_verified": true
+  }
+}

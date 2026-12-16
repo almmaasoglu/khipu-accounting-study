@@ -1,0 +1,110 @@
+{
+  "visita_id": "ve_1629_canta",
+  "title": "Corregimiento y Provincia de Canta (Vázquez de Espinosa §1835)",
+  "year": "c. 1591-1614 (compiled c. 1629)",
+  "region": "Central Sierra",
+  "valley": "Canta / Chillón",
+  "repartimiento": "Corregimiento y Provincia de Canta (Vázquez de Espinosa §1835)",
+  "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+  "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1835, PDF p.665)",
+  "units": [
+    {
+      "name": "Guamantanga",
+      "category": "repartimiento",
+      "tributarios": 631,
+      "viejos": 256,
+      "muchachos": 1038,
+      "mujeres": 2311,
+      "total_pop": 4236,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 2223.0,
+        "tributo_con_costas_raw": "2,223",
+        "tributo_sin_costas_pesos": 1399.6042,
+        "tributo_sin_costas_raw": "1,399-4-10"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Canta",
+      "category": "repartimiento",
+      "tributarios": 782,
+      "viejos": 284,
+      "muchachos": 1084,
+      "mujeres": 2785,
+      "total_pop": 4935,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 2826.0,
+        "tributo_con_costas_raw": "2,826",
+        "tributo_sin_costas_pesos": 1359.7917,
+        "tributo_sin_costas_raw": "1,359-6-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Hananpuchas (Hananpiscas)",
+      "category": "repartimiento",
+      "tributarios": 425,
+      "viejos": 150,
+      "muchachos": 711,
+      "mujeres": 1311,
+      "total_pop": 2597,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 2522.9167,
+        "tributo_con_costas_raw": "2,522-7-4",
+        "tributo_sin_costas_pesos": 1017.9167,
+        "tributo_sin_costas_raw": "1,017-7-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Huronpichas (Hurinpiscas)",
+      "category": "repartimiento",
+      "tributarios": 244,
+      "viejos": 108,
+      "muchachos": 337,
+      "mujeres": 769,
+      "total_pop": 1458,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 831.125,
+        "tributo_con_costas_raw": "831-1",
+        "tributo_sin_costas_pesos": 435.125,
+        "tributo_sin_costas_raw": "435-1"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Atabillos",
+      "category": "repartimiento",
+      "tributarios": 353,
+      "viejos": 151,
+      "muchachos": 580,
+      "mujeres": 1188,
+      "total_pop": 2272,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1225.0,
+        "tributo_con_costas_raw": "1,225",
+        "tributo_sin_costas_pesos": 619.5,
+        "tributo_sin_costas_raw": "619-4"
+      },
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "repartimientos": 5,
+    "tributarios_row_sum": 2435,
+    "viejos_row_sum": 949,
+    "muchachos_row_sum": 3750,
+    "mujeres_row_sum": 8364,
+    "total_pop_complete_rows_sum": 15498,
+    "printed_totals": {
+      "tributarios": 2435,
+      "viejos": 969,
+      "muchachos": 3750,
+      "mujeres": 8364,
+      "tributo_con_costas": "9,628 ps. 4 t.",
+      "tributo_sin_costas": "4,831 ps. 7 t. 2 gr."
+    },
+    "tribute_rate_note": "8 doctrineros (4 clérigos, 4 Mercedarios)",
+    "verified_from": "vazquez_espinosa_1629.pdf p.665 (Smithsonian 1948 §1835)"
+  }
+}

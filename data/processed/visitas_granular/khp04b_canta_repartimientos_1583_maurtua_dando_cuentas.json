@@ -1,0 +1,77 @@
+{
+  "visita_id": "khp04b_canta_repartimientos_1583_maurtua_dando_cuentas",
+  "title": "Corregimiento de Canta (5 repartimientos: Canta, Hananpiscas, Huamantanga, Atavillos, Hurinpiscas) — 1583 Tributarios vs Total Population",
+  "year": 1583,
+  "valley_cluster": "Lima / Canta / Chillón (Central Coast Hinterland)",
+  "repartimiento": "Corregimiento de Canta (5 repartimientos)",
+  "source_url": "https://rio.upo.es/bitstreams/14f75d5e-8ab3-47e0-9def-5ea0a485c392/download",
+  "source_citation": "Dando cuentas: los quipucamayos en las comunidades indígenas y ante la administración colonial (siglo XVI). Doctoral dissertation, Universidad Pablo de Olavide (Sevilla), 2021, 383 pp. p. 292 fn. 602 (PDF p. 307), citing Maúrtua (1906 [Miranda 1583]), Tomo I, pp. 237-238.",
+  "granularity_type": "repartimiento_demographics",
+  "vectors": [
+    {
+      "label": "canta_5_repartimientos_1583_tributarios",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Canta",
+          "value": 1137,
+          "notes": "fn. 602 p.292"
+        },
+        {
+          "name": "Hananpiscas",
+          "value": 469,
+          "notes": "fn. 602 p.292"
+        },
+        {
+          "name": "Huamantanga",
+          "value": 334,
+          "notes": "fn. 602 p.292"
+        },
+        {
+          "name": "Atavillos",
+          "value": 382,
+          "notes": "fn. 602 p.292"
+        },
+        {
+          "name": "Hurinpiscas",
+          "value": 382,
+          "notes": "fn. 602 p.292"
+        }
+      ],
+      "stated_total": 2704
+    },
+    {
+      "label": "canta_5_repartimientos_1583_total_population",
+      "unit": "persons",
+      "values": [
+        {
+          "name": "Canta",
+          "value": 6581,
+          "notes": "fn. 602 p.292"
+        },
+        {
+          "name": "Hananpiscas",
+          "value": 2421,
+          "notes": "fn. 602 p.292"
+        },
+        {
+          "name": "Huamantanga",
+          "value": 4002,
+          "notes": "fn. 602 p.292"
+        },
+        {
+          "name": "Atavillos",
+          "value": 2152,
+          "notes": "fn. 602 p.292"
+        },
+        {
+          "name": "Hurinpiscas",
+          "value": 1129,
+          "notes": "fn. 602 p.292"
+        }
+      ],
+      "stated_total": 16285
+    }
+  ],
+  "raw_notes": "Directly complements the 1592 Huamantanga khipus (AGI Justicia 481), 1593 Hananpiscas/Llaguaces khipus (AGN JR 12/33), and 1602 Vázquez de Espinosa §1835 Canta 4-class census."
+}

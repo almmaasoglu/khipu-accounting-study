@@ -1,0 +1,228 @@
+{
+  "visita_id": "ve_1629_camana_majes",
+  "title": "Corregimiento de Camaná y Majes (incl. Acarí, Caravelí, Atiquipa, Mitimas de la Nazca — Vázquez de Espinosa §1862)",
+  "year": "c. 1591-1614 (compiled c. 1629)",
+  "region": "South Coast",
+  "valley": "Camaná / Majes / Acarí / Ocoña / Caravelí",
+  "repartimiento": "Corregimiento de Camaná y Majes (incl. Acarí, Caravelí, Atiquipa, Mitimas de la Nazca — Vázquez de Espinosa §1862)",
+  "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+  "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1862, PDF p.676)",
+  "units": [
+    {
+      "name": "Mages Cosus",
+      "category": "repartimiento",
+      "tributarios": 59,
+      "viejos": 13,
+      "muchachos": 30,
+      "mujeres": 110,
+      "total_pop": 212,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 265.7812,
+        "tributo_con_costas_raw": "265-6-3",
+        "tributo_sin_costas_pesos": 128.1458,
+        "tributo_sin_costas_raw": "128-1-2"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Mages Vraca",
+      "category": "repartimiento",
+      "tributarios": 32,
+      "viejos": 6,
+      "muchachos": 21,
+      "mujeres": 53,
+      "total_pop": 112,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 163.1354,
+        "tributo_con_costas_raw": "163-1-1"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Hacarí (Acarí)",
+      "category": "repartimiento",
+      "tributarios": 240,
+      "viejos": 47,
+      "muchachos": 104,
+      "mujeres": 247,
+      "total_pop": 638,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1180.0,
+        "tributo_con_costas_raw": "1,180",
+        "tributo_sin_costas_pesos": 501.2188,
+        "tributo_sin_costas_raw": "501-1-9"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Delatorre Camaná",
+      "category": "repartimiento",
+      "tributarios": 20,
+      "viejos": 3,
+      "muchachos": 8,
+      "mujeres": 20,
+      "total_pop": 51,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 40.0,
+        "tributo_con_costas_raw": "40",
+        "tributo_sin_costas_pesos": 17.25,
+        "tributo_sin_costas_raw": "17-2"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Pampanico",
+      "category": "repartimiento",
+      "tributarios": 21,
+      "viejos": 4,
+      "muchachos": 9,
+      "mujeres": 33,
+      "total_pop": 67,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 95.0,
+        "tributo_con_costas_raw": "95",
+        "tributo_sin_costas_pesos": 60.0,
+        "tributo_sin_costas_raw": "60"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Quilca",
+      "category": "repartimiento",
+      "tributarios": 26,
+      "viejos": 24,
+      "muchachos": 10,
+      "mujeres": 23,
+      "total_pop": 83,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 131.0,
+        "tributo_con_costas_raw": "131"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Ocoña del Rey",
+      "category": "repartimiento",
+      "tributarios": 10,
+      "viejos": 4,
+      "muchachos": 2,
+      "mujeres": 6,
+      "total_pop": 22,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 60.0,
+        "tributo_con_costas_raw": "60"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Ocoña de Pacheco",
+      "category": "repartimiento",
+      "tributarios": 14,
+      "viejos": 7,
+      "muchachos": 25,
+      "mujeres": 10,
+      "total_pop": 56,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 78.0,
+        "tributo_con_costas_raw": "78"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Caraueliatico (Caravelí y Atico)",
+      "category": "repartimiento",
+      "tributarios": 181,
+      "viejos": 61,
+      "muchachos": 189,
+      "mujeres": 531,
+      "total_pop": 962,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1086.0,
+        "tributo_con_costas_raw": "1,086",
+        "tributo_sin_costas_pesos": 462.125,
+        "tributo_sin_costas_raw": "462-1"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Atiquipa",
+      "category": "repartimiento",
+      "tributarios": 46,
+      "viejos": 16,
+      "muchachos": 32,
+      "mujeres": 102,
+      "total_pop": 196,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 220.0,
+        "tributo_con_costas_raw": "220",
+        "tributo_sin_costas_pesos": 58.125,
+        "tributo_sin_costas_raw": "58-1"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chaparra",
+      "category": "repartimiento",
+      "tributarios": 58,
+      "viejos": 11,
+      "muchachos": 35,
+      "mujeres": 87,
+      "total_pop": 191,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 296.0833,
+        "tributo_con_costas_raw": "296-8",
+        "tributo_sin_costas_pesos": 80.4583,
+        "tributo_sin_costas_raw": "80-3-8"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Molleguaca",
+      "category": "repartimiento",
+      "tributarios": 28,
+      "viejos": 3,
+      "muchachos": 26,
+      "mujeres": 63,
+      "total_pop": 120,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 132.1875,
+        "tributo_con_costas_raw": "132-1-6"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Mitimas de la Nasca",
+      "category": "repartimiento",
+      "tributarios": 58,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": null,
+      "total_pop": null,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 264.5,
+        "tributo_con_costas_raw": "264-4",
+        "tributo_sin_costas_pesos": 198.5,
+        "tributo_sin_costas_raw": "198-4"
+      },
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "repartimientos": 13,
+    "tributarios_row_sum": 793,
+    "viejos_row_sum": 199,
+    "muchachos_row_sum": 491,
+    "mujeres_row_sum": 1285,
+    "total_pop_complete_rows_sum": 2710,
+    "printed_totals": {
+      "tributarios": 777,
+      "viejos": 199,
+      "muchachos": 491,
+      "mujeres": 1285,
+      "tributo_con_costas": "4,013 ps. 6 t.",
+      "tributo_sin_costas": "1,485 ps. 6 t. 7 gr."
+    },
+    "tribute_rate_note": "6 doctrinas (5 clérigos, 1 Dominico)",
+    "verified_from": "vazquez_espinosa_1629.pdf p.676 (Smithsonian 1948 §1862)"
+  }
+}

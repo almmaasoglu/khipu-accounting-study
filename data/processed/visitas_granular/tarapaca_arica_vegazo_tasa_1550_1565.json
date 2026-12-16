@@ -1,0 +1,137 @@
+{
+  "visita_id": "tarapaca_arica_vegazo_tasa_1550_1565",
+  "title": "Tasa de La Gasca (1550) y Cargo de 1565 de Tarapacá — Encomienda de Lucas Martínez Vegazo y Jerónimo de Villegas (Arica/Lluta/Ilo/Tarapacá)",
+  "year": 1550,
+  "valley_cluster": "Lluta / Arica / Tacna / Tarapacá / Ilo",
+  "repartimiento": "Tarapacá (Encomienda de Jerónimo de Villegas 1548-1556 / Lucas Martínez Vegazo 1540-1565)",
+  "source_url": "https://scielo.conicyt.cl/pdf/eatacam/n61/0718-1043-eatacam-00302.pdf",
+  "source_citation": "Urbina, Simón, Mauricio Uribe, Carolina Agüero & Colleen Zori (2019). 'De provincia inca a repartimiento: Tarapacá en los siglos XV y XVI (Andes Centro Sur)'. Estudios Atacameños 61, Tabla 3, pp. 231-232 (citing AGN, Derecho Indígena y Encomiendas, L2, C15, ff. 265r-269, 416r-419r; Trelles Aréstegui 1991, pp. 194-195).",
+  "granularity_type": "itemized_tribute_and_cargo_comparison",
+  "vectors": [
+    {
+      "label": "tasa_la_gasca_1550_tarapaca_17_items",
+      "unit": "mixed_colonial_tribute_units",
+      "values": [
+        {
+          "name": "ropa_lana_piezas",
+          "value": 75,
+          "notes": "Altiplano; General/Mayor"
+        },
+        {
+          "name": "ropa_algodon_piezas",
+          "value": 75,
+          "notes": "0-1200 msnm; General/Mayor"
+        },
+        {
+          "name": "maiz_fanegas",
+          "value": 800,
+          "notes": "General/Mayor"
+        },
+        {
+          "name": "trigo_fanegas",
+          "value": 12,
+          "notes": "General/Mayor"
+        },
+        {
+          "name": "aves_domesticas_unidades",
+          "value": 240,
+          "notes": "General/Menor"
+        },
+        {
+          "name": "huevos_unidades",
+          "value": 1300,
+          "notes": "General/Menor"
+        },
+        {
+          "name": "puercos_unidades",
+          "value": 20,
+          "notes": "General/Menor"
+        },
+        {
+          "name": "carneros_llamas_unidades",
+          "value": 80,
+          "notes": "Particular/Menor"
+        },
+        {
+          "name": "ovejas_alpacas_unidades",
+          "value": 80,
+          "notes": "Particular/Menor"
+        },
+        {
+          "name": "cueros_unidades",
+          "value": 15,
+          "notes": "Particular/Menor"
+        },
+        {
+          "name": "cantaros_unidades",
+          "value": 100,
+          "notes": "Exclusivo/Mayor (~11 cantaros per 100 tributarios -> ~900 tributarios)"
+        },
+        {
+          "name": "pescado_fresco_arreldes",
+          "value": 340,
+          "notes": "Costa; Particular/Mayor"
+        },
+        {
+          "name": "sebo_arrobas",
+          "value": 40,
+          "notes": "Costa; Particular/Menor"
+        },
+        {
+          "name": "sal_fanegas",
+          "value": 40,
+          "notes": "Pampa del Tamarugal; Particular/Menor"
+        },
+        {
+          "name": "aceite_de_lobo_cantaros",
+          "value": 15,
+          "notes": "Costa; Particular/Menor"
+        },
+        {
+          "name": "indios_servicio",
+          "value": 20,
+          "notes": "Servicio personal"
+        },
+        {
+          "name": "indios_guarda_ganado",
+          "value": 10,
+          "notes": "Servicio personal"
+        }
+      ],
+      "stated_total": null
+    },
+    {
+      "label": "cargo_1565_tarapaca_delivered_items",
+      "unit": "mixed_colonial_tribute_units",
+      "values": [
+        {
+          "name": "ropa_lana_y_algodon_piezas",
+          "value": 155,
+          "notes": "combined ropa cargo in 1565 vs 150 (75+75) in 1550"
+        },
+        {
+          "name": "maiz_fanegas",
+          "value": 482.5,
+          "notes": "482,5 fanegas in 1565"
+        },
+        {
+          "name": "trigo_fanegas",
+          "value": 1,
+          "notes": "1 fanega in 1565"
+        },
+        {
+          "name": "aves_domesticas_unidades",
+          "value": 240,
+          "notes": "240 aves in 1565"
+        },
+        {
+          "name": "camelidos_carneros_y_ovejas",
+          "value": 173,
+          "notes": "combined camelids in 1565 vs 160 (80+80) in 1550"
+        }
+      ],
+      "stated_total": null
+    }
+  ],
+  "raw_notes": "Part of the broader Lucas Martínez Vegazo encomienda (Tarapacá, Pica, Loa, Lluta, Arica, Ilo, Carumas; ~1,637 tributarios in 1540, ~900 in Tarapacá in 1550). Extracted verbatim from Estudios Atacameños 61 (2019), Tabla 3, pp. 231-232."
+}

@@ -1,0 +1,280 @@
+{
+  "visita_id": "cuzco_parishes_1572_toledo",
+  "title": "Parroquias Indígenas de la Ciudad del Cuzco en la Visita General de Toledo (1572, Cook 2010 Cuadro 49)",
+  "year": 1572,
+  "region": "South Sierra",
+  "valley": "Cuzco (Urban Parishes)",
+  "repartimiento": "8 Parroquias de la Ciudad del Cuzco",
+  "source_url": "https://archive.org/details/cook-noble-david.-la-catastrofe-demografica-andina-2010",
+  "source_citation": "Cook, Noble David (2010). La catástrofe demográfica andina: Perú 1520-1620. Lima: Fondo Editorial PUCP (extracted directly from born-digital PDF tables). Cuadro 49, p. 278 (PDF p. 279).",
+  "units": [
+    {
+      "name": "Nuestra Señora de Belén",
+      "category": "parroquia",
+      "tributarios": 395,
+      "total_pop": null,
+      "tribute_items": {
+        "plata_pesos": 1275
+      },
+      "sub_units": [
+        {
+          "name": "Cuzqueños",
+          "category": "tributary_category",
+          "tributarios": 225,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 765
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Yanaconas",
+          "category": "tributary_category",
+          "tributarios": 170,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 510
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Santiago",
+      "category": "parroquia",
+      "tributarios": 319,
+      "total_pop": null,
+      "tribute_items": {
+        "plata_pesos": 957
+      },
+      "sub_units": [
+        {
+          "name": "Cuzqueños",
+          "category": "tributary_category",
+          "tributarios": 244,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 732
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Yanaconas",
+          "category": "tributary_category",
+          "tributarios": 75,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 225
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "category": "parroquia",
+      "tributarios": 485,
+      "total_pop": null,
+      "tribute_items": {
+        "plata_pesos": 1455
+      },
+      "sub_units": [
+        {
+          "name": "Cuzqueños (Hanan y Hurin)",
+          "category": "tributary_category",
+          "tributarios": 180,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 540
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Yanaconas",
+          "category": "tributary_category",
+          "tributarios": 305,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 915
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "Santa Ana",
+      "category": "parroquia",
+      "tributarios": 523,
+      "total_pop": null,
+      "tribute_items": {
+        "plata_pesos": 774
+      },
+      "sub_units": [
+        {
+          "name": "Cuzqueños (Chachapoyas y Cañaris)",
+          "category": "tributary_category",
+          "tributarios": 200,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 600
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Yanaconas",
+          "category": "tributary_category",
+          "tributarios": 58,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 174
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Cañaris y Chachapoyas (exentos)",
+          "category": "tributary_category",
+          "tributarios": 265,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 0
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "San Cristóbal",
+      "category": "parroquia",
+      "tributarios": 441,
+      "total_pop": null,
+      "tribute_items": {
+        "plata_pesos": 1323
+      },
+      "sub_units": [
+        {
+          "name": "Cuzqueños",
+          "category": "tributary_category",
+          "tributarios": 225,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 675
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Yanaconas",
+          "category": "tributary_category",
+          "tributarios": 216,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 648
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "San Blas",
+      "category": "parroquia",
+      "tributarios": 564,
+      "total_pop": null,
+      "tribute_items": {
+        "plata_pesos": 1692
+      },
+      "sub_units": [
+        {
+          "name": "Cuzqueños",
+          "category": "tributary_category",
+          "tributarios": 304,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 912
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Yanaconas",
+          "category": "tributary_category",
+          "tributarios": 260,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 780
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "San Sebastián",
+      "category": "parroquia",
+      "tributarios": 162,
+      "total_pop": null,
+      "tribute_items": {
+        "plata_pesos": 486
+      },
+      "sub_units": [
+        {
+          "name": "Cuzqueños",
+          "category": "tributary_category",
+          "tributarios": 46,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 138
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Yanaconas",
+          "category": "tributary_category",
+          "tributarios": 116,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 348
+          },
+          "sub_units": []
+        }
+      ]
+    },
+    {
+      "name": "San Gerónimo",
+      "category": "parroquia",
+      "tributarios": 244,
+      "total_pop": null,
+      "tribute_items": {
+        "plata_pesos": 732
+      },
+      "sub_units": [
+        {
+          "name": "Cuzqueños",
+          "category": "tributary_category",
+          "tributarios": 40,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 120
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Yanaconas",
+          "category": "tributary_category",
+          "tributarios": 204,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 612
+          },
+          "sub_units": []
+        }
+      ]
+    }
+  ],
+  "grand_totals": {
+    "parroquias": 8,
+    "tributarios_all_incl_exempt": 3133,
+    "tributarios_paying": 2868,
+    "printed_total_tributarios_cook": 2892,
+    "tribute_items": {
+      "plata_pesos": 8694
+    },
+    "arith_verified": true
+  }
+}

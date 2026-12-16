@@ -1,0 +1,146 @@
+{
+  "visita_id": "khp04b_hananpiscas_llaguaces_canta_khipu_1593_agn_jr12",
+  "title": "Cuentas de los quipucamayos sobre el ganado y rebajas de tributo de Hananpiscas y Llaguaces de Bombón (Canta / Lima, enero-febrero de 1593) — Juicio de Residencia de Alonso de Armenta",
+  "year": 1593,
+  "valley_cluster": "Lima / Canta / Hananpiscas (Central Coast Hinterland)",
+  "repartimiento": "Hananpiscas (Santa Lucía de Pacaraos) y Llaguaces (San Juan de Huaylla, San Pedro de Pari, San Agustín de Guaylla)",
+  "source_url": "https://rio.upo.es/bitstreams/14f75d5e-8ab3-47e0-9def-5ea0a485c392/download",
+  "source_citation": "Dando cuentas: los quipucamayos en las comunidades indígenas y ante la administración colonial (siglo XVI). Doctoral dissertation, Universidad Pablo de Olavide (Sevilla), 2021, 383 pp. Cuadro N° 45 & text pp. 301-304 (PDF pp. 316-319, visually verified from PNGs), citing AGN, Juicio de Residencia, Leg. 11-12, Cuad. 33, ff. 9r, 18r, 344v, 348r, 362r-362v, 369r, 377r-390v.",
+  "granularity_type": "verbatim_colonial_khipu_livestock_and_tribute_account",
+  "vectors": [
+    {
+      "label": "llaguaces_carneros_de_castilla_by_pueblo_1593_khipu",
+      "unit": "carneros_de_castilla",
+      "values": [
+        {
+          "name": "San Pedro de Pari",
+          "value": 80,
+          "notes": "Cuadro N° 45, p.303 (quipucamayo Don Cristóbal Poma)"
+        },
+        {
+          "name": "San Juan de Huaylla",
+          "value": 32,
+          "notes": "Cuadro N° 45, p.303"
+        },
+        {
+          "name": "San Agustín de Guaylla",
+          "value": 40,
+          "notes": "Cuadro N° 45, p.303"
+        }
+      ],
+      "stated_total": 152
+    },
+    {
+      "label": "hananpiscas_llaguaces_community_herds_1593_khipu",
+      "unit": "cabezas_de_ganado",
+      "values": [
+        {
+          "name": "Hananpiscas_total_ganado_castilla_y_tierra",
+          "value": 13552,
+          "notes": "Cuadro N° 45 p.303 & text p.302 ('13,552 cabezas chicas y grandes')"
+        },
+        {
+          "name": "Llaguaces_3_pueblos_ovejas_castilla_vientre",
+          "value": 2418,
+          "notes": "Cuadro N° 45 p.303 (San Juan de Huaylla, San Pedro de Pari, San Agustín de Guaylla)"
+        },
+        {
+          "name": "Llaguaces_bombon_total_cabezas_chicas_y_grandes",
+          "value": 2318,
+          "notes": "Text p.302 (AGN JR Leg.12 Cuad.33 f.377r)"
+        },
+        {
+          "name": "ovejas_castilla_vientre_de_un_ano",
+          "value": 140,
+          "notes": "Cuadro N° 45 p.303 ('140, ahora de un año')"
+        },
+        {
+          "name": "corderos_de_un_ano",
+          "value": 130,
+          "notes": "Cuadro N° 45 p.303 ('130 corderos de un año')"
+        }
+      ],
+      "stated_total": null
+    },
+    {
+      "label": "armenta_disputed_livestock_sales_and_barter_1591_1593_khipu",
+      "unit": "cabezas_de_ganado",
+      "values": [
+        {
+          "name": "Canta_carneros_castilla_vendidos_por_Armenta",
+          "value": 205,
+          "notes": "p.300 (PDF p.315)"
+        },
+        {
+          "name": "Canta_carneros_entregados_a_cacique_Don_Cristobal",
+          "value": 50,
+          "notes": "p.300 (PDF p.315)"
+        },
+        {
+          "name": "Hananpiscas_carneros_apropiados_1591",
+          "value": 190,
+          "notes": "p.301 (AGN JR Leg.11 Cuad.33 f.18r; Governor Don Tomás Poma & quipucamayos)"
+        },
+        {
+          "name": "Bombon_pacos_traidos_por_Armenta_1592",
+          "value": 238,
+          "notes": "p.301 (AGN JR Leg.11 Cuad.33 f.9r)"
+        },
+        {
+          "name": "Llaguaces_pacos_tierra_comprados_a_Armenta",
+          "value": 112,
+          "notes": "Cuadro N° 45 p.303 (f.362v)"
+        },
+        {
+          "name": "Hananpiscas_carneros_vendidos_por_Armenta",
+          "value": 200,
+          "notes": "Cuadro N° 45 p.303 (f.377v)"
+        },
+        {
+          "name": "Llaguaces_carneros_vendidos_por_Armenta",
+          "value": 204,
+          "notes": "Cuadro N° 45 p.303 (at 7.5 reales each, f.377v)"
+        },
+        {
+          "name": "Hananpiscas_carneros_para_quinto",
+          "value": 160,
+          "notes": "Cuadro N° 45 p.303"
+        },
+        {
+          "name": "Llaguaces_carneros_para_quinto",
+          "value": 150,
+          "notes": "Cuadro N° 45 p.303"
+        }
+      ],
+      "stated_total": null
+    },
+    {
+      "label": "hananpiscas_tribute_rebate_and_caja_1591_1593_khipu",
+      "unit": "mixed_pesos_and_ropa",
+      "values": [
+        {
+          "name": "rebaja_navidad_1591_pesos_corrientes",
+          "value": 127,
+          "notes": "p.302 (AGN JR Leg.12 Cuad.33 ff.344v, 369r)"
+        },
+        {
+          "name": "rebaja_san_juan_1592_pesos_corrientes",
+          "value": 127,
+          "notes": "p.302 ('dos rebajas de cantidad cada rebaja de 127 pesos corrientes')"
+        },
+        {
+          "name": "rebaja_ropa_piezas",
+          "value": 10.5,
+          "notes": "p.302 ('10 piezas y media de ropa')"
+        },
+        {
+          "name": "caja_comunidad_patacones_tomados_por_Armenta",
+          "value": 95,
+          "notes": "p.302 (ff.344v, 361v, 379v-380v; quipucamayos Carlos Ticsi & Francisco Michui)"
+        }
+      ],
+      "stated_total": null
+    }
+  ],
+  "raw_notes": "Visually verified directly from PDF pages 316-318 (printed pp. 301-303) of Dando cuentas (2021). High-entropy exact khipu readings (13552, 2418, 2318, 238, 205, 204, 190, 140, 130, 127, 112, 95, 80, 40, 32) recorded by named khipucamayos of Canta/Hananpiscas (Don Cristóbal Poma, Don Carlos Ticsi Chagua, Don Francisco Michui, Don Juan Vilca) in Lima Province."
+}

@@ -1,0 +1,617 @@
+{
+  "visita_id": "toledo_1575_guamanga",
+  "title": "Tasa de la Visita General de Francisco de Toledo (1570-1575): Provincia de Guamanga",
+  "year": 1575,
+  "region": "Central-South Sierra",
+  "valley": "Guamanga / Jauja / Lucanas / Soras / Angaraes / Chocorvos / Vilcas",
+  "repartimiento": "Distrito de la Ciudad de Guamanga (33 repartimientos)",
+  "source_url": "https://archive.org/details/cook-noble-david-ed.-tasa-de-la-visita-general-de-francisco-de-toledo-1975_202011",
+  "source_citation": "Cook, Noble David (ed.) (1975). Tasa de la Visita General de Francisco de Toledo (1570-1575), con estudios de Alejandro Málaga Medina y Thérèse Bouysse-Cassagne. Lima: Universidad Nacional Mayor de San Marcos.",
+  "units": [
+    {
+      "name": "HURÍNGUANCA EN LA PROVINCIA DE XAUXA",
+      "category": "repartimiento",
+      "tributarios": 3374,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": null,
+      "total_pop": null,
+      "tribute_items": {
+        "ropa_abasca_piezas": 828,
+        "trigo_fanegas": 2001,
+        "aves": 2482,
+        "caciques_exempt": 20
+      },
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L42044-L42351"
+    },
+    {
+      "name": "MAS INDIOS DEL DICHO REPARTIMIENTO",
+      "category": "repartimiento",
+      "tributarios": 44,
+      "viejos": 4,
+      "muchachos": 57,
+      "mujeres": 135,
+      "total_pop": 240,
+      "tribute_items": {
+        "ropa_abasca_piezas": 10,
+        "maiz_fanegas": 12
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L42352-L42431"
+    },
+    {
+      "name": "SOSIAS",
+      "category": "repartimiento",
+      "tributarios": 1459,
+      "viejos": 784,
+      "muchachos": 3447,
+      "mujeres": 1479,
+      "total_pop": 15159,
+      "tribute_items": {
+        "tasa_total_pesos": 9764,
+        "ropa_abasca_piezas": 600,
+        "trigo_fanegas": 350,
+        "maiz_fanegas": 1050,
+        "papas_fanegas": 505,
+        "puercos": 125
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_7169_vs_15159",
+      "source_lines": "L42432-L42548"
+    },
+    {
+      "name": "ATUN LUCANA LASAMATI",
+      "category": "repartimiento",
+      "tributarios": 2811,
+      "viejos": 536,
+      "muchachos": 3361,
+      "mujeres": 8554,
+      "total_pop": 15262,
+      "tribute_items": {
+        "plata_pesos": 7331,
+        "ropa_abasca_piezas": 581,
+        "carneros_tierra": 550,
+        "trigo_fanegas": 427,
+        "maiz_fanegas": 600,
+        "aves": 2809,
+        "caciques_exempt": 18
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L42549-L42871"
+    },
+    {
+      "name": "LUCANAS AND AMARGAS",
+      "category": "repartimiento",
+      "tributarios": 2081,
+      "viejos": 543,
+      "muchachos": 2599,
+      "mujeres": 6437,
+      "total_pop": 11700,
+      "tribute_items": {
+        "tasa_total_pesos": 8260,
+        "ropa_abasca_piezas": 500,
+        "trigo_fanegas": 445,
+        "maiz_fanegas": 800,
+        "puercos": 80,
+        "caciques_exempt": 16
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_11660_vs_11700",
+      "source_lines": "L42872-L43133"
+    },
+    {
+      "name": "ANGARAES BE CABRERA",
+      "category": "repartimiento",
+      "tributarios": 1039,
+      "viejos": 440,
+      "muchachos": 1280,
+      "mujeres": 3698,
+      "total_pop": 6457,
+      "tribute_items": {
+        "aves": 1029,
+        "caciques_exempt": 10
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L43134-L43220"
+    },
+    {
+      "name": "GUAYTAKA",
+      "category": "repartimiento",
+      "tributarios": 1083,
+      "viejos": 476,
+      "muchachos": 1859,
+      "mujeres": 4306,
+      "total_pop": 7454,
+      "tribute_items": {
+        "ropa_abasca_piezas": 300,
+        "maiz_fanegas": 502,
+        "papas_fanegas": 400,
+        "caciques_exempt": 10
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_7724_vs_7454",
+      "source_lines": "L43221-L43273"
+    },
+    {
+      "name": "ANGARAES DE",
+      "category": "repartimiento",
+      "tributarios": 821,
+      "viejos": 284,
+      "muchachos": 1044,
+      "mujeres": 2388,
+      "total_pop": 8,
+      "tribute_items": {
+        "ropa_abasca_piezas": 100,
+        "maiz_fanegas": 420,
+        "aves": 586,
+        "puercos": 45
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_4537_vs_8",
+      "source_lines": "L43274-L43411"
+    },
+    {
+      "name": "ANGARAES DE BALTASSAR DE HONTIVEROS",
+      "category": "repartimiento",
+      "tributarios": 910,
+      "viejos": 258,
+      "muchachos": 1052,
+      "mujeres": 2809,
+      "total_pop": 5021,
+      "tribute_items": {
+        "trigo_fanegas": 226,
+        "maiz_fanegas": 560,
+        "papas_fanegas": 121,
+        "aves": 902,
+        "caciques_exempt": 8
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_5029_vs_5021",
+      "source_lines": "L43412-L43507"
+    },
+    {
+      "name": "GUACHOS CHOCORB0S",
+      "category": "repartimiento",
+      "tributarios": 688,
+      "viejos": 149,
+      "muchachos": 849,
+      "mujeres": 2043,
+      "total_pop": 3729,
+      "tribute_items": {
+        "ropa_abasca_piezas": 65,
+        "carneros_tierra": 55,
+        "maiz_fanegas": 263,
+        "papas_fanegas": 100,
+        "aves": 689
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L43508-L43602"
+    },
+    {
+      "name": "GUAYLLAY",
+      "category": "repartimiento",
+      "tributarios": 668,
+      "viejos": 296,
+      "muchachos": 927,
+      "mujeres": 2185,
+      "total_pop": 4073,
+      "tribute_items": {
+        "ropa_abasca_piezas": 150,
+        "trigo_fanegas": 100,
+        "maiz_fanegas": 217,
+        "papas_fanegas": 100,
+        "aves": 645,
+        "caciques_exempt": 6
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_4076_vs_4073",
+      "source_lines": "L43603-L43699"
+    },
+    {
+      "name": "P AUHF A",
+      "category": "repartimiento",
+      "tributarios": 1511,
+      "viejos": 512,
+      "muchachos": 2077,
+      "mujeres": 5543,
+      "total_pop": 9643,
+      "tribute_items": {
+        "trigo_fanegas": 200,
+        "maiz_fanegas": 700,
+        "papas_fanegas": 300,
+        "aves": 1509,
+        "caciques_exempt": 11
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L43700-L43805"
+    },
+    {
+      "name": "QUINUA",
+      "category": "repartimiento",
+      "tributarios": 884,
+      "viejos": 283,
+      "muchachos": 952,
+      "mujeres": 3022,
+      "total_pop": 5141,
+      "tribute_items": {
+        "trigo_fanegas": 380,
+        "maiz_fanegas": 680,
+        "aves": 864
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L43806-L43888"
+    },
+    {
+      "name": "QUICHUAS Y AYMARAES",
+      "category": "repartimiento",
+      "tributarios": 3980,
+      "viejos": 522,
+      "muchachos": 2177,
+      "mujeres": 3563,
+      "total_pop": 8244,
+      "tribute_items": {
+        "trigo_fanegas": 250,
+        "maiz_fanegas": 500,
+        "papas_fanegas": 3,
+        "puercos": 75,
+        "caciques_exempt": 16
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_10242_vs_8244",
+      "source_lines": "L43889-L44008"
+    },
+    {
+      "name": "TAYACAXÁ",
+      "category": "repartimiento",
+      "tributarios": 799,
+      "viejos": 236,
+      "muchachos": 987,
+      "mujeres": 2638,
+      "total_pop": 4660,
+      "tribute_items": {
+        "trigo_fanegas": 165,
+        "maiz_fanegas": 500,
+        "papas_fanegas": 151,
+        "aves": 795,
+        "caciques_exempt": 6
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L44009-L44188"
+    },
+    {
+      "name": "CAVIÑAS",
+      "category": "repartimiento",
+      "tributarios": 104,
+      "viejos": 51,
+      "muchachos": 104,
+      "mujeres": 301,
+      "total_pop": 560,
+      "tribute_items": {
+        "trigo_fanegas": 45,
+        "maiz_fanegas": 95,
+        "aves": 139,
+        "caciques_exempt": 2
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L44189-L44267"
+    },
+    {
+      "name": "GUABOS",
+      "category": "repartimiento",
+      "tributarios": 324,
+      "viejos": 134,
+      "muchachos": 381,
+      "mujeres": 1140,
+      "total_pop": 1979,
+      "tribute_items": {
+        "trigo_fanegas": 50,
+        "maiz_fanegas": 160,
+        "papas_fanegas": 42,
+        "aves": 300,
+        "caciques_exempt": 3
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L44268-L44337"
+    },
+    {
+      "name": "QUIGUARES",
+      "category": "repartimiento",
+      "tributarios": 187,
+      "viejos": 97,
+      "muchachos": 273,
+      "mujeres": 734,
+      "total_pop": 1291,
+      "tribute_items": {
+        "tasa_total_pesos": 740,
+        "trigo_fanegas": 45,
+        "maiz_fanegas": 130,
+        "papas_fanegas": 40,
+        "aves": 267,
+        "caciques_exempt": 2
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L44338-L44442"
+    },
+    {
+      "name": "CALAMARCA",
+      "category": "repartimiento",
+      "tributarios": 119,
+      "viejos": 27,
+      "muchachos": 34,
+      "mujeres": 303,
+      "total_pop": 583,
+      "tribute_items": {
+        "tasa_total_pesos": 468,
+        "maiz_fanegas": 100,
+        "caciques_exempt": 2
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_483_vs_583",
+      "source_lines": "L44443-L44524"
+    },
+    {
+      "name": "ORIPA DEL DICHO, LEZANA",
+      "category": "repartimiento",
+      "tributarios": 315,
+      "viejos": 5,
+      "muchachos": 2,
+      "mujeres": 864,
+      "total_pop": 4,
+      "tribute_items": {
+        "tasa_total_pesos": 1248,
+        "ropa_abasca_piezas": 40,
+        "trigo_fanegas": 68,
+        "maiz_fanegas": 220,
+        "caciques_exempt": 3
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_1186_vs_4",
+      "source_lines": "L44525-L44616"
+    },
+    {
+      "name": "TOTOS",
+      "category": "repartimiento",
+      "tributarios": 381,
+      "viejos": 54,
+      "muchachos": 390,
+      "mujeres": 1321,
+      "total_pop": 1466,
+      "tribute_items": {
+        "tasa_total_pesos": 1323,
+        "ropa_abasca_piezas": 48,
+        "carneros_tierra": 40,
+        "maiz_fanegas": 140,
+        "aves": 453,
+        "caciques_exempt": 3
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_2146_vs_1466",
+      "source_lines": "L44617-L44702"
+    },
+    {
+      "name": "MANAN CHILQUES",
+      "category": "repartimiento",
+      "tributarios": 778,
+      "viejos": 180,
+      "muchachos": 789,
+      "mujeres": 1237,
+      "total_pop": 2984,
+      "tribute_items": {
+        "ropa_abasca_piezas": 80,
+        "carneros_tierra": 70,
+        "maiz_fanegas": 550,
+        "papas_fanegas": 100,
+        "caciques_exempt": 6
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L44703-L44803"
+    },
+    {
+      "name": "HURIN CHILQUES",
+      "category": "repartimiento",
+      "tributarios": 605,
+      "viejos": 179,
+      "muchachos": 600,
+      "mujeres": 600,
+      "total_pop": 2962,
+      "tribute_items": {
+        "ropa_abasca_piezas": 20,
+        "carneros_tierra": 50,
+        "trigo_fanegas": 200,
+        "maiz_fanegas": 500,
+        "papas_fanegas": 200,
+        "caciques_exempt": 5
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_1984_vs_2962",
+      "source_lines": "L44804-L44904"
+    },
+    {
+      "name": "TANQXJIGUAS",
+      "category": "repartimiento",
+      "tributarios": 745,
+      "viejos": 192,
+      "muchachos": 192,
+      "mujeres": 1848,
+      "total_pop": 3547,
+      "tribute_items": {
+        "ropa_abasca_piezas": 175,
+        "carneros_tierra": 80,
+        "trigo_fanegas": 100,
+        "maiz_fanegas": 360,
+        "papas_fanegas": 300,
+        "puercos": 55,
+        "caciques_exempt": 6
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_2977_vs_3547",
+      "source_lines": "L44905-L45091"
+    },
+    {
+      "name": "PABRIS",
+      "category": "repartimiento",
+      "tributarios": 583,
+      "viejos": 148,
+      "muchachos": 621,
+      "mujeres": 1661,
+      "total_pop": 3013,
+      "tribute_items": {
+        "ropa_abasca_piezas": 110,
+        "maiz_fanegas": 500,
+        "papas_fanegas": 54,
+        "caciques_exempt": 5
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L45092-L45213"
+    },
+    {
+      "name": "CAYARA",
+      "category": "repartimiento",
+      "tributarios": 580,
+      "viejos": 170,
+      "muchachos": 594,
+      "mujeres": 1423,
+      "total_pop": 2695,
+      "tribute_items": {
+        "trigo_fanegas": 140,
+        "maiz_fanegas": 371,
+        "puercos": 30
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_2767_vs_2695",
+      "source_lines": "L45214-L45306"
+    },
+    {
+      "name": "ONGOY",
+      "category": "repartimiento",
+      "tributarios": 326,
+      "viejos": 89,
+      "muchachos": 317,
+      "mujeres": 854,
+      "total_pop": 7,
+      "tribute_items": {
+        "tasa_total_pesos": 1292,
+        "trigo_fanegas": 100,
+        "caciques_exempt": 3
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_1586_vs_7",
+      "source_lines": "L45307-L45389"
+    },
+    {
+      "name": "b OCOBAMBA",
+      "category": "repartimiento",
+      "tributarios": 285,
+      "viejos": 82,
+      "muchachos": 302,
+      "mujeres": 767,
+      "total_pop": 1436,
+      "tribute_items": {
+        "trigo_fanegas": 100,
+        "maiz_fanegas": 235,
+        "caciques_exempt": 3
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L45390-L45485"
+    },
+    {
+      "name": "INDIOS DE GUAROCHERI QUE ESTAN CON LOS CHOCORBOS",
+      "category": "repartimiento",
+      "tributarios": 2,
+      "viejos": 340,
+      "muchachos": 340,
+      "mujeres": 340,
+      "total_pop": 490,
+      "tribute_items": {
+        "tasa_total_pesos": 518,
+        "ropa_abasca_piezas": 30,
+        "maiz_fanegas": 32
+      },
+      "sub_units": [],
+      "arith_status": "sum_diff_1022_vs_490",
+      "source_lines": "L45486-L45561"
+    },
+    {
+      "name": "MITHIMAS DE CHACELA",
+      "category": "repartimiento",
+      "tributarios": 110,
+      "viejos": 25,
+      "muchachos": 222,
+      "mujeres": 282,
+      "total_pop": 639,
+      "tribute_items": {
+        "tasa_total_pesos": 381
+      },
+      "sub_units": [],
+      "arith_status": "exact_4cat_sum",
+      "source_lines": "L45562-L45643"
+    },
+    {
+      "name": "MITMAS DE LOS YAUYOS DE SU MAJESTAD",
+      "category": "repartimiento",
+      "tributarios": 82,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": 82,
+      "total_pop": null,
+      "tribute_items": {
+        "tasa_total_pesos": 283,
+        "ropa_abasca_piezas": 20
+      },
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L45644-L45708"
+    },
+    {
+      "name": "MITMAS DE LOS MANCO Y LARAOS",
+      "category": "repartimiento",
+      "tributarios": 50,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": null,
+      "total_pop": null,
+      "tribute_items": {
+        "ropa_abasca_piezas": 10
+      },
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L45709-L45775"
+    },
+    {
+      "name": "MITIMAS DE MAMA",
+      "category": "repartimiento",
+      "tributarios": 22,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": null,
+      "total_pop": null,
+      "tribute_items": {},
+      "sub_units": [],
+      "arith_status": "tribs_only",
+      "source_lines": "L45776-L45815"
+    }
+  ],
+  "grand_totals": {
+    "repartimientos_extracted": 33,
+    "exact_4cat_sum_verified": 14,
+    "repartimientos_with_sub_units": 0,
+    "repartimientos_with_tribute_items": 32,
+    "tributarios_sum": 27750,
+    "total_pop_sum": 120447
+  }
+}

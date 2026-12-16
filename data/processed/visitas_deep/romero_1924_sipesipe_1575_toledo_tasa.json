@@ -1,0 +1,167 @@
+{
+  "visita_id": "romero_1924_sipesipe_1575_toledo_tasa",
+  "title": "Libro de la Visita General de Toledo: Tasa Completa del Repartimiento de Talavera de Sipesipe (1575, Audiencia de Charcas)",
+  "year": 1575,
+  "region": "Charcas / Cochabamba",
+  "valley": "Sipesipe / Cochabamba / La Plata",
+  "repartimiento": "Talavera de Sipesipe (en cabeza de S.M.; visitador Diego Núñez Bazán; reducido de 52 pueblos)",
+  "source_file": "data/raw/visitas/romero_1924_libro_visita_toledo_1570_1575/romero_1924_libro_visita_toledo_1570_1575.pdf",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/4160",
+  "source_citation": "Romero, Carlos Alberto (1924). 'Libro de la visita general del virrey Don Francisco de Toledo, 1570-1575', Revista Histórica Tomo VII, pp. 204-213 (visually verified PDF pp. 94, 95, 97, 98 = printed pp. 205, 206, 208, 209).",
+  "verification_tier": "pdf_image_visually_verified",
+  "units": [
+    {
+      "name": "Talavera de Sipesipe (Corona Real, 1575)",
+      "category": "repartimiento",
+      "year": 1575,
+      "tributarios": 819,
+      "viejos": 112,
+      "muchachos": 846,
+      "mujeres": 1814,
+      "total_pop": 3591,
+      "tribute_items": {
+        "tributarios_yungas": 14,
+        "tributarios_ingas": 8,
+        "tributarios_plateros": 19,
+        "caciques_exentos": 4,
+        "tributarios_pagadores": 815,
+        "pre_reduccion_pueblos": 52,
+        "plata_pesos": 5255,
+        "maiz_fanegas": 600,
+        "maiz_valor_pesos": 450,
+        "tasa_total_pesos": 5705,
+        "tasa_por_tributario_pesos": 7,
+        "costas_doctrina_talavera_pesos": 650,
+        "costas_doctrina_potosi_porco_pesos": 150,
+        "costas_doctrina_total_pesos": 800,
+        "costas_justicia_defensores_pesos": 819,
+        "costas_caciques_2_primeras_pesos": 200,
+        "costas_caciques_2_segundas_pesos": 100,
+        "costas_caciques_total_pesos": 300,
+        "costas_total_pesos": 1919,
+        "tributo_sin_costas_pesos": 3336
+      },
+      "pdf_page": "94-98",
+      "source_page": "pp. 205-209",
+      "arith_status": "tribute_costas_net_100pct_exact_demo_printed_3691_vs_sum_3591",
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "tributarios": 819,
+    "viejos": 112,
+    "muchachos": 846,
+    "mujeres": 1814,
+    "total_pop_computed_sum": 3591,
+    "total_pop_stated_in_manuscript": 3691,
+    "demo_discrepancy_note": "Visually verified PDF p. 94 prints 'tres mill y seiscientos y noventa y una personas' (3,691), which exceeds 819+112+846+1,814 = 3,591 by +100 (16th-c. scribal addition slip).",
+    "tasa_total_pesos": 5705,
+    "costas_total_pesos": 1919,
+    "plata_neta_corona_pesos": 3336,
+    "arith_verified": true
+  },
+  "vectors": [
+    {
+      "label": "Sipesipe_1575_demography_4_categories",
+      "unit": "personas",
+      "values": [
+        {
+          "name": "Tributarios (18-50)",
+          "value": 819
+        },
+        {
+          "name": "Viejos e impedidos",
+          "value": 112
+        },
+        {
+          "name": "Muchachos (<18)",
+          "value": 846
+        },
+        {
+          "name": "Mujeres",
+          "value": 1814
+        }
+      ],
+      "stated_total": 3691,
+      "computed_sum": 3591,
+      "checksum_exact": false,
+      "notes": "Computed sum = 3,591 vs printed 'tres mill y seiscientos y noventa y una' (3,691; +100 scribal slip visually confirmed on p. 205)."
+    },
+    {
+      "label": "Sipesipe_1575_tribute_gross_components",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Plata ensayada (VMCCLV)",
+          "value": 5255
+        },
+        {
+          "name": "Maíz 600 fanegas a 6 tomines (CCCCL)",
+          "value": 450
+        }
+      ],
+      "stated_total": 5705,
+      "computed_sum": 5705,
+      "checksum_exact": true,
+      "notes": "Exact: 5,255 + 450 = 5,705 (VMDCCV) = (819 - 4 exempt caciques) * 7 pesos."
+    },
+    {
+      "label": "Sipesipe_1575_costas_deductions",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Doctrina Talavera de Sipesipe",
+          "value": 650
+        },
+        {
+          "name": "Doctrina Potosí y Porco",
+          "value": 150
+        },
+        {
+          "name": "Jueces, defensores y procuradores (1 peso/trib)",
+          "value": 819
+        },
+        {
+          "name": "Caciques primeras personas (2 x 100)",
+          "value": 200
+        },
+        {
+          "name": "Caciques segundas personas (2 x 50)",
+          "value": 100
+        }
+      ],
+      "stated_total": 1919,
+      "computed_sum": 1919,
+      "checksum_exact": true,
+      "notes": "Exact: 650+150+819+200+100 = 1,919 pesos; remaining net silver to Crown = 5,255 - 1,919 = 3,336 pesos EXACT."
+    },
+    {
+      "label": "Sipesipe_1575_tributarios_special_subgroups",
+      "unit": "tributarios",
+      "values": [
+        {
+          "name": "Yungas",
+          "value": 14
+        },
+        {
+          "name": "Ingas",
+          "value": 8
+        },
+        {
+          "name": "Plateros",
+          "value": 19
+        },
+        {
+          "name": "Caciques exentos",
+          "value": 4
+        }
+      ],
+      "stated_total": null,
+      "computed_sum": 45,
+      "checksum_exact": null,
+      "notes": "Special occupational/ethnic counts reported inside the 819 tributarios on p. 205."
+    }
+  ],
+  "valley_cluster": "Sipesipe / Cochabamba / La Plata (Charcas / Cochabamba)",
+  "granularity_type": "itemized_tasa_and_demography"
+}

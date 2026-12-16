@@ -1,0 +1,222 @@
+{
+  "visita_id": "andajes_huaura_tasa_la_gasca_1549",
+  "title": "Tasa ordenada por el Licenciado Pedro de La Gasca (1549): Repartimiento de Andajes (cabeceras de Huaura, Hernando de Montenegro)",
+  "year": 1549,
+  "valley_cluster": "Huacho / Huaura / Chancay (Lima North Coast Hinterland)",
+  "repartimiento": "Repartimiento de Andajes (encomienda de Hernando de Montenegro)",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5349",
+  "source_citation": "Rostworowski de Diez Canseco, María (1983-1984). 'La tasa ordenada por el Licenciado Pedro de La Gasca (1549)'. Revista Histórica, Tomo XXXIV, pp. 53-102 (transcripción: Laura Gutiérrez A., from AHN Madrid / British Library Add. 33,983; reprinted in Rostworowski 1993, Ensayos de Historia Andina, IEP, pp. 293-348). pp. 87-88 (f. 20v-21v).",
+  "granularity_type": "itemized_tribute_and_labor_quota",
+  "vectors": [
+    {
+      "label": "itemized_annual_tribute_and_service_quotas_1549",
+      "unit": "mixed_colonial_tribute_units",
+      "values": [
+        {
+          "name": "indios_visitados_tributarios",
+          "value": 1000,
+          "notes": "un mil yndios"
+        },
+        {
+          "name": "plata_oro_pesos_ley_perfecta",
+          "value": 1000,
+          "notes": "un mil pesos de ley perfeta"
+        },
+        {
+          "name": "vestidos_lana_cumbi",
+          "value": 30,
+          "notes": "treynta bestidos de lana de cunbi"
+        },
+        {
+          "name": "vestidos_algodon",
+          "value": 20,
+          "notes": "veynte bestidos de algodon"
+        },
+        {
+          "name": "reposteros_lana",
+          "value": 2,
+          "notes": "dos reposteros de lana"
+        },
+        {
+          "name": "cojines_vacios_lana",
+          "value": 4,
+          "notes": "quatro coxines vazios de lana"
+        },
+        {
+          "name": "vestidos_hechura_con_lana_encomendero",
+          "value": 150,
+          "notes": "ciento e cinquenta bestidos la mitad de cunbi si da lana"
+        },
+        {
+          "name": "maiz_fanegas",
+          "value": 200,
+          "notes": "dozientas de mayz (parte de 400 fanegas comida puestos en puerto de Guaura)"
+        },
+        {
+          "name": "trigo_fanegas",
+          "value": 150,
+          "notes": "ciento e cinquenta fanegas de trigo"
+        },
+        {
+          "name": "papas_fanegas",
+          "value": 50,
+          "notes": "cinquenta de papas y otras comidas"
+        },
+        {
+          "name": "sementera_quinta_huaura_fanegas",
+          "value": 20,
+          "notes": "veynte fanegas de trigo e mayz e cevada en asiento de Quinta, cabeceras de Huaura"
+        },
+        {
+          "name": "ovejas_unidades",
+          "value": 103,
+          "notes": "ciento y tres ovejas"
+        },
+        {
+          "name": "corderos_unidades",
+          "value": 3,
+          "notes": "tres corderos"
+        },
+        {
+          "name": "sebo_arrobas",
+          "value": 4,
+          "notes": "quatro arrobas de sevo"
+        },
+        {
+          "name": "hilo_algodon_pabilo_libras",
+          "value": 40,
+          "notes": "quarenta libras de hilo de algodon para pavilo"
+        },
+        {
+          "name": "puercos_unidades",
+          "value": 15,
+          "notes": "quinze puercos"
+        },
+        {
+          "name": "aves_domesticas_unidades",
+          "value": 300,
+          "notes": "trezientas aves, la mitad henbras"
+        },
+        {
+          "name": "huevos_cuaresma_semanal",
+          "value": 100,
+          "notes": "cient huevos/semana en cuaresma (20 huevos viernes fuera cuaresma)"
+        },
+        {
+          "name": "perdices_pares",
+          "value": 50,
+          "notes": "cinquenta pares de perdizes"
+        },
+        {
+          "name": "sal_cargas",
+          "value": 40,
+          "notes": "quarenta cargas de sal"
+        },
+        {
+          "name": "maderos_sauce_aliso",
+          "value": 12,
+          "notes": "doze maderos de sabze o aliso de 25 pies"
+        },
+        {
+          "name": "sillas_de_espaldas",
+          "value": 4,
+          "notes": "quatro sillas de espaldas"
+        },
+        {
+          "name": "platos_y_escudillas_madera",
+          "value": 50,
+          "notes": "cinquenta platos y escudillas de madera"
+        },
+        {
+          "name": "bateas_pequenas",
+          "value": 25,
+          "notes": "veynte e cinco bateas pequeñas"
+        },
+        {
+          "name": "magueyes_unidades",
+          "value": 100,
+          "notes": "cient magueyes en Lima"
+        },
+        {
+          "name": "alpargatas_pares",
+          "value": 100,
+          "notes": "cient pares de alpargates"
+        },
+        {
+          "name": "jaquimas_con_cabestros",
+          "value": 40,
+          "notes": "quarenta xaquimas con sus cabestros"
+        },
+        {
+          "name": "cinchas_con_latigos",
+          "value": 40,
+          "notes": "quarenta cinchas con sus latigos"
+        },
+        {
+          "name": "sueltas_cabuya",
+          "value": 40,
+          "notes": "quarenta sueltas"
+        },
+        {
+          "name": "sogas_lazos_cinco_brazas",
+          "value": 12,
+          "notes": "doze sogas para lazos de a cinco brazas"
+        },
+        {
+          "name": "sogas_atar_petacas",
+          "value": 60,
+          "notes": "sesenta sogas para atar petacas"
+        },
+        {
+          "name": "mantas_caballos_cabuya",
+          "value": 8,
+          "notes": "ocho mantas para cavallos"
+        },
+        {
+          "name": "mandiles_cabuya",
+          "value": 8,
+          "notes": "ocho mandiles de cabuya"
+        },
+        {
+          "name": "indios_servicio_casa_jun_oct",
+          "value": 20,
+          "notes": "veynte yndios jun-oct (4 guardas ganado)"
+        },
+        {
+          "name": "indios_deshervar_chacaras_lima",
+          "value": 80,
+          "notes": "ochenta yndios dos veces al año por 15 dias"
+        },
+        {
+          "name": "indios_guarda_ganados_tierras",
+          "value": 20,
+          "notes": "veynte yndios en sus tierras"
+        }
+      ],
+      "stated_total": null
+    },
+    {
+      "label": "comida_grain_breakdown_fanegas",
+      "unit": "fanegas",
+      "values": [
+        {
+          "name": "maiz",
+          "value": 200,
+          "notes": "dozientas fanegas"
+        },
+        {
+          "name": "trigo",
+          "value": 150,
+          "notes": "ciento e cinquenta fanegas"
+        },
+        {
+          "name": "papas",
+          "value": 50,
+          "notes": "cinquenta fanegas"
+        }
+      ],
+      "stated_total": 400
+    }
+  ],
+  "raw_notes": "28 leagues from Lima; delivered grain directly to the coastal port of Huaura (Guaura) or Tambo Blanco. Verified verbatim from Revista Histórica XXXIV pp. 87-88 (f. 20v-21v)."
+}

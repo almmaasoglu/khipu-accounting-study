@@ -1,0 +1,208 @@
+{
+  "visita_id": "toledo_1575_chucuito_detailed",
+  "title": "Provincia de Chucuito (Lupaca): Complete Multi-Tier Tasa de la Visita General de Toledo (1572-1575)",
+  "year": 1572,
+  "region": "Altiplano / Collao",
+  "valley": "Chucuito / Lake Titicaca (with Yunga Mitimaes in Moquegua, Sama, Hinchura/Arica, Larecaja, Chicanoma)",
+  "repartimiento": "Provincia de Chucuito (Real Corona)",
+  "source_url": "https://archive.org/details/cook-noble-david-ed.-tasa-de-la-visita-general-de-francisco-de-toledo-1975_202011",
+  "source_citation": "Cook, Noble David (ed.) (1975). Tasa de la Visita General de Francisco de Toledo (1570-1575), Provincia de Chucuyto, ff. 100c-107b, pp. 78-83.",
+  "units": [
+    {
+      "name": "Aymaraes y Mitimaes de Chucuito",
+      "category": "ethnic_group",
+      "tributarios": 13725,
+      "total_pop": null,
+      "tribute_items": {
+        "plata_pesos_regular_aymaraes": 32901,
+        "ropa_abasca_piezas_shared_with_zepita_huros": 1922,
+        "potosi_mitayos_plata_pesos": 32400
+      },
+      "sub_units": [
+        {
+          "name": "Aymaraes tributarios en provincia (tasa 3 ps./indio)",
+          "category": "tributary_tier",
+          "tributarios": 10967,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 32901
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Aymaraes mitayos a Potosí (regular, 18 ps./indio)",
+          "category": "mitayos_potosi",
+          "tributarios": 1600,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 28800
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Aymaraes mitayos a Potosí (mermas/faltas, 18 ps./indio)",
+          "category": "mitayos_potosi",
+          "tributarios": 200,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 3600
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Reservados (caciques, principales, alcaldes, quipocamayos, oficiales)",
+          "category": "exempt_officials",
+          "tributarios": 218,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        },
+        {
+          "name": "Mitimaes en valles costeros y yungas",
+          "category": "mitimaes_colonies",
+          "tributarios": 740,
+          "total_pop": null,
+          "tribute_items": {
+            "maiz_hospitales_fanegas": 710
+          },
+          "sub_units": [
+            {
+              "name": "Mitimaes del valle de Moquegua (6 caciques exempt -> 297 paying)",
+              "category": "mitimaes_valley",
+              "tributarios": 303,
+              "total_pop": null,
+              "tribute_items": {
+                "caciques_exempt": 6,
+                "plata_pesos": 742.5,
+                "maiz_fanegas": 297
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Mitimaes del valle de Sama (6 caciques exempt -> 328 paying)",
+              "category": "mitimaes_valley",
+              "tributarios": 334,
+              "total_pop": null,
+              "tribute_items": {
+                "caciques_exempt": 6,
+                "plata_pesos": 820.0,
+                "maiz_fanegas": 328
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Mitimaes de Hinchura (costa junto a Arica)",
+              "category": "mitimaes_valley",
+              "tributarios": 11,
+              "total_pop": null,
+              "tribute_items": {
+                "plata_pesos": 26.5,
+                "maiz_fanegas": 15
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Mitimaes del valle de Larecaja (2 caciques exempt -> 68 paying)",
+              "category": "mitimaes_valley",
+              "tributarios": 70,
+              "total_pop": null,
+              "tribute_items": {
+                "caciques_exempt": 2,
+                "plata_pesos": 175.0,
+                "maiz_fanegas": 70
+              },
+              "sub_units": []
+            },
+            {
+              "name": "Mitimaes del valle de Chicanoma (2 caciques exempt -> 20 paying)",
+              "category": "mitimaes_valley",
+              "tributarios": 22,
+              "total_pop": null,
+              "tribute_items": {
+                "caciques_exempt": 2,
+                "plata_pesos": 100.0
+              },
+              "sub_units": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Huros (Uros) de Chucuito",
+      "category": "ethnic_group",
+      "tributarios": 4054,
+      "total_pop": null,
+      "tribute_items": {
+        "ropa_abasca_piezas": 445
+      },
+      "sub_units": [
+        {
+          "name": "Huros tributarios regulares (1 ps. 4 ts. 2 gr./indio)",
+          "category": "tributary_tier",
+          "tributarios": 2978,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 4526.5625,
+            "ropa_abasca_piezas": 445
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Huros de Zepita y Yunguyo (tasados como Aymaraes a 3 ps.)",
+          "category": "tributary_tier",
+          "tributarios": 569,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 1707.0
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Huros mitayos a Potosí (16 ps./indio)",
+          "category": "mitayos_potosi",
+          "tributarios": 400,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 6400.0
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Huros Uriquillas de Huchusuma y puente del Desaguadero (4 ts./indio)",
+          "category": "tributary_tier",
+          "tributarios": 91,
+          "total_pop": null,
+          "tribute_items": {
+            "plata_pesos": 45.5
+          },
+          "sub_units": []
+        },
+        {
+          "name": "Huros caciques reservados",
+          "category": "exempt_officials",
+          "tributarios": 16,
+          "total_pop": null,
+          "tribute_items": {},
+          "sub_units": []
+        }
+      ]
+    }
+  ],
+  "grand_totals": {
+    "tributarios": 17779,
+    "viejos": 1644,
+    "muchachos": 16650,
+    "mujeres": 38915,
+    "total_pop": 74988,
+    "tribute_items": {
+      "plata_total_pesos": 77224.4375,
+      "ropa_abasca_piezas_total": 2367,
+      "ropa_valor_pesos": 4734.5,
+      "ganado_comunidad_contribucion_pesos": 1000.0,
+      "tasa_total_pesos": 81958.4375,
+      "maiz_hospitales_fanegas": 710
+    },
+    "arith_verified": true
+  }
+}

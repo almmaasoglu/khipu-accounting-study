@@ -1,0 +1,366 @@
+{
+  "visita_id": "ve_1629_caracoto_vitor_arequipa",
+  "title": "Corregimiento de Caracoto y Vítor / Valle de Arequipa (21 repartimientos — Vázquez de Espinosa §1864)",
+  "year": "c. 1591-1614 (compiled c. 1629)",
+  "region": "South Coast & Sierra",
+  "valley": "Arequipa / Vítor / Tiabaya",
+  "repartimiento": "Corregimiento de Caracoto y Vítor / Valle de Arequipa (21 repartimientos — Vázquez de Espinosa §1864)",
+  "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+  "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1864, PDF p.677)",
+  "units": [
+    {
+      "name": "Caracoto",
+      "category": "repartimiento",
+      "tributarios": 245,
+      "viejos": 44,
+      "muchachos": 247,
+      "mujeres": 442,
+      "total_pop": 978,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1158.0,
+        "tributo_con_costas_raw": "1,158",
+        "tributo_sin_costas_pesos": 761.0,
+        "tributo_sin_costas_raw": "761"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Yuminas",
+      "category": "repartimiento",
+      "tributarios": 52,
+      "viejos": 6,
+      "muchachos": 65,
+      "mujeres": 142,
+      "total_pop": 265,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 219.5,
+        "tributo_con_costas_raw": "219-4",
+        "tributo_sin_costas_pesos": 165.5,
+        "tributo_sin_costas_raw": "165-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Guayparuminas",
+      "category": "repartimiento",
+      "tributarios": 12,
+      "viejos": 1,
+      "muchachos": 10,
+      "mujeres": 37,
+      "total_pop": 60,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 45.5,
+        "tributo_con_costas_raw": "45-4",
+        "tributo_sin_costas_pesos": 31.5,
+        "tributo_sin_costas_raw": "31-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Victor (Vítor)",
+      "category": "repartimiento",
+      "tributarios": 30,
+      "viejos": 5,
+      "muchachos": 32,
+      "mujeres": 67,
+      "total_pop": 134,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 150.0,
+        "tributo_con_costas_raw": "150",
+        "tributo_sin_costas_pesos": 138.0,
+        "tributo_sin_costas_raw": "138"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chule",
+      "category": "repartimiento",
+      "tributarios": 25,
+      "viejos": 9,
+      "muchachos": 26,
+      "mujeres": 60,
+      "total_pop": 120,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 126.0,
+        "tributo_con_costas_raw": "126",
+        "tributo_sin_costas_pesos": 82.0,
+        "tributo_sin_costas_raw": "82"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Yarabaya",
+      "category": "repartimiento",
+      "tributarios": 117,
+      "viejos": 19,
+      "muchachos": 116,
+      "mujeres": 271,
+      "total_pop": 523,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 643.25,
+        "tributo_con_costas_raw": "643-2",
+        "tributo_sin_costas_pesos": 461.25,
+        "tributo_sin_costas_raw": "461-2"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Copoata",
+      "category": "repartimiento",
+      "tributarios": 113,
+      "viejos": 20,
+      "muchachos": 136,
+      "mujeres": 253,
+      "total_pop": 522,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 583.5,
+        "tributo_con_costas_raw": "583-4",
+        "tributo_sin_costas_pesos": 367.5,
+        "tributo_sin_costas_raw": "367-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chichuaguasacache",
+      "category": "repartimiento",
+      "tributarios": 36,
+      "viejos": 7,
+      "muchachos": 26,
+      "mujeres": 87,
+      "total_pop": 156,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 185.5,
+        "tributo_con_costas_raw": "185-4",
+        "tributo_sin_costas_pesos": 129.5,
+        "tributo_sin_costas_raw": "129-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Oropones",
+      "category": "repartimiento",
+      "tributarios": 62,
+      "viejos": 6,
+      "muchachos": 57,
+      "mujeres": 102,
+      "total_pop": 227,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 321.5,
+        "tributo_con_costas_raw": "321-4",
+        "tributo_sin_costas_pesos": 219.5,
+        "tributo_sin_costas_raw": "219-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chiguata",
+      "category": "repartimiento",
+      "tributarios": 113,
+      "viejos": 18,
+      "muchachos": 124,
+      "mujeres": 277,
+      "total_pop": 532,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 583.5,
+        "tributo_con_costas_raw": "583-4",
+        "tributo_sin_costas_pesos": 385.5,
+        "tributo_sin_costas_raw": "385-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Paucarpata",
+      "category": "repartimiento",
+      "tributarios": 127,
+      "viejos": 23,
+      "muchachos": 168,
+      "mujeres": 233,
+      "total_pop": 551,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 564.25,
+        "tributo_con_costas_raw": "564-2",
+        "tributo_sin_costas_pesos": 352.25,
+        "tributo_sin_costas_raw": "352-2"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Bocavaya Quispillán",
+      "category": "repartimiento",
+      "tributarios": 82,
+      "viejos": 8,
+      "muchachos": 84,
+      "mujeres": 206,
+      "total_pop": 380,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 440.0,
+        "tributo_con_costas_raw": "440",
+        "tributo_sin_costas_pesos": 304.0,
+        "tributo_sin_costas_raw": "304"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Guayba",
+      "category": "repartimiento",
+      "tributarios": 101,
+      "viejos": 12,
+      "muchachos": 103,
+      "mujeres": 271,
+      "total_pop": 487,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 527.0,
+        "tributo_con_costas_raw": "527",
+        "tributo_sin_costas_pesos": 356.0,
+        "tributo_sin_costas_raw": "356"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Colani",
+      "category": "repartimiento",
+      "tributarios": 46,
+      "viejos": null,
+      "muchachos": null,
+      "mujeres": null,
+      "total_pop": null,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 216.0,
+        "tributo_con_costas_raw": "216",
+        "tributo_sin_costas_pesos": 147.0,
+        "tributo_sin_costas_raw": "147"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Cuquivaya",
+      "category": "repartimiento",
+      "tributarios": 90,
+      "viejos": 8,
+      "muchachos": 87,
+      "mujeres": 224,
+      "total_pop": 409,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 378.0,
+        "tributo_con_costas_raw": "378",
+        "tributo_sin_costas_pesos": 236.0,
+        "tributo_sin_costas_raw": "236"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chimba de Cornejo",
+      "category": "repartimiento",
+      "tributarios": 441,
+      "viejos": 21,
+      "muchachos": 403,
+      "mujeres": 937,
+      "total_pop": 1802,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 2340.25,
+        "tributo_con_costas_raw": "2,340-2",
+        "tributo_sin_costas_pesos": 1773.25,
+        "tributo_sin_costas_raw": "1,773-2"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chimba de Arequipa",
+      "category": "repartimiento",
+      "tributarios": 141,
+      "viejos": 14,
+      "muchachos": 122,
+      "mujeres": 288,
+      "total_pop": 565,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 733.25,
+        "tributo_con_costas_raw": "733-2",
+        "tributo_sin_costas_pesos": 531.25,
+        "tributo_sin_costas_raw": "531-2"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chimba de Tiya Vayo (Tiabaya)",
+      "category": "repartimiento",
+      "tributarios": 1059,
+      "viejos": 52,
+      "muchachos": 869,
+      "mujeres": 2243,
+      "total_pop": 4223,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 5588.75,
+        "tributo_con_costas_raw": "5,588-6",
+        "tributo_sin_costas_pesos": 4354.75,
+        "tributo_sin_costas_raw": "4,354-6"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Collaguas de Picado",
+      "category": "repartimiento",
+      "tributarios": 181,
+      "viejos": 11,
+      "muchachos": 192,
+      "mujeres": 421,
+      "total_pop": 805,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 946.25,
+        "tributo_con_costas_raw": "946-2",
+        "tributo_sin_costas_pesos": 708.25,
+        "tributo_sin_costas_raw": "708-2"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Los de Retamoso",
+      "category": "repartimiento",
+      "tributarios": 159,
+      "viejos": 9,
+      "muchachos": 159,
+      "mujeres": 312,
+      "total_pop": 639,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 828.5,
+        "tributo_con_costas_raw": "828-4",
+        "tributo_sin_costas_pesos": 613.5,
+        "tributo_sin_costas_raw": "613-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Yanaconas",
+      "category": "repartimiento",
+      "tributarios": 286,
+      "viejos": 41,
+      "muchachos": 394,
+      "mujeres": 295,
+      "total_pop": 1016,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1273.5,
+        "tributo_con_costas_raw": "1,273-4",
+        "tributo_sin_costas_pesos": 931.5,
+        "tributo_sin_costas_raw": "931-4"
+      },
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "repartimientos": 21,
+    "tributarios_row_sum": 3518,
+    "viejos_row_sum": 334,
+    "muchachos_row_sum": 3420,
+    "mujeres_row_sum": 7168,
+    "total_pop_complete_rows_sum": 14394,
+    "printed_totals": {
+      "tributarios": 3518,
+      "viejos": 334,
+      "muchachos": 3420,
+      "mujeres": 7168,
+      "tributo_con_costas": "17,852 ps.",
+      "tributo_sin_costas": "13,029 ps."
+    },
+    "tribute_rate_note": "4 pesos 4 tomines ensayados per tributario + 1 tomín hospital (all 4 demographic printed totals match row sums exactly!)",
+    "verified_from": "vazquez_espinosa_1629.pdf p.677 (Smithsonian 1948 §1864)"
+  }
+}

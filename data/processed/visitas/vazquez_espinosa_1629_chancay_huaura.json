@@ -1,0 +1,154 @@
+{
+  "visita_id": "ve_1629_chancay_huaura",
+  "title": "Corregimiento de la Villa de Arnedo o Chancay (Huaura, Chancay, Checras, Barranca, Végueta — Vázquez de Espinosa §1834)",
+  "year": "c. 1591-1614 (compiled c. 1629)",
+  "region": "Central Coast",
+  "valley": "Chancay / Huaura / Barranca / Supe",
+  "repartimiento": "Corregimiento de la Villa de Arnedo o Chancay (Huaura, Chancay, Checras, Barranca, Végueta — Vázquez de Espinosa §1834)",
+  "source_url": "https://archive.org/details/smithsonianmisce1081948smit_202607",
+  "source_citation": "Vázquez de Espinosa, Antonio (c. 1629 [1948]). Compendio y descripción de las Indias Occidentales, transcribed by Charles Upson Clark, Smithsonian Miscellaneous Collections Vol. 108 (Washington, D.C.), pp. 644-657 (visually verified directly from PDF page images). (§1834, PDF p.665)",
+  "units": [
+    {
+      "name": "Checras",
+      "category": "repartimiento",
+      "tributarios": 927,
+      "viejos": 376,
+      "muchachos": 1107,
+      "mujeres": 3327,
+      "total_pop": 5737,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 3286.3958,
+        "tributo_con_costas_raw": "3,286-3-2",
+        "tributo_sin_costas_pesos": 1841.2708,
+        "tributo_sin_costas_raw": "1,841-2t-2"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Aucayama",
+      "category": "repartimiento",
+      "tributarios": 123,
+      "viejos": 26,
+      "muchachos": 112,
+      "mujeres": 217,
+      "total_pop": 478,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 604.5,
+        "tributo_con_costas_raw": "604-4",
+        "tributo_sin_costas_pesos": 37.9792,
+        "tributo_sin_costas_raw": "37-7-10"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Varranca (Barranca)",
+      "category": "repartimiento",
+      "tributarios": 169,
+      "viejos": 47,
+      "muchachos": 118,
+      "mujeres": 348,
+      "total_pop": 682,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 707.75,
+        "tributo_con_costas_raw": "707-6",
+        "tributo_sin_costas_pesos": 337.875,
+        "tributo_sin_costas_raw": "337-7"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Vegueta",
+      "category": "repartimiento",
+      "tributarios": 52,
+      "viejos": 9,
+      "muchachos": 77,
+      "mujeres": 118,
+      "total_pop": 256,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 248.4583,
+        "tributo_con_costas_raw": "248-3-8",
+        "tributo_sin_costas_pesos": 80.5729,
+        "tributo_sin_costas_raw": "80-4-7"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Cupi (Supe)",
+      "category": "repartimiento",
+      "tributarios": 79,
+      "viejos": 24,
+      "muchachos": 84,
+      "mujeres": 177,
+      "total_pop": 364,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 375.25,
+        "tributo_con_costas_raw": "375-2",
+        "tributo_sin_costas_pesos": 220.5,
+        "tributo_sin_costas_raw": "220-4"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Chancay",
+      "category": "repartimiento",
+      "tributarios": 22,
+      "viejos": 10,
+      "muchachos": 18,
+      "mujeres": 31,
+      "total_pop": 81,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 107.5833,
+        "tributo_con_costas_raw": "107-4-8"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Guaura (Huaura)",
+      "category": "repartimiento",
+      "tributarios": 273,
+      "viejos": 33,
+      "muchachos": 140,
+      "mujeres": 526,
+      "total_pop": 972,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 1322.2708,
+        "tributo_con_costas_raw": "1,322-2-2",
+        "tributo_sin_costas_pesos": 841.2083,
+        "tributo_sin_costas_raw": "841-1-8"
+      },
+      "sub_units": []
+    },
+    {
+      "name": "Cupilin (Cupilín / Huaral)",
+      "category": "repartimiento",
+      "tributarios": 3,
+      "viejos": 0,
+      "muchachos": 5,
+      "mujeres": 7,
+      "total_pop": 15,
+      "tribute_items": {
+        "tributo_con_costas_pesos": 14.5,
+        "tributo_con_costas_raw": "14-4"
+      },
+      "sub_units": []
+    }
+  ],
+  "grand_totals": {
+    "repartimientos": 8,
+    "tributarios_row_sum": 1648,
+    "viejos_row_sum": 525,
+    "muchachos_row_sum": 1661,
+    "mujeres_row_sum": 4751,
+    "total_pop_complete_rows_sum": 8585,
+    "printed_totals": {
+      "tributarios": 1648,
+      "viejos": 525,
+      "muchachos": 1761,
+      "mujeres": 4751,
+      "tributo_con_costas": "6,666 ps. 3 t.",
+      "tributo_sin_costas": "3,354 ps. 1 t. 3 gr."
+    },
+    "tribute_rate_note": "Standard rate + 1 tomín hospital",
+    "verified_from": "vazquez_espinosa_1629.pdf p.665 (Smithsonian 1948 §1834)"
+  }
+}

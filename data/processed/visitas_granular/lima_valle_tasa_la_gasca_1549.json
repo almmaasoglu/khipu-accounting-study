@@ -1,0 +1,80 @@
+{
+  "visita_id": "lima_valle_tasa_la_gasca_1549",
+  "title": "Tasa ordenada por el Licenciado Pedro de La Gasca (1549): Parcialidad de indios naturales del valle de Lima (Doña Francisca Pizarro)",
+  "year": 1549,
+  "valley_cluster": "Lima / Rímac / Puruchuco / Huaquerones / Armatambo",
+  "repartimiento": "Parcialidad de indios naturales del valle de Lima (encomienda de Doña Francisca Pizarro)",
+  "source_url": "https://revistahistorica.academiahistoria.org.pe/index.php/revista-historica/article/view/5349",
+  "source_citation": "Rostworowski de Diez Canseco, María (1983-1984). 'La tasa ordenada por el Licenciado Pedro de La Gasca (1549)'. Revista Histórica, Tomo XXXIV, pp. 53-102 (transcripción: Laura Gutiérrez A., from AHN Madrid / British Library Add. 33,983; reprinted in Rostworowski 1993, Ensayos de Historia Andina, IEP, pp. 293-348). pp. 86-87 (f. 20r-20v); reprinted in Rostworowski (1993) p. 331-332.",
+  "granularity_type": "itemized_tribute_and_labor_quota",
+  "vectors": [
+    {
+      "label": "itemized_annual_tribute_and_service_quotas_1549",
+      "unit": "mixed_colonial_tribute_units",
+      "values": [
+        {
+          "name": "indios_visitados_tributarios",
+          "value": 90,
+          "notes": "Paresce a los visitadores que abrá noventa yndios"
+        },
+        {
+          "name": "plata_oro_pesos_ley_perfecta",
+          "value": 30,
+          "notes": "treynta pesos de ley perfeta"
+        },
+        {
+          "name": "maiz_fanegas",
+          "value": 400,
+          "notes": "quatrocientas fanegas de mayz"
+        },
+        {
+          "name": "trigo_fanegas",
+          "value": 400,
+          "notes": "quatrocientas fanegas de trigo (300 fanegas del total en casa del encomendero)"
+        },
+        {
+          "name": "grano_puesto_casa_encomendero_fanegas",
+          "value": 300,
+          "notes": "trezientas fanegas en casa del encomendero"
+        },
+        {
+          "name": "frijoles_fanegas",
+          "value": 5,
+          "notes": "cinco fanegas de frisoles"
+        },
+        {
+          "name": "aves_domesticas_unidades",
+          "value": 420,
+          "notes": "quatrocientas y veynte aves, la mitad henbras"
+        },
+        {
+          "name": "huevos_por_dia_de_pescado",
+          "value": 25,
+          "notes": "veynte e cinco huevos los viernes y dias de pescado y quaresma"
+        },
+        {
+          "name": "pescado_fresco_arreldes_por_dia",
+          "value": 5,
+          "notes": "cinco arreldes de pescado fresco cada dia de pescado"
+        },
+        {
+          "name": "pescado_salado_arrobas",
+          "value": 10,
+          "notes": "diez arrobas de pescado salado cada año"
+        },
+        {
+          "name": "indios_servicio_ordinario_casa",
+          "value": 8,
+          "notes": "ocho yndios para servicio ordinario de la casa"
+        },
+        {
+          "name": "indios_guarda_ganados",
+          "value": 3,
+          "notes": "tres yndios para ayuda a guardar los ganados"
+        }
+      ],
+      "stated_total": null
+    }
+  ],
+  "raw_notes": "Located 1 league from Ciudad de los Reyes (Lima). No mines. Full itemized 1549 La Gasca assessment verified verbatim from Revista Histórica XXXIV p. 86-87 (f. 20r-20v)."
+}

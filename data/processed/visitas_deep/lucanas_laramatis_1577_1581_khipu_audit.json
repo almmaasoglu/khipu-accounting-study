@@ -1,0 +1,257 @@
+{
+  "visita_id": "lucanas_laramatis_1577_1581_khipu_audit",
+  "title": "Repartimiento de Lucanas-Laramatis (Ayacucho): Auditoría por Quipus y Piedritas/Maíz (Juicio de Residencia a Juan Manuel de Anaya, 1577-1581)",
+  "year": "1577-1581",
+  "region": "South-Central Sierra",
+  "valley": "Lucanas / Laramati / Hatun Lucana / Puquio / Aucara",
+  "repartimiento": "Repartimiento de Lucanas-Laramatis (ayllus: Ananlucanas, Lurinlucanas, Laramatis; encomendero don Pedro de Córdoba)",
+  "source_file": "data/raw/visitas/el_quipu_colonial_2013/el_quipu_colonial_2013_djvu.txt",
+  "source_url": "https://archive.org/details/aa.-vv.-el-quipu-colonial.-estudios-y-materiales-2013",
+  "source_citation": "Curatola Petrocchi, Marco & José Carlos de la Puente Luna (2013). 'Contar concertando: quipus, piedritas y escritura en los Andes coloniales', in El quipu colonial (Lima: PUCP), Anexos pp. 233-243 (Juicio de Residencia a Juan Manuel de Anaya, Aucara 1581, ff. 1086r-1097v).",
+  "verification_tier": "verbatim_folio_checksum_verified",
+  "units": [
+    {
+      "name": "Pagos en Plata del Primer Año de la Nueva Tasa (Andrés de Vega, ff. 1086v-1087r)",
+      "category": "khipu_silver_account",
+      "year": 1578,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "plata_total_pesos": 3333.583333,
+        "dona_teresa_encomendera_pesos": 2069.75,
+        "oficiales_reales_guamanga_pesos": 530,
+        "cura_pero_gonzales_pesos": 100,
+        "cura_cristobal_mendes_pesos": 300,
+        "corregidor_andres_vega_salario_pesos": 333.833333
+      },
+      "folio": "f. 1086v-1087r",
+      "sub_units": []
+    },
+    {
+      "name": "Cuenta de las 24 Barras de Plata Ensayadas y Quinto Real (Corregidor Anaya, ff. 1087v-1090v)",
+      "category": "khipu_silver_assay",
+      "year": 1579,
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "barras_ensayadas_23_pesos": 5834.645833,
+        "barra_local_1_pesos": 304.5,
+        "total_24_barras_bruto_pesos": 6139.145833,
+        "quinto_4_barras_neto_pesos": 1135.21875,
+        "entregado_anaya_neto_pesos": 5003.927083,
+        "libramiento_tesorero_guamanga_pesos": 705.25,
+        "reales_primeros_3_tercios_pesos": 3065.166667,
+        "barras_ultimos_3_tercios_5barras_pesos": 1533.052083,
+        "reales_ultimos_3_tercios_pesos": 9464.427083
+      },
+      "folio": "f. 1087v-1090v",
+      "sub_units": []
+    },
+    {
+      "name": "Cuenta de Carneros de la Tierra — 6 Tercios (3 Años, 275 carneros/tercio = 1,650 total; ff. 1091v, 1096r-1097v)",
+      "category": "khipu_livestock_tribute",
+      "year": "1578-1581",
+      "tributarios": null,
+      "total_pop": null,
+      "tribute_items": {
+        "carneros_total_6_tercios": 1650,
+        "carneros_en_especie_peticion": 1294,
+        "carneros_en_plata_peticion": 356,
+        "carneros_en_especie_declaracion_7sep": 997,
+        "carneros_en_plata_declaracion_7sep": 653,
+        "tasa_por_carnero_pesos_ensayados": 2,
+        "libramiento_indebido_carneros_pesos": 323.5
+      },
+      "folio": "f. 1091v, 1096r-1097v",
+      "sub_units": [
+        {
+          "name": "1er Tercio",
+          "category": "tercio",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "carneros_especie": 274,
+            "carneros_plata_yungas": 1,
+            "carneros_total": 275
+          },
+          "sub_units": []
+        },
+        {
+          "name": "2o Tercio",
+          "category": "tercio",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "carneros_especie": 274,
+            "carneros_plata_yungas": 1,
+            "carneros_total": 275
+          },
+          "sub_units": []
+        },
+        {
+          "name": "3er Tercio",
+          "category": "tercio",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "carneros_especie": 0,
+            "carneros_plata": 275,
+            "carneros_total": 275
+          },
+          "sub_units": []
+        },
+        {
+          "name": "4o Tercio",
+          "category": "tercio",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "carneros_especie": 274,
+            "carneros_plata_yungas": 1,
+            "carneros_total": 275
+          },
+          "sub_units": []
+        },
+        {
+          "name": "5o Tercio",
+          "category": "tercio",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "carneros_especie": 275,
+            "carneros_plata": 0,
+            "carneros_total": 275
+          },
+          "sub_units": []
+        },
+        {
+          "name": "6o Tercio",
+          "category": "tercio",
+          "tributarios": null,
+          "total_pop": null,
+          "tribute_items": {
+            "carneros_especie": 197,
+            "carneros_plata": 78,
+            "carneros_total": 275
+          },
+          "sub_units": []
+        }
+      ]
+    }
+  ],
+  "grand_totals": {
+    "year1_silver_pesos_exact": 3333.583333,
+    "bars24_gross_pesos_exact": 6139.145833,
+    "bars24_net_after_quinto_exact": 5003.927083,
+    "carneros_6_tercios_exact": 1650,
+    "three_principal_ayllus": [
+      "Ananlucanas (Atunlucana)",
+      "Lurinlucanas (Puquio / Saysa)",
+      "Laramatis (San Salvador / Santa Cruz)"
+    ],
+    "arith_verified": true,
+    "checksum_note": "ALL 3 subsystems verify to the single grano (1/96 peso) and single llama: Y1 = 3,333p 4t 8gr; 24 bars = 5,834p 5t 2gr + 304p 4t = 6,139p 1t 2gr minus 1,135p 1t 9gr = 5,003p 7t 5gr; Carneros = 6*275 = 1,650 (1,294+356 = 997+653 = 1,650)."
+  },
+  "vectors": [
+    {
+      "label": "Lucanas_Year1_silver_disbursements_pesos",
+      "unit": "pesos_ensayados",
+      "values": [
+        {
+          "name": "Doña Teresa (encomendera, 2069p 6t)",
+          "value": 2069.75
+        },
+        {
+          "name": "Oficiales Reales Huamanga (530p)",
+          "value": 530
+        },
+        {
+          "name": "Padre Pero Gonzales, Nombre de Jesús (100p)",
+          "value": 100
+        },
+        {
+          "name": "Padre Cristóbal Mendes, Laramati (300p)",
+          "value": 300
+        },
+        {
+          "name": "Andrés de Vega, salario corregidor (333p 6t 8gr)",
+          "value": 333.833333
+        }
+      ],
+      "stated_total": 3333.583333,
+      "computed_sum": 3333.583333,
+      "checksum_exact": true,
+      "notes": "Marginal sum '3U 333 po 4[t 8gr]' matches sum of 5 disbursements to exact grano."
+    },
+    {
+      "label": "Lucanas_6_tercios_carneros_in_kind",
+      "unit": "carneros_de_la_tierra",
+      "values": [
+        {
+          "name": "1er Tercio",
+          "value": 274
+        },
+        {
+          "name": "2o Tercio",
+          "value": 274
+        },
+        {
+          "name": "3er Tercio",
+          "value": 0
+        },
+        {
+          "name": "4o Tercio",
+          "value": 274
+        },
+        {
+          "name": "5o Tercio",
+          "value": 275
+        },
+        {
+          "name": "6o Tercio",
+          "value": 197
+        }
+      ],
+      "stated_total": 1294,
+      "computed_sum": 1294,
+      "checksum_exact": true,
+      "notes": "Petition of 9 Sept 1581 (ff. 1096r-1097r); paired with cash equivalents [1, 1, 275, 1, 0, 78] = 356 -> 1,650 total."
+    },
+    {
+      "label": "Lucanas_6_tercios_carneros_cash_commuted",
+      "unit": "carneros_commuted_to_silver",
+      "values": [
+        {
+          "name": "1er Tercio (yungas)",
+          "value": 1
+        },
+        {
+          "name": "2o Tercio (yungas)",
+          "value": 1
+        },
+        {
+          "name": "3er Tercio (en reales)",
+          "value": 275
+        },
+        {
+          "name": "4o Tercio (yungas)",
+          "value": 1
+        },
+        {
+          "name": "5o Tercio",
+          "value": 0
+        },
+        {
+          "name": "6o Tercio (en reales)",
+          "value": 78
+        }
+      ],
+      "stated_total": 356,
+      "computed_sum": 356,
+      "checksum_exact": true,
+      "notes": "Complementary vector to in-kind deliveries; each tercio sums to exactly 275."
+    }
+  ],
+  "valley_cluster": "Lucanas / Laramati / Hatun Lucana / Puquio / Aucara (South-Central Sierra)",
+  "granularity_type": "transcribed_colonial_khipu_multi_vector"
+}
