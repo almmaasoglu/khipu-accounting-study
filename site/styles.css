@@ -1,55 +1,44 @@
 /* ==========================================================================
    Editorial Research Design System
-   Modeled after institutional long-form research typography & warm ivory surfaces
+   Clean single-surface ivory typography & minimalist figure cards
    ========================================================================== */
 
 :root {
-  /* Warm Ivory / Slate Neutral Scale */
   --bg-surface: #ffffff;
   --bg-primary: #faf9f5;
   --bg-secondary: #f5f4ed;
   --bg-tertiary: #f0eee6;
   --bg-quaternary: #e8e6dc;
 
-  /* Foreground Ink Hierarchy */
   --fg-primary: #141413;
   --fg-secondary: #30302e;
   --fg-tertiary: #5e5d59;
   --fg-quaternary: #87867f;
 
-  /* Borders & Rules */
   --border-primary: #c2c0b6;
   --border-secondary: #dedcd1;
-  --border-chart: #d1cfc5;
+  --border-chart: #d9d7cc;
 
-  /* Brand & Chart Accents */
   --clay: #d97757;
   --clay-dark: #c6613f;
   --peach: #ebc9b7;
   --olive: #788c5d;
-  --matcha: #ced6bf;
   --mineral: #629987;
-  --cactus: #bcd1ca;
   --sky: #6a9bcc;
-  --cloud: #c5d3e0;
   --plum: #827dbd;
-  --heather: #cbcadb;
-  --ochre: #d4902a;
-  --ochre-soft: #f0d7a8;
+  --ochre: #cf8a24;
   --muted-bar: #b0aea5;
 
-  /* Typography */
   --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
 
-  /* Grid & Rhythm */
-  --reading-max: 680px;
+  --reading-max: 660px;
   --grid-max: 1480px;
   --grid-gutter: 16px;
   --grid-margin: 24px;
   --nav-h: 56px;
-  --bar-h: 52px;
+  --bar-h: 50px;
 }
 
 @media (min-width: 768px) {
@@ -97,7 +86,7 @@ a {
 }
 
 /* ==========================================================================
-   Top Navigation & Mobile Chapter Bar
+   Top Navigation & Compact Chapter Bar (< 1280px)
    ========================================================================== */
 
 .site-nav {
@@ -133,14 +122,6 @@ a {
   color: var(--fg-primary);
 }
 
-.brand-glyph {
-  width: 18px;
-  height: 18px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-
 .nav-links {
   display: flex;
   align-items: center;
@@ -159,18 +140,16 @@ a {
 }
 
 .nav-pill {
-  padding: 6px 12px;
+  padding: 5px 12px;
   border-radius: 999px;
   border: 1px solid var(--border-primary);
   color: var(--fg-primary) !important;
   font-weight: 500;
-  background: var(--bg-primary);
-  transition: background 140ms ease, border-color 140ms ease;
+  transition: background 140ms ease;
 }
 
 .nav-pill:hover {
   background: var(--bg-tertiary);
-  border-color: var(--fg-primary);
 }
 
 @media (max-width: 640px) {
@@ -179,7 +158,6 @@ a {
   }
 }
 
-/* Compact Chapter Bar (< 1360px, mirroring Anthropic's .f4L05W_Bar) */
 .chapter-bar {
   position: sticky;
   top: var(--nav-h);
@@ -261,9 +239,9 @@ a {
   right: 0;
   background: var(--bg-primary);
   border-bottom: 1px solid var(--border-primary);
-  padding: 12px var(--grid-margin) 18px;
+  padding: 10px var(--grid-margin) 16px;
   display: none;
-  box-shadow: 0 12px 32px rgba(20, 20, 19, 0.06);
+  box-shadow: 0 12px 28px rgba(20, 20, 19, 0.06);
 }
 
 .chapter-bar.is-open .chapter-dropdown {
@@ -292,13 +270,13 @@ a {
 }
 
 /* ==========================================================================
-   Hero Header (Calm Editorial Serif — No WebGL)
+   Hero
    ========================================================================== */
 
 .article-hero {
   max-width: var(--grid-max);
   margin: 0 auto;
-  padding: clamp(52px, 7vw, 100px) var(--grid-margin) clamp(36px, 4.5vw, 56px);
+  padding: clamp(56px, 7.5vw, 108px) var(--grid-margin) clamp(36px, 4.5vw, 56px);
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   column-gap: var(--grid-gutter);
@@ -333,23 +311,14 @@ a {
   font-family: var(--font-sans);
   font-size: 13px;
   color: var(--fg-tertiary);
-  letter-spacing: 0.01em;
   margin: 0 0 20px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-}
-
-.hero-eyebrow-sep {
-  color: var(--border-primary);
 }
 
 .article-hero h1 {
   font-family: var(--font-serif);
-  font-size: clamp(38px, 4.8vw, 64px);
+  font-size: clamp(40px, 4.8vw, 66px);
   font-weight: 400;
-  line-height: 1.06;
+  line-height: 1.05;
   letter-spacing: -0.025em;
   color: var(--fg-primary);
   margin: 0 0 24px;
@@ -358,15 +327,15 @@ a {
 
 .hero-dek {
   font-family: var(--font-serif);
-  font-size: clamp(19px, 1.7vw, 22px);
-  line-height: 1.46;
+  font-size: clamp(19px, 1.65vw, 21.5px);
+  line-height: 1.48;
   color: var(--fg-secondary);
   margin: 0;
   max-width: 44ch;
 }
 
 /* ==========================================================================
-   Main 12-Column Article Grid
+   Main 12-Column Editorial Grid
    ========================================================================== */
 
 .article-shell {
@@ -385,7 +354,7 @@ a {
   }
 }
 
-/* Left Sticky Desktop TOC (>= 1360px) */
+/* Left Sticky Desktop TOC (>= 1280px) */
 .toc-rail {
   display: none;
 }
@@ -401,15 +370,6 @@ a {
   }
 }
 
-.toc-heading {
-  font-size: 11.5px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--fg-quaternary);
-  margin: 0 0 14px;
-  font-weight: 600;
-}
-
 .toc-list {
   list-style: none;
   margin: 0;
@@ -423,7 +383,7 @@ a {
   display: flex;
   align-items: baseline;
   gap: 10px;
-  padding: 6px 0 6px 10px;
+  padding: 5px 0 5px 10px;
   margin-left: -10px;
   border-left: 1.5px solid transparent;
   font-size: 13px;
@@ -450,36 +410,28 @@ a {
   flex-shrink: 0;
 }
 
-.toc-downloads {
-  margin-top: 24px;
-  padding-top: 18px;
+.toc-links {
+  margin-top: 22px;
+  padding-top: 16px;
   border-top: 1px solid var(--border-secondary);
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.toc-dl-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 8px 12px;
-  border-radius: 6px;
-  border: 1px solid var(--border-secondary);
-  background: var(--bg-secondary);
+.toc-links a {
   font-size: 12.5px;
-  font-weight: 500;
+  color: var(--fg-tertiary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--border-primary);
+}
+
+.toc-links a:hover {
   color: var(--fg-primary);
-  text-decoration: none;
-  transition: background 140ms ease, border-color 140ms ease;
 }
 
-.toc-dl-btn:hover {
-  background: var(--bg-tertiary);
-  border-color: var(--border-primary);
-}
-
-/* Metadata Rail (Above prose <1280px, floating right rail >=1280px) */
+/* Metadata Rail */
 .meta-rail {
   grid-column: 1 / -1;
   margin-bottom: 36px;
@@ -519,7 +471,6 @@ a {
   .meta-row {
     grid-template-columns: 1fr;
     gap: 2px;
-    padding: 10px 0;
   }
 }
 
@@ -534,7 +485,7 @@ a {
 }
 
 /* ==========================================================================
-   Reading Column & Long-Form Serif Typography
+   Reading Column & Calm Serif Prose
    ========================================================================== */
 
 .reading-col {
@@ -587,7 +538,7 @@ a {
 }
 
 .reading-col ul.findings-list {
-  margin: 16px 0 32px;
+  margin: 14px 0 32px;
   padding-left: 22px;
 }
 
@@ -602,9 +553,9 @@ a {
 
 .reading-col h2 {
   font-family: var(--font-sans);
-  font-size: clamp(22px, 2vw, 27px);
+  font-size: clamp(22px, 1.9vw, 26px);
   font-weight: 700;
-  line-height: 1.22;
+  line-height: 1.24;
   letter-spacing: -0.02em;
   color: var(--fg-primary);
   margin: 56px 0 22px;
@@ -615,24 +566,6 @@ a {
   .reading-col h2 {
     scroll-margin-top: calc(var(--nav-h) + 32px);
   }
-}
-
-.reading-col h3 {
-  font-family: var(--font-sans);
-  font-size: 16.5px;
-  font-weight: 600;
-  line-height: 1.35;
-  color: var(--fg-primary);
-  margin: 32px 0 12px;
-}
-
-.reading-col code {
-  font-family: var(--font-mono);
-  font-size: 0.84em;
-  background: var(--bg-tertiary);
-  padding: 0.12em 0.36em;
-  border-radius: 4px;
-  color: var(--fg-primary);
 }
 
 /* Inline Footnote Marker Pill */
@@ -661,12 +594,12 @@ sup.fn-ref a:hover {
 }
 
 /* ==========================================================================
-   Wide Media / Figure Breakouts (Anthropic Chart Panel Spec)
+   Minimalist Single-Surface Figures (Zero Nested Boxes)
    ========================================================================== */
 
 .media-col {
   grid-column: 1 / -1;
-  margin: 40px 0 48px;
+  margin: 44px 0 52px;
 }
 
 @media (min-width: 768px) {
@@ -678,7 +611,7 @@ sup.fn-ref a:hover {
 @media (min-width: 1280px) {
   .media-col {
     grid-column: 3 / span 8;
-    margin: 48px 0 56px;
+    margin: 52px 0 60px;
   }
 
   .media-col.media-pair {
@@ -690,11 +623,12 @@ sup.fn-ref a:hover {
   margin: 0;
 }
 
+/* Single hairline card matching Anthropic's ._3ia3wq_panel */
 .fig-panel {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-secondary);
-  border-radius: 6px;
-  padding: 22px 24px 20px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-chart);
+  border-radius: 4px;
+  padding: 24px 26px 22px;
 }
 
 @media (max-width: 640px) {
@@ -708,8 +642,8 @@ sup.fn-ref a:hover {
   flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: 8px 16px;
-  margin-bottom: 6px;
+  gap: 6px 16px;
+  margin-bottom: 10px;
 }
 
 .fig-title {
@@ -724,38 +658,29 @@ sup.fn-ref a:hover {
 .fig-stat {
   font-family: var(--font-sans);
   font-size: 13px;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--fg-tertiary);
   font-variant-numeric: tabular-nums;
 }
 
-.fig-subtitle {
-  font-family: var(--font-sans);
-  font-size: 14px;
-  line-height: 1.45;
-  color: var(--fg-tertiary);
-  margin: 0 0 14px;
-}
-
-/* Interactive Filterable Legend Row (._3ia3wq_legendRow) */
+/* Flat, borderless Anthropic legend row */
 .fig-legend {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px 10px;
-  margin-bottom: 14px;
+  gap: 8px 18px;
+  margin-bottom: 18px;
   font-family: var(--font-sans);
-  font-size: 12px;
+  font-size: 12.5px;
   color: var(--fg-tertiary);
 }
 
 .legend-item {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 3px 7px 3px 6px;
-  border-radius: 999px;
-  border: 1px solid transparent;
+  gap: 6px;
+  padding: 0;
+  border: 0;
   background: transparent;
   font-family: inherit;
   font-size: inherit;
@@ -764,37 +689,26 @@ sup.fn-ref a:hover {
 
 button.legend-item {
   cursor: pointer;
-  transition: background 120ms ease, border-color 120ms ease, opacity 120ms ease;
+  transition: color 120ms ease, opacity 120ms ease;
 }
 
 button.legend-item:hover {
-  background: var(--bg-secondary);
-  border-color: var(--border-secondary);
   color: var(--fg-primary);
 }
 
 button.legend-item.is-selected {
-  background: var(--bg-secondary);
-  border-color: var(--border-primary);
   color: var(--fg-primary);
   font-weight: 500;
 }
 
 button.legend-item.is-dimmed {
-  opacity: 0.42;
+  opacity: 0.36;
 }
 
 .legend-dot {
-  width: 8px;
-  height: 8px;
+  width: 7.5px;
+  height: 7.5px;
   border-radius: 50%;
-  flex-shrink: 0;
-}
-
-.legend-square {
-  width: 9px;
-  height: 9px;
-  border-radius: 2px;
   flex-shrink: 0;
 }
 
@@ -808,35 +722,6 @@ button.legend-item.is-dimmed {
   display: block;
   width: 100%;
   height: auto;
-}
-
-/* Subtle interactive readout strip at bottom of figure panel */
-.fig-inspector {
-  margin-top: 14px;
-  padding: 11px 14px;
-  border-radius: 5px;
-  background: var(--bg-primary);
-  border: 1px solid var(--border-secondary);
-  font-family: var(--font-sans);
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--fg-secondary);
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 6px 16px;
-}
-
-.fig-inspector strong {
-  color: var(--fg-primary);
-  font-weight: 600;
-}
-
-.fig-inspector-meta {
-  font-family: var(--font-mono);
-  font-size: 11.5px;
-  color: var(--fg-tertiary);
 }
 
 .fig-caption {
@@ -853,58 +738,70 @@ button.legend-item.is-dimmed {
   font-weight: 600;
 }
 
-/* Side-by-side chart pair */
 .pair-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 18px;
+  align-items: stretch;
 }
 
 @media (min-width: 960px) {
   .pair-grid {
-    grid-template-columns: 1.12fr 0.88fr;
+    grid-template-columns: 1.15fr 0.85fr;
   }
 }
 
-/* Video disclosure toggle (clean, understated, not noisy) */
-.video-disclosure {
-  margin-top: 14px;
-  border-top: 1px solid var(--border-secondary);
-  padding-top: 12px;
+.pair-grid .fig-panel {
+  display: flex;
+  flex-direction: column;
 }
 
-.video-disclosure summary {
-  font-family: var(--font-sans);
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--fg-tertiary);
-  cursor: pointer;
-  list-style: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  user-select: none;
+.pair-grid .fig-svg-wrap {
+  margin-top: auto;
 }
 
-.video-disclosure summary::-webkit-details-marker {
-  display: none;
-}
-
-.video-disclosure summary:hover {
-  color: var(--fg-primary);
-}
-
-.video-disclosure video {
-  display: block;
-  width: 100%;
-  margin-top: 12px;
+/* Lightweight floating hover tooltip (zero resting UI clutter) */
+.chart-tooltip {
+  position: fixed;
+  z-index: 90;
+  max-width: 310px;
+  padding: 10px 13px;
   border-radius: 5px;
-  border: 1px solid var(--border-secondary);
-  background: #141413;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-primary);
+  box-shadow: 0 8px 24px rgba(20, 20, 19, 0.08);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  line-height: 1.48;
+  color: var(--fg-secondary);
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 110ms ease, transform 110ms ease;
+}
+
+.chart-tooltip.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.chart-tooltip strong {
+  color: var(--fg-primary);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 3px;
+}
+
+.chart-tooltip-meta {
+  display: block;
+  margin-top: 5px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--fg-tertiary);
 }
 
 /* ==========================================================================
-   Editorial Code / Citation Container & End-Matter
+   End-Matter: Clean Code / Citation, Contributors, Footnotes
    ========================================================================== */
 
 .code-card {
@@ -919,7 +816,7 @@ button.legend-item.is-dimmed {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 10px 16px;
+  padding: 9px 16px;
   background: var(--bg-primary);
   border-bottom: 1px solid var(--border-secondary);
   font-family: var(--font-sans);
@@ -935,9 +832,8 @@ button.legend-item.is-dimmed {
   background: var(--bg-primary);
   border: 1px solid var(--border-primary);
   border-radius: 5px;
-  padding: 4px 10px;
+  padding: 3px 10px;
   cursor: pointer;
-  transition: background 120ms ease;
 }
 
 .copy-btn:hover {
@@ -955,60 +851,14 @@ button.legend-item.is-dimmed {
   color: var(--fg-primary);
 }
 
-/* Downloads list */
-.download-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 10px;
-  margin: 16px 0 24px;
-}
-
-@media (min-width: 640px) {
-  .download-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-.download-item {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  padding: 13px 15px;
-  border-radius: 6px;
-  border: 1px solid var(--border-secondary);
-  background: var(--bg-surface);
-  text-decoration: none !important;
-  transition: border-color 140ms ease, background 140ms ease;
-}
-
-.download-item:hover {
-  border-color: var(--border-primary);
-  background: var(--bg-secondary);
-}
-
-.download-item-title {
-  font-family: var(--font-sans);
-  font-size: 13.5px;
-  font-weight: 600;
-  color: var(--fg-primary);
-}
-
-.download-item-desc {
-  font-family: var(--font-sans);
-  font-size: 12.5px;
-  color: var(--fg-tertiary);
-}
-
-/* Contributors italic editorial block */
 .contributors-prose {
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: 16px;
+  font-size: 16.5px;
   line-height: 1.62;
   color: var(--fg-secondary);
 }
 
-/* End-matter Footnotes with crisp 1px #141413 top rule */
 .footnotes-section {
   margin-top: 64px;
   padding-top: 28px;
@@ -1023,7 +873,7 @@ button.legend-item.is-dimmed {
 .footnotes-list {
   margin: 0;
   padding-left: 20px;
-  max-width: 620px;
+  max-width: 600px;
 }
 
 .footnotes-list li {
@@ -1050,14 +900,8 @@ button.legend-item.is-dimmed {
   color: var(--fg-primary) !important;
 }
 
-/* Interactive SVG hover affordances */
 .interactive-node {
   cursor: pointer;
-  transition: opacity 120ms ease;
-}
-
-.interactive-node:hover {
-  opacity: 0.92;
 }
 
 .site-footer {

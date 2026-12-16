@@ -22,6 +22,6 @@ Before we finalize a public preprint, I wanted to ask whether either `KH0118 ↔
 Our full audit tables and verification scripts are here: [Link to live research essay / GitHub repo].
 
 Warmly,  
-[Your Name]  
+Alim Maasoglu  
 [Affiliation / Independent Researcher]  
 [Contact Email]

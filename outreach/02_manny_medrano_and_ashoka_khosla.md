@@ -31,6 +31,6 @@ Could you let me know if either `VA42527 ↔ VA 66837` or `UR278 → UR266/UR275
 The full audit write-up and reproducible scripts are here: [Link to live research essay / GitHub repo].
 
 Warm regards,  
-[Your Name]  
+Alim Maasoglu  
 [Affiliation / Independent Researcher]  
 [Contact Email]

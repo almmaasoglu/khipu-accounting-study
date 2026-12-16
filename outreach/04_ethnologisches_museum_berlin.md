@@ -29,7 +29,7 @@ A summary table and full verification notes are available here: [Link to live re
 Thank you very much for your time and assistance.
 
 Sincerely,  
-[Your Name]  
+Alim Maasoglu  
 [Affiliation / Independent Researcher]  
 [Contact Email]
 
@@ -58,6 +58,6 @@ Eine kompakte Übersichtstabelle sowie die vollständigen Prüfprotokolle finden
 Für Ihre Zeit und freundliche Mühe danke ich Ihnen herzlich.
 
 Mit freundlichen Grüßen  
-[Your Name]  
+Alim Maasoglu  
 [Institution / Unabhängige Forschung]  
 [E-Mail-Adresse]

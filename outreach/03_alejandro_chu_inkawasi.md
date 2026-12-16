@@ -35,7 +35,7 @@ Before we finalize a preprint, may I ask:
 Full group-by-group reconciliation tables and code are available here: [Link to live research essay / GitHub repo].
 
 With sincere thanks and respect for your work at Inkawasi,  
-[Your Name]  
+Alim Maasoglu  
 [Affiliation / Independent Researcher]  
 [Contact Email]
 
@@ -72,6 +72,6 @@ Las tablas completas de conciliación grupo por grupo y los scripts de verificac
 Le agradezco de antemano su tiempo y su valiosa labor en el estudio de Inkawasi.
 
 Atentamente,  
-[Your Name]  
+Alim Maasoglu  
 [Afiliación / Investigador independiente]  
 [Correo electrónico]

@@ -25,7 +25,7 @@ Full reproducible verification scripts and audit tables are available here: [Lin
 Thank you for your time and for making this dataset openly available to the field.
 
 Best regards,  
-[Your Name]  
+Alim Maasoglu  
 [Affiliation / Independent Researcher]  
 [Contact Email]
 
