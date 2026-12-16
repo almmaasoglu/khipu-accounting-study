@@ -2,7 +2,7 @@
 
 **Live Research Monograph:** https://almmaasoglu.github.io/khipu-accounting-study/  
 **Repository:** https://github.com/almmaasoglu/khipu-accounting-study  
-**Directed by:** Alim Maasoglu · **Agents:** Gemini 4 Neon & GPT-6.3-Astra
+**Directed by:** [Alim Maasoglu](https://x.com/almmaasoglu) · **Agents:** Gemini 4 Neon & GPT-6.3-Astra
 
 An open, reproducible computational archaeology study and editorial monograph examining 619 Andean knotted-cord records (*khipus*) from the [Open Khipu Repository](https://github.com/khipulab/open-khipu-repository) (`4039ca5`) against 3,722 colonial Peruvian census/tribute views and across all 364,212 directed inter-khipu pairs.
 

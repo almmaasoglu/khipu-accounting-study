@@ -929,3 +929,15 @@ button.legend-item.is-dimmed {
   justify-content: space-between;
   gap: 12px;
 }
+
+.site-footer a {
+  color: var(--fg-tertiary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--border-primary);
+  transition: color 140ms ease;
+}
+
+.site-footer a:hover {
+  color: var(--fg-primary);
+}
