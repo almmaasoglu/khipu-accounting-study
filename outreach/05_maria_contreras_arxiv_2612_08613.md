@@ -1,27 +1,18 @@
-# Outreach 05 — Maria Contreras (`arXiv:2612.08613`)
+# Outreach 05: Maria Contreras (arXiv:2612.08613)
 
-**To:** Maria Contreras  
-**Subject:** Two complementary inter-khipu accounting links & real-ledger corroboration of dark-dye breakage bias (`arXiv:2612.08613`)
+**To:** Maria Contreras (author of *Parallel Ledgers and Damaged Signs in a Digital Khipu Corpus*, arXiv:2612.08613)  
+**Subject:** Two more OKR pairs + dark-brown breakage corroboration on KH0471 and KH0514
 
 Hi Maria,
 
-I just finished reading your December 2026 paper, *"Parallel Ledgers and Damaged Signs in a Digital Khipu Corpus: Detecting Inter-Museum Paired Khipus and Dark-Dye Breakage Bias Across 711 Records"* (`arXiv:2612.08613`), and exploring your `Disentangle-Lab/khipu-semantic-alignment` repository. Congratulations on a remarkably crisp, reproducible study—in particular, your quantitative demonstration of the +24.35 percentage-point dark-brown breakage excess and your argument that broken dark-dyed cords must be modeled as missing physical tokens rather than structural zeros immediately sharpened how we audited our own results.
+I just read your December preprint (`arXiv:2612.08613`) while directing an automated inter-khipu sweep over the Open Khipu Repository (`khipu.db`, v2.1.0), and your dark-dye hydrolysis breakage finding was a huge help for interpreting our results.
 
-Using a complementary automated inter-khipu alignment and auditing pipeline over OKR `khipu.db` (v2.1.0 / commit `4039ca5`), we surfaced **two additional accounting relationships that did not appear in your Table 1**—not as any shortcoming of your Smith–Waterman pendant-stream sweep, but simply because both require structural projections beyond 1-to-1 pendant streams (mapping a 21-cord summary against 1-in-8 cluster headers, and summing 9-cord feeder clusters against target leaders):
+We used your Table 1 pairs (including the Berlin KH0192/KH0469/KH0470 group) as prior exclusions and surfaced two additional accounting links that did not appear in Table 1, both of which ended up backing up your dark-dye breakage thesis directly:
 
-1. **Berlin Pair — `KH0118` (`AS104` / `VA42527`, Pachacamac) ↔ `KH0471` (`UR234`, `VA 66837`, Berlin unprovenanced).** Two physically distinct Berlin objects (`21` monochrome white cords on a `55.5 cm` Z-twist primary vs. `98` multicolored cords in `14` clusters on a `78.0 cm` S-twist primary). All `14` four-digit cords of `KH0118` (`ord 8–21`) map sequentially onto `KH0471`: first as the `10` cluster headers of Clusters 1–10 (`7` exact matches: `2007, 2080, 2247, 2578, 3419, 3159, 1407`, plus a physical `3102/3012` 1-tier shift and broken stubs `#41` and `#73`), and then mirrored position-for-position across Clusters 11–12 (`5+5` white cords adding exact matches `3159, 1407, 1385`, exact surviving prefixes on broken cords, and exposing two OKR cm-tier coding errors on `#82` and `#87`). Under a leave-out empirical 4-digit cluster-head null, Clusters 1–10 alone clear a `53.17M` Bonferroni correction (`p ≤ 2.28 × 10⁻¹⁵`).
-2. **Inkawasi Triad (extending your Family `F11`) — `KH0517` (`UR278`, UE 16) → `KH0502` (`UR266`, UE 12) & `KH0514` (`UR275`, UE 19).** All `21` consecutive data groups of `KH0517` (`G1–G20` and `G22`, separated by the single-cord divider `G21`) sum in strict order to the cluster leaders of `KH0502`/`KH0514`: `11` exact matches (`3618, 1506, 1384, 2919, 2089, 1842, 1876, 2229, 4273, 2950, 1278`), `4` off-by-1 groups tied to physical `L+E(1)` compound knots (`G14, G18, G20, G22`), `4` shortfalls matched by broken stubs or `CORD_NOTES='untied'`, and `2` exact hundreds offsets (`G13: −100`, `G19: +300`). Under a leave-out 4-digit head null, `KH0517 → KH0502` clears full `53.17M` Bonferroni at `p ≤ 6.40 × 10⁻¹³` (`k=10` heads) / `≤ 5.78 × 10⁻¹⁵` (`k=11`).
+1. Berlin KH0118 (VA42527, Pachacamac) and KH0471 (VA 66837, unprovenanced): 7 exact 4-digit header matches (2007, 2080, 2247, 2578, 3419, 3159, 1407), a 3102/3012 tier shift, 2 broken header stubs, and a 10-cord mirror in Clusters 11 and 12 (which also flags two cm-height decimal-tier coding slips in OKR on #82 and #87). On KH0471, 10 of 10 `KB`-bearing Level-1 cords (all position-4 dark-brown followers) are broken (9 stripped to 3 to 8 cm stubs), compared with 16 of 70 (22.9%) white cords.
+2. Inkawasi KH0517 (UR278, UE 16) feeding KH0502 (UR266) and KH0514 (UR275): 11 exact 9-cord group sums in order (3618, 1506, ..., 1278). When we added KH0514's 13 Level-2 subsidiaries, all intact clusters closed to exact zero, while 6 of 7 `KB` Level-2 subsidiaries were broken and sat directly on the four remaining negative accounting gaps (Cl 5: -10, Cl 6: -10, Cl 7: -44, Cl 12: -12).
 
-What struck me most—and the main reason I wanted to write—is how **both of these real accounting systems independently corroborate your dark-dye breakage thesis right on the arithmetic balances**:
+I wanted to share this with you before posting publicly in case either link is already on your radar, and to say how cleanly your dark-dye breakage result explained those exact KH0514 shortfalls. Everything (raw SQLite checks, interactive figures, and code) is up here: [LIVE_SITE_URL].
 
-- **On `KH0471` (`VA 66837`), Clusters 1–10:** Every 8-cord cluster places a dark-brown cord at **position 4** (`ord 4, 12, 20, 28, 36, 44, 52, 60, 68, 76`: `8× KB:MB`, `1× KB:AB`, `1× MB`). **All `10/10` are broken (`TERMINATION='B'`)**, with `9/10` snapped to `3–8 cm` stubs completely above the knot tiers (only `ord 4`, `30 cm`, retains a partial `90`). Across all `98` Level-1 cords of `KH0471`, **`10/10` (`100%`) of `KB`-bearing cords** (`9/9 KB:MB`, `1/1 KB:AB`) and **`7/10` (`70%`) of `MB` cords** are broken, compared to only **`16/70` (`22.9%`) of white (`W`) cords**. Treating those 9 unknotted dark-brown stubs as zeros would systematically corrupt any column sum or cluster-partition analysis of `KH0471`.
-- **On `KH0514` (`UR275`, your Family `F11`):** When we tested whether `KH0514`'s Level-1 followers sum back to the `KH0517`-verified cluster leaders, L1 cords alone left puzzling small shortfalls across `KH0514` Clusters `2–7` and `12` (`Cl. 2: −20`, `Cl. 3: −11`, `Cl. 4: −34`, `Cl. 5: −10`, `Cl. 6: −10`, `Cl. 7: −44`, `Cl. 12: −12`). Once we incorporated `KH0514`'s **`13` Level-2 subsidiaries**, intact lighter-colored cords closed clusters to **exact zero** (`Cl. 3`: `AB` sub `3055957 = 11` closes `−11 → 0`; `Cl. 4`: `D0` sub `3055958 = 34` closes `−34 → 0`, joining `Cl. 8, 10, 16, 17` at `0`). Meanwhile, **`6 of 7` `KB` (dark-brown) subsidiaries are broken**—and the **`5` completely unknotted broken `KB` stubs** (`3055959` on `Cl. 5 #23`, `3055960` on `Cl. 6 #27`, `3055961–3055962` on `Cl. 7 #31–32`, `3055964` on `Cl. 11 #52`, plus broken `MB` stub `3055965` on `Cl. 12 #57`) sit **directly on the exact remaining negative accounting gaps** (`Cl. 5: −10`, `Cl. 6: −10`, `Cl. 7: −44`, `Cl. 12: −12` alongside intact `AB` sub `+9`). It is about as direct a ledger-level confirmation of your dark-dye missing-token thesis as one could hope to see.
-
-Before we finalize a public preprint, I wanted to ask whether either `KH0118 ↔ KH0471` or `KH0517 → KH0502/KH0514` came up in any exploratory work on your side, and to say we would be glad to cross-check notes or cite any upcoming updates to your repository.
-
-Our full audit tables and verification scripts are here: [Link to live research essay / GitHub repo].
-
-Warmly,  
-Alim Maasoglu  
-[Affiliation / Independent Researcher]  
-[Contact Email]
+Best,  
+Alim Maasoglu
