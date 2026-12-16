@@ -16,7 +16,7 @@ If time permits, without requesting any new object handling, could you check two
 1. Does the historical accession register (*Eingangsbuch*) or catalog card for **V A 66837** list a collector, lot, or findspot (*Fundort*), such as Pachacamac or the Central Coast?
 2. If existing reference photographs of **V A 66837** are on file, do cords #82 and #87 (in the two 5-cord all-white clusters near the end) show knots sitting in the lower tens tier (around 18.5 to 19 cm from the primary cord) rather than the hundreds tier (11 to 12.5 cm)?
 
-A short summary of the comparison is available here: [LIVE_SITE_URL]. Thank you very much for any guidance you can share.
+A short interactive summary of the comparison is available here: https://almmaasoglu.github.io/khipu-accounting-study/ (code and full cord tables on GitHub: https://github.com/almmaasoglu/khipu-accounting-study). Thank you very much for any guidance you can share.
 
 Kind regards,  
 Alim Maasoglu
@@ -39,7 +39,7 @@ Sofern es Ihre Zeit ohne neue Objektaushebung erlaubt, wäre ich für eine kurze
 1. Nennt das historische Eingangsbuch oder die Katalogkarte zu **V A 66837** einen Sammler, ein Konvolut oder einen Fundort (etwa Pachacamac oder die Zentralküste)?
 2. Falls bereits Referenzfotos von **V A 66837** vorliegen: Sitzen die Knoten der Schnüre #82 und #87 (in den beiden weißen Fünferclustern nahe dem Ende) optisch im Zehnerbereich (ca. 18,5 bis 19 cm unterhalb der Hauptschnur) statt im Hunderterbereich (11 bis 12,5 cm)?
 
-Eine kurze Übersicht mit den genauen Schnurtabellen finden Sie hier: [LIVE_SITE_URL]. Vielen Dank im Voraus für Ihre Mühe und Unterstützung.
+Eine kurze interaktive Übersicht des Vergleichs finden Sie hier: https://almmaasoglu.github.io/khipu-accounting-study/ (Code und vollständige Schnurtabellen auf GitHub: https://github.com/almmaasoglu/khipu-accounting-study). Vielen Dank im Voraus für Ihre Mühe und Unterstützung.
 
 Mit freundlichen Grüßen  
 Alim Maasoglu

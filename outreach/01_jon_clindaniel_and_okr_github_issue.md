@@ -9,12 +9,12 @@ Hi Dr. Clindaniel,
 
 First, thank you for maintaining the Open Khipu Repository (`khipu.db`, v2.1.0). Having a clean relational database made it possible for an outsider like me to run systematic checks on the corpus.
 
-I directed an automated multi-agent sweep (Gemini and Codex) over `khipu.db` and wanted to flag two things before sharing anything publicly:
+I directed an automated multi-agent sweep (Gemini and Codex) over `khipu.db` and wanted to flag two things before sharing this more widely:
 
 1. Two likely decimal-tier coding slips on KH0471 (VA 66837, UR234): in Clusters 11 and 12, cords #82 (START_POS 18.5 cm) and #87 (START_POS 19.0 cm) sit squarely in the 18 to 19 cm tens band with empty hundreds tiers, yet are coded as 100s (2100 and 2806 instead of 201[x] and 2086). I wrote up a concise GitHub issue with the exact CORD_IDs and SQL query for `khipulab/open-khipu-repository`.
 2. Two inter-khipu accounting links we could not locate in published catalogs or recent sweeps: Berlin KH0118 (VA42527, Pachacamac) matching KH0471 (VA 66837) across 10 headers plus a 10-cord tail mirror, and Inkawasi KH0517 (UR278, UE 16) whose 9-cord group sums match 11 exact 4-digit headers on KH0502 (and 7 on KH0514), with KH0514's Level-2 subsidiaries closing the intact clusters to zero.
 
-Before posting anything publicly, I wanted to ask if either link is already noted in unpublished OKR notes or work in progress, or if I am missing something obvious. All raw SQLite tables, interactive charts, and code are here: [LIVE_SITE_URL].
+Before sharing this more widely, I wanted to ask if either link is already noted in unpublished OKR notes or work in progress, or if I am missing something obvious. The interactive write-up is here: https://almmaasoglu.github.io/khipu-accounting-study/ and the code and raw SQLite audit tables are on GitHub: https://github.com/almmaasoglu/khipu-accounting-study.
 
 No rush at all, and thanks again for making OKR open.
 
@@ -67,4 +67,8 @@ ORDER BY c.CORD_ORDINAL, kc.START_POS;
 
 - **`KH0326` (`UR090`, Santa Valley) ordinal 73 (`CORD_ID = 3021791`, `KNOT_ID = 1040939`):** `TYPE_CODE = 'L'` has `NUM_TURNS = 0.0` alongside `knot_value_type = 6` (`CHANGED_BY = 'gurton'`, `2020-04-15`). Parsers summing `NUM_TURNS` instead of `knot_value_type` lose 6 pesos on the Santa Valley first-column sum (354 vs. 360 across the 133 full groups). Also, ordinal 91 (`CORD_ID = 3021809`) carries `ATTACHMENT_TYPE = 'R'` across its 6 cords in SQLite (giving `69V / 64R` vs. published `70V / 63R`).
 - **`KH0049` (`AS038/HP036`, `MNAAHP3550`):** All 108 Level-1 pendants (367 cords total; 565 L1 cords across 29 khipus) carry `SQL NULL` in `CORD_CLASSIFICATION` rather than an empty string `''`, which can cause strict `CORD_CLASSIFICATION = ''` filters to silently drop ordinary pendants.
+
+### Reference
+- Interactive summary: https://almmaasoglu.github.io/khipu-accounting-study/
+- Reproducible code and audit tables: https://github.com/almmaasoglu/khipu-accounting-study
 ```

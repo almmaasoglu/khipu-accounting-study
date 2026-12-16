@@ -2,8 +2,8 @@
 
 **Auditor:** `neon-redteam-k2k` (Independent Adversarial Audit)
 **Date:** 2026-12-16
-**Target:** `KHP-06B` inter-khipu leads ([khp06b_interkhipu_report.md](file:///Users/alim/.gemini/antigravity/scratch/moonshot-lab/projects/inca-khipu/reports/khp06b_interkhipu_report.md))
-**Raw Data Source:** Direct read-only queries against pinned Open Khipu Repository SQLite database [khipu.db](file:///Users/alim/.gemini/antigravity/scratch/moonshot-lab/projects/inca-khipu/data/raw/open-khipu-repository/data/khipu.db) and [okr-kh-numbers.csv](file:///Users/alim/.gemini/antigravity/scratch/moonshot-lab/projects/inca-khipu/data/raw/open-khipu-repository/data/okr-kh-numbers.csv) (zero reliance on `khipus_canonical.json`).
+**Target:** `KHP-06B` inter-khipu leads ([khp06b_interkhipu_report.md](khp06b_interkhipu_report.md))
+**Raw Data Source:** Direct read-only queries against pinned Open Khipu Repository SQLite database `data/raw/open-khipu-repository/data/khipu.db` (`khipulab/open-khipu-repository@4039ca5`) and `okr-kh-numbers.csv` (zero reliance on `khipus_canonical.json`).
 
 ---
 
@@ -191,7 +191,7 @@ In `KHP-06B`, Astra reported that among the 7 exact `KH0517 → KH0514` matches,
 
 ### 4.1 Why Astra's `role_sensitivity()` Head-Only Test Returned `Head Bonf. = 1`
 
-In [k2k_sweep.py](file:///Users/alim/.gemini/antigravity/scratch/moonshot-lab/projects/inca-khipu/src/matcher/k2k_sweep.py#L1064-L1082), `role_sensitivity()` extracted ONLY the target's observed occupied cluster heads (`heads = [2007, 2080, 3012, 2247, 2578, 3419, 3159, 1407, 2500, 2000]` for `KH0471`, `n = 10`; `n = 29` for `KH0502`; `n = 25` for `KH0514`) and permuted them in place.
+In [k2k_sweep.py](../src/matcher/k2k_sweep.py#L1064-L1082), `role_sensitivity()` extracted ONLY the target's observed occupied cluster heads (`heads = [2007, 2080, 3012, 2247, 2578, 3419, 3159, 1407, 2500, 2000]` for `KH0471`, `n = 10`; `n = 29` for `KH0502`; `n = 25` for `KH0514`) and permuted them in place.
 
 **The fatal flaw:** Conditioning on the exact observed target head multiset **assumes as a given** that two independent khipus ALREADY happen to contain the exact same 7–10 rare 4-digit numbers, and tests ONLY the probability that those pre-matched numbers fall in order! Look at the hard combinatorial floor when multiplied by Astra's full Bonferroni factor `M = 2 × 73 × 604 × 603 = 53,174,952`:
 - **`KH0118 → KH0471` (`10` occupied heads):** Even if **10 out of 10** heads matched perfectly with zero gaps and zero errors, `1 / 10! = 2.7557 × 10⁻⁷`, so `Bonf = 53,174,952 / 10! = 14.65 → 1.0`. Astra's observed `placement_bound` (`1.6534 × 10⁻⁶`) gives `87.92 → 1.0`.

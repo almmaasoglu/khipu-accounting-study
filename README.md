@@ -1,5 +1,9 @@
 # Hidden Ledgers in the Open Khipu Repository
 
+**Live Research Monograph:** https://almmaasoglu.github.io/khipu-accounting-study/  
+**Repository:** https://github.com/almmaasoglu/khipu-accounting-study  
+**Directed by:** Alim Maasoglu · **Agents:** Gemini 4 Neon & GPT-6.3-Astra
+
 An open, reproducible computational archaeology study and editorial monograph examining 619 Andean knotted-cord records (*khipus*) from the [Open Khipu Repository](https://github.com/khipulab/open-khipu-repository) (`4039ca5`) against 3,722 colonial Peruvian census/tribute views and across all 364,212 directed inter-khipu pairs.
 
 ## Headline Findings
@@ -8,9 +12,9 @@ An open, reproducible computational archaeology study and editorial monograph ex
 2. **Inkawasi Unit 20N Three-Tier Storehouse Ledger (`KH0517` → `KH0502` & `KH0514`):** The nine-cord groups of `KH0517` (`UR278`, UE 16) sum into eleven exact four-digit leaders on `KH0502` (`UR266`, UE 12) and seven on `KH0514` (`UR275`, UE 19) (`Bonferroni p ≤ 5.78 × 10⁻¹⁵`; 200,000-shuffle boundary randomization max random `3/17` vs. observed `11/17`). All 21 consecutive data groups reconcile physically, and incorporating `KH0514`’s 13 Level-2 subsidiary cords closes the storehouse accounts to zero.
 3. **287-Million-Hypothesis Colonial Census Baseline (`KHP-06A`):** Across 604 eligible khipus, 78 multi-khipu bundles, and 3,722 colonial views (1532–1694), no new physical khipu ↔ Spanish *visita* match survives multiple-testing and round-number controls (`0` Bonferroni/BH survivors).
 
-## Preview the Editorial Research Website
+## Live Site & Local Preview
 
-The static website in [`site/`](site/) requires no build step and deploys directly to GitHub Pages or Vercel:
+The editorial research monograph is published via GitHub Pages at **https://almmaasoglu.github.io/khipu-accounting-study/**. To preview [`site/`](site/) locally without any build step:
 
 ```bash
 python3 -m http.server -d site 8080

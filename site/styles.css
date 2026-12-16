@@ -484,6 +484,18 @@ a {
   color: var(--fg-tertiary);
 }
 
+.meta-row dd a {
+  color: var(--fg-tertiary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--border-primary);
+  transition: color 140ms ease;
+}
+
+.meta-row dd a:hover {
+  color: var(--fg-primary);
+}
+
 /* ==========================================================================
    Reading Column & Calm Serif Prose
    ========================================================================== */

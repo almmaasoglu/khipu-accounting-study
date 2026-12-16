@@ -8,6 +8,7 @@
     name="description"
     content="An automated multi-agent audit of 619 Andean knotted-cord records uncovers two previously unlinked Inca accounting hierarchies, exposes two database coding errors, and establishes a 287-million-hypothesis colonial baseline."
   />
+  <link rel="canonical" href="https://almmaasoglu.github.io/khipu-accounting-study/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -36,6 +37,7 @@
         <a class="nav-hide-sm" href="#inkawasi-triad">Inkawasi Triad</a>
         <a class="nav-hide-sm" href="#statistics">Statistics</a>
         <a class="nav-hide-sm" href="#agent-team">Agent Study</a>
+        <a href="https://github.com/almmaasoglu/khipu-accounting-study" target="_blank" rel="noopener">GitHub</a>
         <a class="nav-pill" href="#downloads">Downloads</a>
       </div>
     </div>
@@ -93,8 +95,9 @@
         <li><a href="#citation" data-section="citation"><span class="toc-num">09</span><span>Suggested citation</span></a></li>
       </ul>
       <div class="toc-links">
-        <a href="../reports/khp07b_redteam_audit.md">Full red-team audit</a>
-        <a href="../timeline/MISSION_TIMELINE.md">Mission timeline</a>
+        <a href="https://github.com/almmaasoglu/khipu-accounting-study" target="_blank" rel="noopener">GitHub repository</a>
+        <a href="https://github.com/almmaasoglu/khipu-accounting-study/blob/main/reports/khp07b_redteam_audit.md" target="_blank" rel="noopener">Full red-team audit</a>
+        <a href="https://github.com/almmaasoglu/khipu-accounting-study/blob/main/timeline/MISSION_TIMELINE.md" target="_blank" rel="noopener">Mission timeline</a>
       </div>
     </aside>
 
@@ -116,6 +119,10 @@
         <div class="meta-row">
           <dt>Corpus</dt>
           <dd>619 OKR khipus &middot; 3,722 colonial views</dd>
+        </div>
+        <div class="meta-row">
+          <dt>Code &amp; Data</dt>
+          <dd><a href="https://github.com/almmaasoglu/khipu-accounting-study" target="_blank" rel="noopener">GitHub repository</a></dd>
         </div>
       </dl>
     </aside>
@@ -393,11 +400,11 @@
       <h2 id="downloads">Downloads</h2>
 
       <p>
-        Read the <a href="../reports/khp07b_redteam_audit.md">independent red-team audit (KHP-07B)</a>, the <a href="../reports/khp06b_interkhipu_report.md">inter-khipu 604&times;604 sweep report</a>, the <a href="../reports/khp06a_sweep_report.md">287M-hypothesis colonial sweep report</a>, the <a href="../reports/okr_profile.md">OKR corpus profile</a>, or the <a href="../timeline/MISSION_TIMELINE.md">complete 180-event multi-agent timeline</a>.
+        Browse the <a href="https://github.com/almmaasoglu/khipu-accounting-study" target="_blank" rel="noopener">open GitHub repository</a>, or read the <a href="https://github.com/almmaasoglu/khipu-accounting-study/blob/main/reports/khp07b_redteam_audit.md" target="_blank" rel="noopener">independent red-team audit (KHP-07B)</a>, the <a href="https://github.com/almmaasoglu/khipu-accounting-study/blob/main/reports/khp06b_interkhipu_report.md" target="_blank" rel="noopener">inter-khipu 604&times;604 sweep report</a>, the <a href="https://github.com/almmaasoglu/khipu-accounting-study/blob/main/reports/khp06a_sweep_report.md" target="_blank" rel="noopener">287M-hypothesis colonial sweep report</a>, the <a href="https://github.com/almmaasoglu/khipu-accounting-study/blob/main/reports/okr_profile.md" target="_blank" rel="noopener">OKR corpus profile</a>, or the <a href="https://github.com/almmaasoglu/khipu-accounting-study/blob/main/timeline/MISSION_TIMELINE.md" target="_blank" rel="noopener">complete 180-event multi-agent timeline</a>.
       </p>
 
       <p>
-        Watch the step-by-step reconstruction videos rendered directly from SQLite: <a href="assets/fig4_berlin_reconstruction_anim.mp4">Berlin KH0118 &harr; KH0471 (MP4)</a> and <a href="assets/fig5_inkawasi_summing_anim.mp4">Inkawasi KH0517 nine-cord summing engine (MP4)</a>, or inspect our prepared <a href="../outreach/01_jon_clindaniel_and_okr_github_issue.md">Open Khipu Repository errata report</a>.
+        Watch the step-by-step reconstruction videos rendered directly from SQLite: <a href="assets/fig4_berlin_reconstruction_anim.mp4">Berlin KH0118 &harr; KH0471 (MP4)</a> and <a href="assets/fig5_inkawasi_summing_anim.mp4">Inkawasi KH0517 nine-cord summing engine (MP4)</a>, or inspect our prepared <a href="https://github.com/almmaasoglu/khipu-accounting-study/blob/main/outreach/01_jon_clindaniel_and_okr_github_issue.md" target="_blank" rel="noopener">Open Khipu Repository errata report</a>.
       </p>
 
       <div class="code-card">
@@ -405,7 +412,9 @@
           <span>Reproduction</span>
           <button class="copy-btn" data-copy="reproCode" type="button">Copy</button>
         </div>
-        <pre id="reproCode">python3 -m pytest -q tests/
+        <pre id="reproCode">git clone https://github.com/almmaasoglu/khipu-accounting-study.git
+cd khipu-accounting-study
+python3 -m pytest -q tests/
 python3 -m src.matcher.audit
 python3 -m src.matcher.calibrate --seed 1670 --decoys 512 --trials 3999999</pre>
       </div>
@@ -438,7 +447,8 @@ python3 -m src.matcher.calibrate --seed 1670 --decoys 512 --trials 3999999</pre>
   title        = {Hidden Ledgers in the Open Khipu Repository: Two Newly Identified Inka Accounting Hierarchies, Database Errata, and a 287-Million-Hypothesis Colonial Census Audit},
   year         = {2026},
   month        = dec,
-  howpublished = {Open reproducible research study and code archive},
+  url          = {https://almmaasoglu.github.io/khipu-accounting-study/},
+  howpublished = {Open reproducible research study and code archive (\url{https://github.com/almmaasoglu/khipu-accounting-study})},
   note         = {Directed by Alim Maasoglu; analysis and prose generated by Gemini 4 Neon and GPT-6.3-Astra using Open Khipu Repository (khipulab/open-khipu-repository@4039ca5)}
 }</pre>
       </div>

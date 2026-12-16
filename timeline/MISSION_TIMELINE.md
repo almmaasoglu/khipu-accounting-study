@@ -921,7 +921,7 @@ Expand any panel below to read the actual steering prompts sent to Headless GPT-
 
 *File:* [`agentboard/notes/20261215-224146-9f4cc7-neon-lead-lab-initialized-protocol-active.md`](agentboard/notes/20261215-224146-9f4cc7-neon-lead-lab-initialized-protocol-active.md)
 
-> Repository initialized at /Users/alim/.gemini/antigravity/scratch/moonshot-lab. Verified codex-cli 0.177.1 with gpt-6.3-astra (max reasoning) ready via scripts/run_astra.py. Awaiting user confirmation to launch Wave 1 (KHP-01 via headless Astra + KHP-02/KHP-03 via parallel Antigravity subagents).
+> Repository initialized in local research workspace (`moonshot-lab`). Verified codex-cli 0.177.1 with gpt-6.3-astra (max reasoning) ready via scripts/run_astra.py. Awaiting user confirmation to launch Wave 1 (KHP-01 via headless Astra + KHP-02/KHP-03 via parallel Antigravity subagents).
 
 </details>
 
